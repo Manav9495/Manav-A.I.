@@ -123,6 +123,8 @@
   <script src="/js/apple-liquid-glass.js" defer></script>
   <!-- Global Common Navigation Bar (Mounts into #navbar-placeholder) -->
   <script src="/js/common-nav.js"></script>
+  <!-- Global Common Footer Bar (Mounts into #footer-placeholder) -->
+  <script src="/js/common-footer.js"></script>
   <!-- Global Preloader Script (Executes First) -->
   <script src="/js/preloader.js"></script>
 </head>
@@ -2103,18 +2105,12 @@
           </a>
         </div>
       </div>
-
-      <!-- Page Footer -->
-      <footer id="footer-placeholder" class="apple-footer">
-        <div>&copy; 2026 Manav Tyagi &bull; UI/UX Designer &bull; Engineered with Apple Human Interface Guidelines</div>
-        <div class="apple-footer-links">
-          <a href="#section-profile">Back to Top ↑</a>
-          <a href="https://manavportfolio.in/" target="_blank" rel="noopener noreferrer">manavportfolio.in ↗</a>
-        </div>
-      </footer>
     </section>
 
   </main>
+
+  <!-- ==================== GLOBAL BOTTOM FOOTER PLACEHOLDER ==================== -->
+  <div id="footer-placeholder"></div>
 
   <!-- ==================== CERTIFICATE LIGHTBOX MODAL (<dialog>) ==================== -->
   <dialog id="portfolio-cert-modal" class="portfolio-cert-modal" closedby="any" aria-labelledby="cert-modal-title">
@@ -2203,65 +2199,6 @@
         });
 
         sections.forEach(section => observer.observe(section));
-      }
-
-      /* ═══════════════════════════════════════════════
-         SIDEBARS STOP ABOVE FOOTER (Desktop Only)
-         ═══════════════════════════════════════════════ */
-      function initSidebarDocking() {
-        const sidebars = document.querySelectorAll('.cs-sidebar, .cs-sidebar-right');
-        const footer = document.getElementById('footer-placeholder');
-        if (!sidebars.length || !footer) return;
-
-        const mq = window.matchMedia('(min-width: 992px)');
-        let ticking = false;
-
-        function handleScroll() {
-          if (!mq.matches) {
-            sidebars.forEach(sb => {
-              sb.style.removeProperty('bottom');
-              sb.style.removeProperty('top');
-              sb.style.removeProperty('position');
-              sb.classList.remove('cs-sidebar--docked');
-            });
-            return;
-          }
-
-          const footerRect = footer.getBoundingClientRect();
-          const navbarH = 72;
-
-          sidebars.forEach(sb => {
-            const sidebarH = sb.offsetHeight;
-            const sidebarBottomFixed = navbarH + sidebarH;
-
-            if (footerRect.top <= sidebarBottomFixed) {
-              const overlap = sidebarBottomFixed - footerRect.top;
-              sb.classList.add('cs-sidebar--docked');
-              sb.style.bottom = overlap + 'px';
-              sb.style.top = 'auto';
-              sb.style.position = 'fixed';
-            } else {
-              sb.classList.remove('cs-sidebar--docked');
-              sb.style.bottom = '';
-              sb.style.top = navbarH + 'px';
-              sb.style.position = 'fixed';
-            }
-          });
-        }
-
-        window.addEventListener('scroll', () => {
-          if (!ticking) {
-            window.requestAnimationFrame(() => {
-              handleScroll();
-              ticking = false;
-            });
-            ticking = true;
-          }
-        }, { passive: true });
-
-        window.addEventListener('resize', handleScroll, { passive: true });
-        mq.addEventListener('change', handleScroll);
-        setTimeout(handleScroll, 400);
       }
 
       /* ═══════════════════════════════════════════════
@@ -2563,7 +2500,6 @@
          ═══════════════════════════════════════════════ */
       function init() {
         initScrollspy();
-        initSidebarDocking();
         initCopyEmail();
         initCertSliderAndModal();
         initLightfallBackground();

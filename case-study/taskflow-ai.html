@@ -123,6 +123,7 @@
   <script src="/js/nav-hovercard.js" defer></script>
   <script src="/js/more-projects.js" defer></script>
   <script src="/js/common-nav.js"></script>
+  <script src="/js/common-footer.js"></script>
   <script src="/js/preloader.js"></script>
 </head>
 
@@ -2352,82 +2353,6 @@
       }
 
       /* ═══════════════════════════════════════════════
-         SIDEBAR DOCKING (DESKTOP)
-         ═══════════════════════════════════════════════ */
-      function initSidebarFooterStop() {
-        const sidebar = document.querySelector('.cs-sidebar');
-        if (!sidebar) return;
-
-        const mq = window.matchMedia('(min-width: 992px)');
-
-        function getFooter() {
-          return document.getElementById('footer-placeholder')?.querySelector('footer')
-            || document.getElementById('footer-placeholder');
-        }
-
-        let ticking = false;
-
-        function onScroll() {
-          if (!ticking) {
-            window.requestAnimationFrame(() => {
-              handleScroll();
-              ticking = false;
-            });
-            ticking = true;
-          }
-        }
-
-        function clearInlineStyles() {
-          sidebar.style.removeProperty('bottom');
-          sidebar.style.removeProperty('top');
-          sidebar.style.removeProperty('position');
-          sidebar.classList.remove('cs-sidebar--docked');
-        }
-
-        function handleScroll() {
-          if (!mq.matches) {
-            clearInlineStyles();
-            return;
-          }
-
-          const footer = getFooter();
-          if (!footer || footer.offsetHeight === 0) return;
-
-          const footerRect = footer.getBoundingClientRect();
-          const navbarH = 90;
-          const sidebarH = sidebar.offsetHeight;
-          const sidebarBottomFixed = navbarH + sidebarH;
-
-          if (footerRect.top <= sidebarBottomFixed) {
-            const overlap = sidebarBottomFixed - footerRect.top;
-            sidebar.classList.add('cs-sidebar--docked');
-            sidebar.style.bottom = overlap + 'px';
-            sidebar.style.top = 'auto';
-            sidebar.style.position = 'fixed';
-          } else {
-            sidebar.classList.remove('cs-sidebar--docked');
-            sidebar.style.bottom = '';
-            sidebar.style.top = navbarH + 'px';
-            sidebar.style.position = 'fixed';
-          }
-        }
-
-        window.addEventListener('scroll', onScroll, { passive: true });
-        window.addEventListener('resize', () => {
-          if (!mq.matches) clearInlineStyles();
-          else handleScroll();
-        }, { passive: true });
-
-        mq.addEventListener('change', (e) => {
-          if (!e.matches) clearInlineStyles();
-          else handleScroll();
-        });
-
-        setTimeout(handleScroll, 500);
-        setTimeout(handleScroll, 1500);
-      }
-
-      /* ═══════════════════════════════════════════════
          LIGHTFALL WEBGL2 BACKGROUND INITIALIZATION
          ═══════════════════════════════════════════════ */
       function initLightfallBackground() {
@@ -2598,7 +2523,6 @@
 
       function init() {
         initSidebarNav();
-        initSidebarFooterStop();
         initLightfallBackground();
         initDesignDeck();
       }

@@ -84,6 +84,8 @@
   <script src="/js/nav-hovercard.js" defer></script>
   <!-- Global Common Navigation Bar (Mounts into #navbar-placeholder) -->
   <script src="/js/common-nav.js"></script>
+  <!-- Global Common Footer Bar (Mounts into #footer-placeholder) -->
+  <script src="/js/common-footer.js"></script>
   <script src="/js/preloader.js"></script>
 
   <style>
@@ -477,7 +479,7 @@
   </aside>
 
   <!-- ==================== MAIN CONTENT AREA ==================== -->
-  <main class="cs-content cs-space-y-xl" style="padding-bottom: 5rem;">
+  <main class="cs-content cs-space-y-xl">
 
     <!-- Header Section (2-Grid Liquid Glass Intro) -->
     <section id="section-intro" tabindex="-1">
@@ -1441,23 +1443,10 @@
       </div>
     </section>
 
-    <!-- Footer Block -->
-    <footer
-      style="margin-top: 5rem; padding-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
-      <div style="font-family: var(--cs-font-mono, monospace); font-size: 0.85rem; color: var(--cs-muted, #94a3b8);">
-        &copy; 2026 Manav Tyagi &bull; UI/UX Designer &bull; Verified Google &amp; IBM Credentials
-      </div>
-      <div style="display: flex; gap: 1.25rem;">
-        <a href="/index.html"
-          style="font-family: var(--cs-font-mono, monospace); font-size: 0.85rem; color: var(--accent-color); text-decoration: none;">Portfolio
-          CV ➔</a>
-        <a href="/projects.html"
-          style="font-family: var(--cs-font-mono, monospace); font-size: 0.85rem; color: var(--accent-color); text-decoration: none;">Projects
-          Archive ➔</a>
-      </div>
-    </footer>
-
   </main>
+
+  <!-- ==================== GLOBAL BOTTOM FOOTER PLACEHOLDER ==================== -->
+  <div id="footer-placeholder"></div>
 
   <!-- ==================== CERTIFICATE LIGHTBOX MODAL (<dialog>) ==================== -->
   <dialog id="portfolio-cert-modal" class="portfolio-cert-modal" closedby="any" aria-labelledby="cert-modal-title">
