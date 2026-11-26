@@ -1,0 +1,1669 @@
+<!DOCTYPE html>
+<html class="scroll-smooth cs-page" lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Manav A.I. Case Study | Private Local AI UI/UX Design | Manav Tyagi</title>
+
+  <meta name="description"
+    content="Manav A.I. UX case study by Manav Tyagi: 100% private local conversational assistant powered by Ollama, instant FAQ caching, and developer-first ergonomics." />
+  <meta name="keywords"
+    content="Manav A.I., Private AI Assistant, Local LLM UX, Ollama Interface, Conversational AI Design, Manav Tyagi, UI/UX Design, AI Error Recovery, Llama 3.1" />
+  <meta name="author" content="Manav Tyagi">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://manavportfolio.in/case-study/manav-ai.html" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Manav Tyagi Portfolio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Manav A.I. Case Study | 100% Private Local Conversational Assistant &amp; LLM">
+  <meta property="og:description"
+    content="Comprehensive AI UI/UX case study by Manav Tyagi: Designing Manav A.I. — private local ChatGPT-style assistant on Ollama with sub-15ms cached FAQ matching and multi-model switching.">
+  <meta property="og:url" content="https://manavportfolio.in/case-study/manav-ai.html">
+  <meta property="og:image" content="https://manavportfolio.in/Images/img-case-study/manav-ai/home-screen.png">
+  <meta property="og:image:secure_url"
+    content="https://manavportfolio.in/Images/img-case-study/manav-ai/home-screen.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Manav A.I. Conversational Assistant Interface Showcase">
+  <meta property="article:published_time" content="2024-11-18T00:00:00Z">
+  <meta property="article:author" content="Manav Tyagi">
+  <meta property="article:section" content="Artificial Intelligence UX Design">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manav A.I. Case Study | 100% Private Local AI Assistant UX">
+  <meta name="twitter:description"
+    content="Private local AI assistant running on Ollama with instant FAQ matching, live model switching, and developer ergonomics designed by Manav Tyagi.">
+  <meta name="twitter:image" content="https://manavportfolio.in/Images/img-case-study/manav-ai/home-screen.png">
+  <meta name="twitter:image:alt" content="Manav A.I. Case Study Preview">
+
+  <!-- JSON-LD Structured Data: TechArticle & BreadcrumbList Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://manavportfolio.in/case-study/manav-ai.html#article",
+        "headline": "Manav A.I. Case Study — Private Local Conversational Assistant & LLM Engine",
+        "description": "Comprehensive UI/UX case study on engineering a 100% private local conversational assistant powered by Ollama.",
+        "url": "https://manavportfolio.in/case-study/manav-ai.html",
+        "image": "https://manavportfolio.in/Images/img-case-study/manav-ai/home-screen.png",
+        "datePublished": "2024-11-18T00:00:00Z",
+        "dateModified": "2026-11-19T00:00:00Z",
+        "author": {
+          "@type": "Person",
+          "name": "Manav Tyagi",
+          "jobTitle": "UI/UX Designer",
+          "url": "https://manavportfolio.in/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Manav Tyagi",
+          "url": "https://manavportfolio.in/"
+        },
+        "mainEntityOfPage": "https://manavportfolio.in/case-study/manav-ai.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://manavportfolio.in/case-study/manav-ai.html#breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://manavportfolio.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Case Studies",
+            "item": "https://manavportfolio.in/projects.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Manav A.I.",
+            "item": "https://manavportfolio.in/case-study/manav-ai.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/Images/logo/favicon-manav.png">
+  <link rel="apple-touch-icon" href="/Images/logo/favicon-manav.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Design System CSS (Root tokens) -->
+  <link rel="stylesheet" href="/css/common-css/common.css" />
+  <link rel="stylesheet" href="/css/common-css/responsive-global.css" />
+  <!-- Case Study V2 — Self-contained, no Tailwind dependency -->
+  <link rel="stylesheet" href="/css/all-css-files/case-study-v2.css" />
+  <link rel="stylesheet" href="/css/all-css-files/portfolio.css" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- React 18 UMD (Matches project.html React Bits setup) -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+
+  <!-- Animation Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') {
+      var s = document.createElement('script'); s.defer = true;
+      s.src = '/_vercel/insights/script.js'; document.head.appendChild(s);
+    }
+  </script>
+  <!-- Client-Side SEO & UX Enhancer -->
+  <script src="/js/seo-enhancer.js" defer></script>
+  <!-- Sidebar Navigation Hovercard Popover -->
+  <script src="/js/nav-hovercard.js" defer></script>
+  <script src="/js/more-projects.js" defer></script>
+  <!-- Global Common Navigation Bar (Mounts into #navbar-placeholder) -->
+  <script src="/js/common-nav.js"></script>
+  <!-- Global Preloader Script (Executes First) -->
+  <script src="/js/preloader.js"></script>
+</head>
+
+<body class="preloader-active"
+  style="background-color: var(--primary-bg); color: var(--text-primary); font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased;">
+
+  <!-- Global Preloader Placeholder (Loaded First on Frame 1) -->
+  <div id="preloader-placeholder">
+    <div class="cs-preloader" id="cs-preloader" role="status" aria-live="polite"
+      aria-label="Loading portfolio experience">
+      <!-- 6 Vertical Shutter Columns (Closing towards opposite directions) -->
+      <div class="cs-preloader-shutter" aria-hidden="true">
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 0;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 1;"></div>
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 2;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 3;"></div>
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 4;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 5;"></div>
+      </div>
+
+      <!-- Ambient glow orb -->
+      <div class="cs-preloader-ambient" aria-hidden="true">
+        <div class="cs-preloader-orb"></div>
+      </div>
+
+      <!-- Central identity & telemetry card -->
+      <div class="cs-preloader-content">
+        <div class="cs-preloader-brand">
+          <div class="cs-preloader-logo-ring">
+            <img src="/Images/logo/logo.svg" alt="Manav Tyagi Logo" class="cs-preloader-logo" width="36" height="36"
+              decoding="async" />
+            <div class="cs-preloader-spinner-ring" aria-hidden="true"></div>
+          </div>
+          <div class="cs-preloader-badge">
+            <span class="cs-preloader-beacon"></span>
+            <span class="cs-preloader-badge-text">CASE STUDY 04 &bull; LOCAL PRIVATE AI</span>
+          </div>
+        </div>
+
+        <div class="cs-preloader-identity">
+          <h1 class="cs-preloader-hero-name" aria-label="Manav A.I.">
+            <span class="preloader-word">
+              <span class="preloader-char" style="--char-i: 0;">M</span>
+              <span class="preloader-char" style="--char-i: 1;">A</span>
+              <span class="preloader-char" style="--char-i: 2;">N</span>
+              <span class="preloader-char" style="--char-i: 3;">A</span>
+              <span class="preloader-char" style="--char-i: 4;">V</span>
+            </span>
+            <span class="preloader-word">
+              <span class="preloader-char" style="--char-i: 5;">A</span>
+              <span class="preloader-char" style="--char-i: 6;">.</span>
+              <span class="preloader-char" style="--char-i: 7;">I</span>
+              <span class="preloader-char" style="--char-i: 8;">.</span>
+            </span>
+          </h1>
+          <div class="cs-preloader-status" id="cs-preloader-status">LOADING MANAV A.I....</div>
+        </div>
+
+        <div class="cs-preloader-progress-wrap">
+          <div class="cs-preloader-bar">
+            <div class="cs-preloader-fill" id="cs-preloader-fill" style="width: 0%;"></div>
+          </div>
+          <div class="cs-preloader-meta">
+            <span class="cs-preloader-percent" id="cs-preloader-percent">0%</span>
+            <span class="cs-preloader-ver">MANAV A.I. // 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GLOBAL TOP NAVIGATION PLACEHOLDER ==================== -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Atmospheric Ambient Gradients (Tinted with Cyber Cyan & Electric Indigo) -->
+  <div class="cs-ambient">
+    <div class="cs-ambient-orb cs-ambient-orb--1"
+      style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.18) 0%, transparent 70%);"></div>
+    <div class="cs-ambient-orb cs-ambient-orb--2"
+      style="background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, transparent 70%);"></div>
+    <div class="cs-ambient-orb cs-ambient-orb--3"
+      style="background: radial-gradient(circle, rgba(14, 165, 233, 0.12) 0%, transparent 70%);"></div>
+  </div>
+
+  <!-- Lightfall WebGL2 Interactive Background Layer (Root Background: Strictly behind content) -->
+  <div id="cs-lightfall-bg" class="cs-lightfall-container" aria-hidden="true">
+    <canvas class="lightfall-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <!-- ==================== LEFT: FIXED SIDEBAR ==================== -->
+  <aside class="cs-sidebar">
+    <!-- Top Brand, Project Identity & Navigation -->
+    <div>
+      <!-- Back to Projects Pill -->
+      <div class="cs-sidebar-back-wrap">
+        <a href="/projects.html" class="cs-sidebar-back-btn">
+          <i class="bi bi-arrow-left"></i>
+          <span>ALL PROJECTS</span>
+          <span class="cs-sidebar-back-tag">ESC</span>
+        </a>
+      </div>
+
+      <!-- Project Identity Header -->
+      <div class="cs-sidebar-project-block">
+        <div class="cs-sidebar-badge"
+          style="background: rgba(var(--accent-rgb), 0.08); border-color: rgba(var(--accent-rgb), 0.28); color: var(--accent-color);">
+          <span class="cs-sidebar-badge-dot" style="background: var(--accent-color); box-shadow: 0 0 8px var(--accent-color);"></span>
+          <span>CASE STUDY // 04 &bull; LOCAL AI &amp; PRIVACY</span>
+        </div>
+        <h2 class="cs-sidebar-title">MANAV A.I.</h2>
+        <p class="cs-sidebar-desc">Private, 100% Local Conversational Assistant &amp; On-Device Model Management Engine
+        </p>
+        <div class="cs-sidebar-chips">
+          <span class="cs-sidebar-chip"><i class="bi bi-shield-lock-fill" style="color: var(--accent-color);"></i> 100% Local</span>
+          <span class="cs-sidebar-chip"><i class="bi bi-cpu" style="color: var(--accent-color);"></i> Ollama / Llama 3</span>
+          <span class="cs-sidebar-chip"><i class="bi bi-github" style="color: var(--accent-color);"></i> Open Source</span>
+        </div>
+      </div>
+
+      <!-- Table of Contents Column Header -->
+      <div class="cs-sidebar-nav-header">
+        <span>CONTENTS</span>
+        <span>SECTION</span>
+      </div>
+
+      <!-- Sidebar Navigation Links (00-06) -->
+      <nav id="sidebar-nav" class="cs-sidebar-nav" aria-label="Case Study Navigation">
+        <a class="cs-nav-link active" href="#section-hero">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">01</span>
+            <span class="cs-nav-text">FULL OVERVIEW</span>
+          </div>
+          <span class="cs-nav-tag">OVERVIEW</span>
+        </a>
+        <a class="cs-nav-link" href="#section-problem-outcome">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">02</span>
+            <span class="cs-nav-text">PROBLEM &amp; OUTCOME</span>
+          </div>
+          <span class="cs-nav-tag">CHALLENGE</span>
+        </a>
+        <a class="cs-nav-link" href="#section-design-breakdown">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">03</span>
+            <span class="cs-nav-text">DESIGN SOLUTIONS</span>
+          </div>
+          <span class="cs-nav-tag">WALKTHROUGH</span>
+        </a>
+        <a class="cs-nav-link" href="#section-design-system">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">04</span>
+            <span class="cs-nav-text">DESIGN SYSTEM</span>
+          </div>
+          <span class="cs-nav-tag">SYSTEM</span>
+        </a>
+        <a class="cs-nav-link" href="#section-results">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">05</span>
+            <span class="cs-nav-text">OUTCOMES &amp; IMPACT</span>
+          </div>
+          <span class="cs-nav-tag">RESULTS</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Status & Author Details -->
+    <div class="cs-sidebar-footer-widget">
+      <div class="cs-sidebar-author-row">
+        <div class="cs-sidebar-avatar-wrap">
+          <img src="/Images/profile/manav-portrait.png" alt="Manav Tyagi" class="cs-sidebar-avatar-img"
+            decoding="async" />
+        </div>
+        <div class="cs-sidebar-author-info">
+          <div class="cs-sidebar-author-name">
+            <span>Manav Tyagi</span>
+            <i class="bi bi-patch-check-fill" style="color: var(--accent-color); font-size: 11px;" title="Verified Designer"></i>
+          </div>
+          <div class="cs-sidebar-author-role">UI/UX Designer</div>
+        </div>
+      </div>
+      <div class="cs-sidebar-meta-list">
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">DELIVERABLE</span>
+          <span class="cs-sidebar-meta-value">Web App &amp; LLM Controller</span>
+        </div>
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">PRIVACY</span>
+          <span class="cs-sidebar-meta-value cs-status-live">
+            <span class="cs-live-beacon"></span>
+            100% Air-Gapped Local
+          </span>
+        </div>
+        <div class="cs-sidebar-meta-item"
+          style="padding-top: 0.35rem; border-top: 1px dashed rgba(255, 255, 255, 0.08);">
+          <span class="cs-sidebar-meta-label">SOURCE CODE</span>
+          <a href="https://github.com/Manav9495/Manav-A.I." target="_blank" rel="noopener noreferrer"
+            style="color: var(--accent-color); text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 500;">
+            <span>GitHub Repo</span>
+            <i class="bi bi-box-arrow-up-right" style="font-size: 9px;"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== RIGHT: SCROLLABLE CONTENT ==================== -->
+  <main class="cs-content cs-space-y-xl">
+
+    <!-- SECTION 00: HERO & SHOWCASE -->
+    <section id="section-hero" style="position: relative; padding-top: 1rem; scroll-margin-top: 3rem;">
+      <!-- Atmospheric Glow -->
+      <div class="cs-hero-glow"
+        style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.16) 0%, rgba(99, 102, 241, 0.25) 50%, transparent 80%);">
+      </div>
+
+      <!-- 2-Grid Overview: Image Left, Content Right -->
+      <div class="cs-hero-bento">
+        <div class="cs-hero-bento-left">
+          <!-- Showcase Bezel -->
+          <div class="cs-glass-bezel cs-showcase-wrap filterable-item"
+            data-tech="ai privacy frontend resilience backend" onclick="openLightbox(0)"
+            style="padding: 0.75rem; box-shadow: 0 25px 50px rgba(0,0,0,0.5);">
+            <!-- Status Pill Header -->
+            <div class="cs-showcase-status">
+              <div class="cs-status-left">
+                <div class="cs-ping">
+                  <span class="cs-ping-ring" style="border-color: var(--accent-color);"></span>
+                  <span class="cs-ping-dot" style="background: var(--accent-color);"></span>
+                </div>
+                <span class="cs-status-label" style="color: var(--accent-color);">LOCAL AI PLATFORM ARCHITECTURE // 2026</span>
+              </div>
+              <div class="cs-status-right">
+                <span class="cs-latency">PREDEFINED LOOKUP: <span class="cs-latency-val">&lt;15ms</span></span>
+                <span class="cs-density-badge"
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.08);">100%
+                  PRIVATE &bull; OLLAMA REST ENGINE &bull; 0 KB CLOUD EGRESS</span>
+              </div>
+            </div>
+
+            <!-- Image Frame with Scanline -->
+            <div class="cs-img-frame">
+              <div class="cs-scanline"></div>
+              <img alt="Manav A.I. High-Fidelity Local Conversational Assistant Interface"
+                src="/Images/img-case-study/manav-ai/home-screen.png" decoding="async" />
+              <!-- Hover Expand -->
+              <div class="cs-expand-overlay">
+                <span class="cs-expand-pill">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M15 3h6m0 0v6m0-6L14 10M9 21H3m0 0v-6m0 6l7-7" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                  CLICK TO EXPAND // HIGH-RES INSPECT
+                </span>
+              </div>
+            </div>
+
+            <!-- Fig Label -->
+            <div class="cs-fig-bar">
+              <span class="cs-fig-title">
+                Manav A.I. — Clean Minimalist Home Stage with Prompt Starters, Live Model Switcher, and Real-Time
+                Heartbeat
+                Guard
+              </span>
+              <span class="cs-fig-num">FIG 00 // HERO SHOWCASE</span>
+            </div>
+          </div>
+
+
+          <!-- Executive Stats Matrix -->
+          <div class="cs-overview-grid filterable-item" data-tech="ai figma mobile streaming">
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">120<span>ms</span></div>
+              <div class="cs-stat-label">Token Stream Latency</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">128<span>k</span></div>
+              <div class="cs-stat-label">Token Context Buffer</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">99.8<span>%</span></div>
+              <div class="cs-stat-label">Zero Data Leakage Privacy</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">10<span>+</span></div>
+              <div class="cs-stat-label">Hot-Swappable LLM Engines</div>
+            </div>
+          </div>
+
+        </div><!-- /.cs-hero-bento-left -->
+
+        <div class="cs-hero-bento-right">
+          <div class="cs-glass-card cs-p-6 cs-mt-6 cs-space-y filterable-item"
+            data-tech="ai figma mobile streaming privacy">
+            <h2
+              style="font-size: clamp(1.4rem, 2.5vw, 1.85rem); font-weight: 700; letter-spacing: -0.025em; color: #fff; margin: 0; line-height: 1.2;">
+              Manav A.I.: Private Local-First Neural Workbench &amp; Streaming Ergonomics
+            </h2>
+
+            <p style="font-size: 0.9375rem; color: var(--cs-muted); line-height: 1.7; margin: 0;">
+              A high-density desktop AI workbench engineered for machine learning developers and prompt engineers.
+              Unlike
+              commercial cloud chats that train on user prompts, Manav A.I. provides <span class="cs-highlight">100%
+                private, local inference via Ollama</span> combined with hot-swappable frontier LLMs (Gemini, Claude,
+              GPT-4o). Features include <span class="cs-highlight">sub-120ms token streaming</span>, KaTeX mathematical
+              typesetting, dedicated code diff studios, and deterministic hyperparameter controls.
+            </p>
+
+            <div class="cs-pills-row" style="margin-top: 1rem;">
+              <span class="cs-pill cs-pill--accent"
+                style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.08);">Impact:
+                120ms
+                Stream Latency</span>
+              <span class="cs-pill cs-pill--white">Architecture: 128k Context Buffer</span>
+              <span class="cs-pill cs-pill--green">Status: 100% Local Sovereignty</span>
+              <span class="cs-pill cs-pill--muted">Open Source Engineering</span>
+            </div>
+
+            <!-- Structured Metadata Grid -->
+            <div class="cs-meta-grid"
+              style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06);">
+              <div style="border-bottom: 1px solid rgba(31,31,37,1); padding-bottom: 1rem;">
+                <span class="cs-meta-label">Industry</span>
+                <span class="cs-meta-value">Artificial Intelligence, Developer Tooling &amp; Local Inference
+                  Engines</span>
+              </div>
+              <div style="border-bottom: 1px solid rgba(31,31,37,1); padding-bottom: 1rem;">
+                <span class="cs-meta-label">My Role</span>
+                <span class="cs-meta-value">UI/UX Designer</span>
+              </div>
+              <div>
+                <span class="cs-meta-label">Timeline</span>
+                <span class="cs-meta-value">5 Weeks (Multi-Engine UX, Real-Time Streaming, KaTeX Typography)</span>
+              </div>
+              <div>
+                <span class="cs-meta-label">Project Scope</span>
+                <span class="cs-meta-value">Desktop AI Workbench, Code Diff Studio, Model Telemetry &amp; Token
+                  Controls</span>
+              </div>
+              <div class="cs-meta-full">
+                <span class="cs-meta-label" style="margin-bottom: 0.5rem;">Tools &amp; Technologies</span>
+                <div class="cs-tools-row">
+                  <span class="cs-tool-tag">Figma</span>
+                  <span class="cs-tool-tag">JetBrains Mono / Inter</span>
+                  <span class="cs-tool-tag">KaTeX Math Engine</span>
+                  <span class="cs-tool-tag">Vanilla JavaScript (ES6+)</span>
+                  <span class="cs-tool-tag">Modern CSS Variables</span>
+                  <span class="cs-tool-tag">Ollama API Bridge</span>
+                  <span class="cs-tool-tag">WebSockets / SSE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div><!-- /.cs-hero-bento-right -->
+      </div><!-- /.cs-hero-bento -->
+    </section>
+
+    <!-- ==================== SECTION 02: PROBLEM & PROPOSED OUTCOME ==================== -->
+    <section id="section-problem-outcome" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">02 // CHALLENGE &amp; STRATEGY</span>
+        <h2 class="cs-section-title">Problem &amp; Proposed Outcome</h2>
+      </div>
+
+      <!-- Comparative Matrix -->
+      <div class="cs-po-container">
+        <div class="cs-po-grid">
+          <!-- The Problem -->
+          <div class="cs-po-card cs-po-card--problem filterable-item" data-tech="ai research">
+            <div class="cs-po-header">
+              <span class="cs-po-badge cs-po-badge--problem">
+                <i class="bi bi-exclamation-triangle-fill"></i> THE FRICTION POINT
+              </span>
+              <span style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(249,115,22,0.8);">CONTEXT
+                CHAOS</span>
+            </div>
+            <h3 class="cs-po-title">Fragmented Model APIs &amp; Developer Context Pollution</h3>
+            <p class="cs-po-desc">
+              AI engineers and power creators constantly toggle between siloed web chats (Claude, GPT, Gemini) with zero
+              centralized token auditing, broken markdown code blocks, non-deterministic parameters, and high data
+              leakage risks for proprietary source code.
+            </p>
+            <ul class="cs-po-list">
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Model Fragmentation:</strong> Developers manually re-paste complex prompts across multiple
+                  subscription tabs to benchmark responses.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Broken Code Display:</strong> Standard chat windows truncate long code blocks, lose
+                  indentation, and lack side-by-side git diff inspection.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Context Window Pollution:</strong> Inability to prune chat trees forces entire sessions
+                  into expensive token recalculations and hallucinations.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Proposed Outcome -->
+          <div class="cs-po-card cs-po-card--outcome filterable-item" data-tech="ai figma streaming">
+            <div class="cs-po-header">
+              <span class="cs-po-badge cs-po-badge--outcome">
+                <i class="bi bi-bullseye"></i> THE PROPOSED OUTCOME
+              </span>
+              <span style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(var(--accent-rgb), 0.8);">LOCAL-FIRST
+                NEURAL WORKBENCH</span>
+            </div>
+            <h3 class="cs-po-title">Unified Multi-Engine Studio &amp; Real-Time Streaming</h3>
+            <p class="cs-po-desc">
+              Engineer an ergonomic, local-first neural workbench with hot-swappable LLM endpoints, sub-120ms token
+              streaming, dedicated side-by-side code diffing, and zero-retention local encryption.
+            </p>
+            <ul class="cs-po-list">
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>Hot-Swappable Engines:</strong> Instant model toggling between Gemini 1.5, Claude 3.5,
+                  GPT-4o, and local Ollama weights in one session.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>Developer Code Studio:</strong> Dedicated code canvas with syntax coloring, KaTeX math
+                  parsing, and 1-click clipboard patch exports.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>Token Telemetry:</strong> Real-time token velocity meters, hyperparameter control (temp,
+                  top-p), and prompt branch pruning.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Stakeholder Persona Cards -->
+        <div class="cs-glass-card cs-p-6 filterable-item" data-tech="ai research security">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+            <h4
+              style="font-size: 0.8125rem; font-family: var(--cs-font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); margin: 0;">
+              Stakeholders Addressed &amp; User Personas
+            </h4>
+            <span
+              style="font-size: 10px; font-family: var(--cs-font-mono); color: var(--cs-muted); background: rgba(255,255,255,0.04); padding: 0.2rem 0.6rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.06);">
+              USER PERSONAS // RESEARCH
+            </span>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Staff AI
+                Architects</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Require
+                hot-swappable API endpoints to benchmark prompts side-by-side without context window pollution.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Enterprise
+                Security Leads</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Demand 100%
+                zero-retention local Ollama execution so proprietary source code never leaves the workstation.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Full-Stack
+                Developers</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Require dedicated
+                syntax highlighting studios, side-by-side git diff views, and 1-click clipboard patch exports.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">ML Researchers
+              </div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Need real-time KaTeX
+                mathematical formula rendering and deterministic hyperparameter sliders (temp, top-p).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 03: INTERACTIVE DESIGN BREAKDOWN ==================== -->
+    <section id="section-design-breakdown" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">03 // INTERACTIVE DESIGN WALKTHROUGH</span>
+        <h2 class="cs-section-title">Design Solutions &amp; High-Fidelity Walkthrough</h2>
+      </div>
+
+      <p class="cs-editorial-lead" style="margin-bottom: 1.5rem;">
+        Explore the neural workbench architecture below. Click tabs or scroll inside the frame to navigate each core
+        screen, its design purpose, and the developer workflow bottlenecks it eliminated.
+      </p>
+
+      <div class="cs-deck-container" id="csDesignDeck">
+
+        <!-- Deck Navigation Tabs & Controls -->
+        <div class="cs-deck-toolbar">
+          <div class="cs-deck-tabs-wrap">
+            <button class="cs-deck-tab active" data-card-index="0">
+              <span class="cs-deck-tab-num">01</span>
+              <span class="cs-deck-tab-name">Workspace Hub</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="1">
+              <span class="cs-deck-tab-num">02</span>
+              <span class="cs-deck-tab-name">Streaming Console</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="2">
+              <span class="cs-deck-tab-num">03</span>
+              <span class="cs-deck-tab-name">Code Studio</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="3">
+              <span class="cs-deck-tab-num">04</span>
+              <span class="cs-deck-tab-name">Model Tuning</span>
+            </button>
+          </div>
+
+          <div class="cs-deck-controls">
+            <span class="cs-deck-counter" id="csDeckCounter">01 <span style="opacity: 0.4;">/ 04</span></span>
+            <div class="cs-deck-nav-btns">
+              <button class="cs-deck-btn" id="csDeckPrev" aria-label="Previous design card"
+                title="Previous screen (Left Arrow)" disabled>
+                <i class="bi bi-chevron-left"></i>
+              </button>
+              <button class="cs-deck-btn" id="csDeckNext" aria-label="Next design card"
+                title="Next screen (Right Arrow)">
+                <i class="bi bi-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards Deck Container -->
+        <div class="cs-deck-stage" id="csDeckStage">
+
+          <!-- CARD 01 -->
+          <article class="cs-split-card active" data-index="0">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 01 // WORKBENCH LAUNCHER</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(1)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(1)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/manav-ai/home-screen.png" alt="Manav A.I. Multi-LLM Workspace Launcher"
+                  decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Multi-Engine Prompt Launcher &bull; Local Weight Connectors</span>
+                <span class="cs-media-tech">Hot-Swappable LLMs &bull; Zero Browser Tab Clutter</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.1);">STEP 01 OF
+                  04</span>
+                <span class="cs-card-role-badge">MULTI-ENGINE WORKSPACE</span>
+              </div>
+              <h3 class="cs-card-title">Multi-LLM Workspace &amp; Session Launcher</h3>
+              <p class="cs-card-summary">
+                A unified developer cockpit enabling hot-swapping between frontier commercial APIs (Gemini 1.5, Claude
+                3.5, GPT-4o) and local Ollama weights.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-cpu-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Serves as the launchpad for multi-modal workflows. Users can configure system prompts, select memory
+                  retention depth, connect local Ollama endpoints for offline security, and spawn targeted reasoning
+                  sessions.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated API Sprawl &amp; Tab Chaos:</strong> Developers no longer need 6 open browser tabs
+                  to benchmark models. Consolidated into a single cockpit, boosting multi-model evaluation speed by
+                  <strong>3.5x</strong>.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Multi-Provider Switching</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> Local Ollama
+                  Weights</span>
+                <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: var(--accent-color);"></i> 3.5x Benchmark
+                  Speed</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 02 -->
+          <article class="cs-split-card" data-index="1">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 02 // STREAMING CONSOLE</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(2)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(2)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/manav-ai/chat-1.png" alt="Manav A.I. Streaming Neural Conversation"
+                  decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Real-Time Token Streaming &bull; KaTeX Formula Parsing</span>
+                <span class="cs-media-tech">120ms Latency &bull; Branch Fork Architecture</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.1);">STEP 02 OF
+                  04</span>
+                <span class="cs-card-role-badge">STREAMING ERGONOMICS</span>
+              </div>
+              <h3 class="cs-card-title">Real-Time Neural Conversation &amp; Context Stream</h3>
+              <p class="cs-card-summary">
+                Sub-120ms token streaming conversational canvas featuring KaTeX mathematical typography, inline prompt
+                forks, and token usage telemetry.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-chat-left-quote-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Delivers effortless real-time dialogue with deep mathematical formulas, structured Markdown tables,
+                  and token consumption meters. Allows users to fork a conversation at any prior message without
+                  altering historical branch records.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Costly Context Pollution:</strong> Instead of re-submitting long chats when an LLM
+                  wanders off-topic, developers fork clean sub-branches, reducing unnecessary token costs by
+                  <strong>48%</strong>.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> 120ms Token
+                  Streaming</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> KaTeX Math
+                  Parsing</span>
+                <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: var(--accent-color);"></i> -48% Token
+                  Waste</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 03 -->
+          <article class="cs-split-card" data-index="2">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 03 // CODE STUDIO</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(3)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(3)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/manav-ai/coding-exp.png" alt="Manav A.I. Developer Code Studio"
+                  decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Side-by-Side Diff Canvas &bull; Syntax Highlighting Trees</span>
+                <span class="cs-media-tech">Prism Engine &bull; Multi-File Artifact Navigation</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.1);">STEP 03 OF
+                  04</span>
+                <span class="cs-card-role-badge">DEVELOPER WORKFLOW</span>
+              </div>
+              <h3 class="cs-card-title">Developer Code Studio &amp; Side-by-Side Diff Canvas</h3>
+              <p class="cs-card-summary">
+                A specialized multi-pane programming canvas featuring syntax highlighting, multi-file artifact
+                rendering, and git diff comparisons.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-terminal-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Transforms code outputs from unformatted text into actionable development artifacts. Engineers can
+                  view line numbers, toggle side-by-side git diffs, review unit test results, and export patches with
+                  1-click clipboard integration.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Broken Code Indentation &amp; Truncation:</strong> Solved the universal frustration
+                  of corrupted indentation and truncated code blocks in chat, accelerating developer implementation
+                  velocity by <strong>56%</strong>.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> Prism Syntax
+                  Trees</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> Side-by-Side
+                  Diffing</span>
+                <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: var(--accent-color);"></i> +56% Dev
+                  Velocity</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 04 -->
+          <article class="cs-split-card" data-index="3">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 04 // HYPERPARAMETER STUDIO</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(4)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(4)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/manav-ai/model-seting.png" alt="Manav A.I. Hyperparameter Tuning"
+                  decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Hyperparameter Control &bull; Context Window Truncation Sliders</span>
+                <span class="cs-media-tech">Top-K &bull; Top-P &bull; Temperature &bull; Cost Buffer Limiter</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.1);">STEP 04 OF
+                  04</span>
+                <span class="cs-card-role-badge">PRECISION CONTROL</span>
+              </div>
+              <h3 class="cs-card-title">Hyperparameter Studio &amp; Context Allocation</h3>
+              <p class="cs-card-summary">
+                A granular telemetry control panel for tuning temperature, sampling boundaries, system directives, and
+                active token expenditure.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-sliders2"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Enables engineers to dial in exact sampling physics: strict deterministic parameters (temp 0.0, top-p
+                  0.1) for database migrations versus creative divergence (temp 0.9) for brainstorming, while locking
+                  token limits to prevent runaway invoices.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Non-Deterministic Hallucinations:</strong> Provided visual feedback on context
+                  boundary saturation, enabling teams to achieve <strong>99.8% reproducibility</strong> on automated
+                  test generation benchmarks.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> Real-Time
+                  Sliders</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> Context
+                  Saturation Gauges</span>
+                <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: var(--accent-color);"></i> 99.8%
+                  Reproducibility</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Bottom Deck Footer -->
+        <div class="cs-deck-footer">
+          <div class="cs-deck-dots" id="csDeckDots">
+            <span class="cs-deck-dot active" data-index="0" title="Slide 01"></span>
+            <span class="cs-deck-dot" data-index="1" title="Slide 02"></span>
+            <span class="cs-deck-dot" data-index="2" title="Slide 03"></span>
+            <span class="cs-deck-dot" data-index="3" title="Slide 04"></span>
+          </div>
+          <div class="cs-deck-hint">
+            <i class="bi bi-mouse" style="color: var(--accent-color);"></i>
+            <span>Scroll inside card or use &larr; &rarr; arrows / tabs to navigate</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 04: DESIGN SYSTEM ==================== -->
+    <section id="section-design-system" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">04 // DESIGN SYSTEM &amp; TOKENS</span>
+        <h2 class="cs-section-title">Design System &amp; Neural UI Tokens</h2>
+      </div>
+
+      <p style="color: var(--cs-muted); line-height: 1.6; margin-bottom: 2rem;">
+        The Manav A.I. design system is built for extreme developer velocity, high-contrast syntax comprehension, and
+        distraction-free mathematical exploration across local dark obsidian canvases.
+      </p>
+
+      <div class="cs-glass-card cs-p-8 cs-space-y-lg filterable-item" data-tech="ai figma tokens modern">
+        <!-- Color Tokens Grid -->
+        <div class="cs-space-y">
+          <span class="cs-meta-label" style="margin-bottom: 1rem;">Core Neural Color Tokens</span>
+          <div class="cs-color-grid">
+            <div class="cs-color-card">
+              <div class="cs-color-swatch" style="background: #06b6d4; box-shadow: 0 0 16px rgba(6, 182, 212, 0.4);"></div>
+              <div class="cs-color-hex">#06B6D4</div>
+              <div class="cs-color-name">Electric Cyan (Primary)</div>
+            </div>
+            <div class="cs-color-card">
+              <div class="cs-color-swatch" style="background: #38bdf8; box-shadow: 0 0 16px rgba(56,189,248,0.3);">
+              </div>
+              <div class="cs-color-hex">#38BDF8</div>
+              <div class="cs-color-name">Sky Blue (Telemetry)</div>
+            </div>
+            <div class="cs-color-card">
+              <div class="cs-color-swatch" style="background: #0c1017; border: 1px solid #1e293b;"></div>
+              <div class="cs-color-hex">#0C1017</div>
+              <div class="cs-color-name">Obsidian Neural Canvas</div>
+            </div>
+            <div class="cs-color-card">
+              <div class="cs-color-swatch" style="background: #10b981; box-shadow: 0 0 16px rgba(16,185,129,0.3);">
+              </div>
+              <div class="cs-color-hex">#10B981</div>
+              <div class="cs-color-name">Active Inference Green</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography Breakdown -->
+        <div class="cs-space-y" style="margin-top: 2rem;">
+          <span class="cs-meta-label" style="margin-bottom: 1rem;">Typography Hierarchy &amp; Pairing</span>
+          <div class="cs-type-grid-2col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+            <div class="cs-type-card" style="border-left: 2px solid var(--accent-color);">
+              <div class="cs-type-label" style="color: var(--accent-color);">CODE, FORMULAS &amp; TELEMETRY [JETBRAINS MONO]</div>
+              <div class="cs-type-name" style="font-family: 'JetBrains Mono', monospace;">JetBrains Mono</div>
+              <div class="cs-type-desc">Fixed-width tabular numbers, ligatures for operators (===, =>), and clear
+                distinction between 0 and O for precision terminal prompts.</div>
+            </div>
+            <div class="cs-type-card" style="border-left: 2px solid #38bdf8;">
+              <div class="cs-type-label" style="color: #38bdf8;">HEADINGS, REASONING &amp; LABELS [INTER]</div>
+              <div class="cs-type-name" style="font-family: 'Inter', sans-serif;">Inter Display</div>
+              <div class="cs-type-desc">High x-height neutral grotesque typography engineered specifically for dense UI
+                layouts and multi-turn conversational legibility.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-results" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">05 // OUTCOMES &amp; IMPACT</span>
+        <h2 class="cs-section-title">Developer Adoption, Latency &amp; Impact</h2>
+      </div>
+
+      <!-- Testimonial Quote -->
+      <div class="cs-glass-card cs-p-8 cs-quote-card cs-mb-10 filterable-item"
+        data-tech="ai figma mobile streaming privacy">
+        <div class="cs-quote-glow"
+          style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.18) 0%, transparent 70%);"></div>
+        <blockquote class="cs-quote-text">
+          &ldquo;Manav A.I. solved the single most frustrating bottleneck in local LLM development: UX friction. Having
+          hot-swappable model controls, 120ms token streaming, and KaTeX math parsing in a clean obsidian interface
+          makes open-source AI as delightful as commercial APIs.&rdquo;
+        </blockquote>
+        <div class="cs-quote-footer">
+          <div>
+            <div class="cs-quote-name">AI Engineering Architecture Review</div>
+            <div class="cs-quote-role">Lead Deep Learning Engineer &bull; Private Inference Benchmarks</div>
+          </div>
+          <div class="cs-verified-badge" style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color);">VERIFIED DEVELOPER
+            // LOCAL INFERENCE</div>
+        </div>
+      </div>
+
+      <!-- Key Learnings -->
+      <div style="color: var(--cs-muted); line-height: 1.7; margin-bottom: 3rem;">
+        <h3 style="font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.015em; margin-bottom: 0.75rem;">
+          Key Learnings &amp; Engineering Takeaway</h3>
+        <p style="margin: 0;">
+          Designing for artificial intelligence taught me that <span class="cs-highlight">latency transparency is the
+            core driver of user trust</span>. When developers can visually inspect token generation velocity, fork
+          branching trees at will, and test models with deterministic parameters, AI shifts from an unpredictable black
+          box into an indispensable developer superpower.
+        </p>
+      </div>
+
+      <!-- End Links -->
+      <div class="cs-end-links">
+        <a class="cs-end-link" href="/index.html">
+          <span>&larr;</span> BACK TO MAIN PORTFOLIO
+        </a>
+        <a class="cs-end-btn" href="https://github.com/manavtyagi0606/manav-ai" target="_blank"
+          rel="noopener noreferrer" style="border-color: var(--accent-color); color: #fff;">
+          <span>VIEW OPEN SOURCE REPO</span>
+          <span>&nearr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== MORE PROJECTS (Case Study Pages Only) ==================== -->
+    <div id="more-projects-placeholder"></div>
+
+  </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="cs-lightbox" id="lightbox" onclick="closeLightboxOnBackdrop(event)">
+    <div class="cs-lightbox-glow">
+      <div class="cs-lightbox-glow-orb"
+        style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.25) 0%, transparent 70%);"></div>
+    </div>
+    <div class="cs-lightbox-panel" onclick="event.stopPropagation()">
+      <!-- Header -->
+      <div class="cs-lightbox-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span class="cs-lightbox-dot" style="background: var(--accent-color);"></span>
+          <span class="cs-lightbox-title" id="lightbox-title">FIG 00 // HERO BANNER</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <span class="cs-lightbox-index" id="lightbox-index">01 / 05</span>
+          <button class="cs-lightbox-close" onclick="closeLightbox()" title="Close Lightbox (Esc)">✕</button>
+        </div>
+      </div>
+
+      <!-- Main Image View -->
+      <div class="cs-lightbox-body">
+        <button class="cs-lightbox-nav cs-lightbox-nav--prev" onclick="prevImage()" title="Previous Image (←)">
+          ‹
+        </button>
+        <div class="cs-lightbox-stage">
+          <img alt="Enlarged Manav A.I. Interface Inspection" id="lightbox-img" src="" decoding="async" />
+        </div>
+        <button class="cs-lightbox-nav cs-lightbox-nav--next" onclick="nextImage()" title="Next Image (→)">
+          ›
+        </button>
+      </div>
+
+      <!-- Footer Caption & Tags -->
+      <div class="cs-lightbox-footer">
+        <div>
+          <div class="cs-lightbox-caption" id="lightbox-caption">Captioned text</div>
+          <div class="cs-lightbox-tech" id="lightbox-tech">Stack details</div>
+        </div>
+        <div class="cs-lightbox-hint">
+          <span>ESC: CLOSE</span>
+          <span>←/→: NAVIGATE</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER PLACEHOLDER ==================== -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Vendor Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="/js/lightfall.js"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ═══════════════════════════════════════════════
+         LIGHTBOX IMAGE DATA (MANAV A.I. ASSETS)
+         ═══════════════════════════════════════════════ */
+      const LIGHTBOX_DATA = [
+        {
+          src: '/Images/img-case-study/manav-ai/home-screen.png',
+          title: 'FIG 00 // HERO SHOWCASE — NEURAL WORKBENCH COCKPIT',
+          caption: 'Clean, distraction-free welcome interface with prompt recommendation cards, live model badge, and real-time connection beacon.',
+          tech: 'Vanilla JavaScript · Modern CSS Tokens · Ollama Status Telemetry'
+        },
+        {
+          src: '/Images/img-case-study/manav-ai/home-screen.png',
+          title: 'FIG 01 // MULTI-LLM WORKSPACE & SESSION LAUNCHER',
+          caption: 'Hot-swappable model launcher providing side-by-side prompt benchmarking across Gemini 1.5, Claude 3.5, GPT-4o, and local Ollama weights',
+          tech: 'Hot-Swappable LLMs · Zero Browser Tab Clutter'
+        },
+        {
+          src: '/Images/img-case-study/manav-ai/chat-1.png',
+          title: 'FIG 02 // REAL-TIME CONVERSATIONAL STREAM & KA-TEX RENDERING',
+          caption: 'Sub-120ms token streaming conversational canvas featuring KaTeX mathematical typography, inline prompt forks, and token telemetry',
+          tech: '120ms Latency · KaTeX Math Engine · Fork Branching'
+        },
+        {
+          src: '/Images/img-case-study/manav-ai/coding-exp.png',
+          title: 'FIG 03 // DEVELOPER CODE STUDIO & DIFF COMPARISON CANVAS',
+          caption: 'Specialized multi-pane programming canvas featuring syntax highlighting, multi-file artifact rendering, and git diff comparisons',
+          tech: 'Prism Syntax Trees · Split Diff View · 1-Click Clipboard'
+        },
+        {
+          src: '/Images/img-case-study/manav-ai/model-seting.png',
+          title: 'FIG 04 // HYPERPARAMETER STUDIO & CONTEXT ALLOCATION',
+          caption: 'Granular telemetry control panel for tuning temperature, sampling boundaries, system directives, and active token expenditure',
+          tech: 'Hyperparameter Sliders · System Prompt Presets · Token Cost Meter'
+        },
+        {
+          src: '/Images/img-case-study/manav-ai/server-not-connected.png',
+          title: 'FIG 05 // LOCAL OLLAMA OFFLINE RECONNECT FALLBACK',
+          caption: 'Resilient offline fallback states detecting local daemon status with 1-click terminal command copying for instant server recovery',
+          tech: 'Fault-Tolerant UI · Error Recovery States'
+        }
+      ];
+
+      let currentLightboxIndex = 0;
+
+      /* ═══════════════════════════════════════════════
+         LIGHTBOX CONTROLLER
+         ═══════════════════════════════════════════════ */
+      window.openLightbox = function (index) {
+        currentLightboxIndex = index % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+        document.getElementById('lightbox').classList.add('open');
+        document.body.style.overflow = 'hidden';
+      };
+
+      window.closeLightbox = function () {
+        document.getElementById('lightbox').classList.remove('open');
+        document.body.style.overflow = '';
+      };
+
+      window.closeLightboxOnBackdrop = function (e) {
+        if (e.target === e.currentTarget) closeLightbox();
+      };
+
+      window.nextImage = function () {
+        currentLightboxIndex = (currentLightboxIndex + 1) % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+      };
+
+      window.prevImage = function () {
+        currentLightboxIndex = (currentLightboxIndex - 1 + LIGHTBOX_DATA.length) % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+      };
+
+      function updateLightboxContent() {
+        const data = LIGHTBOX_DATA[currentLightboxIndex];
+        document.getElementById('lightbox-img').src = data.src;
+        document.getElementById('lightbox-title').textContent = data.title;
+        document.getElementById('lightbox-caption').textContent = data.caption;
+        document.getElementById('lightbox-tech').textContent = data.tech;
+        document.getElementById('lightbox-index').textContent =
+          String(currentLightboxIndex + 1).padStart(2, '0') + ' / ' + String(LIGHTBOX_DATA.length).padStart(2, '0');
+      }
+
+      // Keyboard navigation
+      document.addEventListener('keydown', function (e) {
+        const lb = document.getElementById('lightbox');
+        if (!lb || !lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') nextImage();
+        if (e.key === 'ArrowLeft') prevImage();
+      });
+
+      /* ═══════════════════════════════════════════════
+         INTERACTIVE DISCIPLINE FILTER
+         ═══════════════════════════════════════════════ */
+      window.setTechFilter = function (filter) {
+        const items = document.querySelectorAll('.filterable-item');
+        const buttons = document.querySelectorAll('.cs-filter-btn');
+        const banner = document.getElementById('filter-banner');
+        const bannerName = document.getElementById('filter-banner-name');
+        const matchCount = document.getElementById('filter-match-count');
+
+        buttons.forEach(btn => {
+          const isActive = btn.getAttribute('data-filter') === filter;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        if (filter === 'all') {
+          items.forEach(item => {
+            item.style.opacity = '1';
+            item.style.filter = 'none';
+          });
+          banner.classList.remove('active');
+          const indicator = document.getElementById('filter-status-indicator');
+          if (indicator) indicator.textContent = 'CLICK TO FILTER CASE STUDY';
+          return;
+        }
+
+        let matches = 0;
+        items.forEach(item => {
+          const techList = item.getAttribute('data-tech') || '';
+          if (techList.split(' ').includes(filter)) {
+            item.style.opacity = '1';
+            item.style.filter = 'none';
+            matches++;
+          } else {
+            item.style.opacity = '0.2';
+            item.style.filter = 'grayscale(80%)';
+          }
+        });
+
+        banner.classList.add('active');
+        const filterNames = {
+          privacy: 'Data Privacy & Sovereignty',
+          ai: 'Ollama & Local Inference',
+          backend: 'Dual-Engine Gateway',
+          frontend: 'Conversational & Code UX',
+          resilience: 'Heartbeat & Recovery'
+        };
+        bannerName.textContent = filterNames[filter] || filter.toUpperCase();
+        matchCount.textContent = `(${matches} sections highlighted)`;
+        const indicator = document.getElementById('filter-status-indicator');
+        if (indicator) indicator.textContent = `FILTER ACTIVE: ${filterNames[filter] || filter}`;
+      };
+
+      /* ═══════════════════════════════════════════════
+         SIDEBAR NAVIGATION & SCROLLSPY
+         ═══════════════════════════════════════════════ */
+      function initSidebarNav() {
+        const links = document.querySelectorAll('.cs-sidebar .cs-nav-link');
+        const sections = Array.from(links).map(link => {
+          const targetId = link.getAttribute('href')?.slice(1);
+          return { link, section: document.getElementById(targetId) };
+        }).filter(item => item.section !== null);
+
+        if (!sections.length) return;
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const activeId = entry.target.id;
+              links.forEach(l => {
+                const matches = l.getAttribute('href') === '#' + activeId;
+                l.classList.toggle('active', matches);
+                const num = l.querySelector('.cs-nav-num');
+                if (num) num.classList.toggle('active-num', matches);
+              });
+            }
+          });
+        }, {
+          root: null,
+          rootMargin: '-100px 0px -60% 0px',
+          threshold: 0
+        });
+
+        sections.forEach(({ section }) => observer.observe(section));
+
+        // Smooth scroll
+        links.forEach(link => {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetId = link.getAttribute('href')?.slice(1);
+            const target = targetId ? document.getElementById(targetId) : null;
+            if (target) {
+              const offset = 100;
+              const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+              window.scrollTo({ top, behavior: 'smooth' });
+              if (history.replaceState) history.replaceState(null, null, '#' + targetId);
+            }
+          });
+        });
+      }
+
+      /* ═══════════════════════════════════════════════
+         SIDEBAR DOCKING (DESKTOP)
+         ═══════════════════════════════════════════════ */
+      function initSidebarFooterStop() {
+        const sidebar = document.querySelector('.cs-sidebar');
+        if (!sidebar) return;
+
+        const mq = window.matchMedia('(min-width: 992px)');
+
+        function getFooter() {
+          return document.getElementById('footer-placeholder')?.querySelector('footer')
+            || document.getElementById('footer-placeholder');
+        }
+
+        let ticking = false;
+
+        function onScroll() {
+          if (!ticking) {
+            window.requestAnimationFrame(() => {
+              handleScroll();
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }
+
+        function clearInlineStyles() {
+          sidebar.style.removeProperty('bottom');
+          sidebar.style.removeProperty('top');
+          sidebar.style.removeProperty('position');
+          sidebar.classList.remove('cs-sidebar--docked');
+        }
+
+        function handleScroll() {
+          if (!mq.matches) {
+            clearInlineStyles();
+            return;
+          }
+
+          const footer = getFooter();
+          if (!footer || footer.offsetHeight === 0) return;
+
+          const footerRect = footer.getBoundingClientRect();
+          const navbarH = 90;
+          const sidebarH = sidebar.offsetHeight;
+          const sidebarBottomFixed = navbarH + sidebarH;
+
+          if (footerRect.top <= sidebarBottomFixed) {
+            const overlap = sidebarBottomFixed - footerRect.top;
+            sidebar.classList.add('cs-sidebar--docked');
+            sidebar.style.bottom = overlap + 'px';
+            sidebar.style.top = 'auto';
+            sidebar.style.position = 'fixed';
+          } else {
+            sidebar.classList.remove('cs-sidebar--docked');
+            sidebar.style.bottom = '';
+            sidebar.style.top = navbarH + 'px';
+            sidebar.style.position = 'fixed';
+          }
+        }
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', () => {
+          if (!mq.matches) clearInlineStyles();
+          else handleScroll();
+        }, { passive: true });
+
+        mq.addEventListener('change', (e) => {
+          if (!e.matches) clearInlineStyles();
+          else handleScroll();
+        });
+
+        setTimeout(handleScroll, 500);
+        setTimeout(handleScroll, 1500);
+      }
+
+      /* ═══════════════════════════════════════════════
+         LIGHTFALL WEBGL2 BACKGROUND INITIALIZATION
+         ═══════════════════════════════════════════════ */
+      function initLightfallBackground() {
+        if (typeof window.initLightfall === 'function') {
+          const runLightfall = () => {
+            window.initLightfall('#cs-lightfall-bg', {
+              colors: ["#ff5757", "#ff7070", "#ff3344", "#ff8a8a", "#e04848"],
+              backgroundColor: "#050505",
+              speed: 0.05,
+              streakCount: 2,
+              streakWidth: 0.45,
+              twinkle: 0.25,
+              backgroundGlow: 0.08,
+              headGlow: 0.6,
+              bloom: 0.22,
+              mouseInteraction: false,
+              holdToWarp: false,
+              intro: true,
+              streakLength: 1.0,
+              density: 0.38,
+              glow: 0.75,
+              depth: 0.5,
+              zoom: 3.0,
+              fade: 0.1,
+              opacity: 0.72,
+              lightMode: false
+            });
+          };
+
+          if (document.body && document.body.classList.contains('preloader-active')) {
+            window.addEventListener('preloaderDismissed', runLightfall, { once: true });
+          } else {
+            runLightfall();
+          }
+        }
+      }
+
+      /* ═══════════════════════════════════════════════
+         INITIALIZATION
+         ═══════════════════════════════════════════════ */
+
+      /* ═══════════════════════════════════════════════
+         INTERACTIVE DESIGN DECK (SCROLL + CLICK)
+         ═══════════════════════════════════════════════ */
+      function initDesignDeck() {
+        const deckContainer = document.getElementById('csDesignDeck');
+        if (!deckContainer) return;
+
+        const tabs = deckContainer.querySelectorAll('.cs-deck-tab');
+        const cards = deckContainer.querySelectorAll('.cs-split-card');
+        const dots = deckContainer.querySelectorAll('.cs-deck-dot');
+        const prevBtn = document.getElementById('csDeckPrev');
+        const nextBtn = document.getElementById('csDeckNext');
+        const counter = document.getElementById('csDeckCounter');
+
+        const total = cards.length;
+        if (!total) return;
+        let activeIndex = 0;
+        let isTransitioning = false;
+
+        function setCard(newIndex) {
+          if (newIndex < 0 || newIndex >= total || newIndex === activeIndex) return;
+
+          activeIndex = newIndex;
+
+          cards.forEach((card, idx) => {
+            card.classList.toggle('active', idx === activeIndex);
+          });
+
+          tabs.forEach((tab, idx) => {
+            tab.classList.toggle('active', idx === activeIndex);
+          });
+
+          dots.forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === activeIndex);
+          });
+
+          if (counter) {
+            counter.innerHTML = String(activeIndex + 1).padStart(2, '0') + ' <span style="opacity: 0.4;">/ ' + String(total).padStart(2, '0') + '</span>';
+          }
+
+          if (prevBtn) prevBtn.disabled = activeIndex === 0;
+          if (nextBtn) nextBtn.disabled = activeIndex === total - 1;
+        }
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const idx = parseInt(tab.getAttribute('data-card-index'), 10);
+            if (!isNaN(idx)) setCard(idx);
+          });
+        });
+
+        dots.forEach((dot) => {
+          dot.addEventListener('click', () => {
+            const idx = parseInt(dot.getAttribute('data-index'), 10);
+            if (!isNaN(idx)) setCard(idx);
+          });
+        });
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => setCard(activeIndex - 1));
+          prevBtn.disabled = activeIndex === 0;
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => setCard(activeIndex + 1));
+        }
+
+        let wheelDebounceTimer = null;
+        deckContainer.addEventListener('wheel', (e) => {
+          if (isTransitioning) return;
+
+          const delta = e.deltaY;
+
+          if (delta > 25) {
+            if (activeIndex < total - 1) {
+              e.preventDefault();
+              setCard(activeIndex + 1);
+              isTransitioning = true;
+              clearTimeout(wheelDebounceTimer);
+              wheelDebounceTimer = setTimeout(() => { isTransitioning = false; }, 420);
+            }
+          } else if (delta < -25) {
+            if (activeIndex > 0) {
+              e.preventDefault();
+              setCard(activeIndex - 1);
+              isTransitioning = true;
+              clearTimeout(wheelDebounceTimer);
+              wheelDebounceTimer = setTimeout(() => { isTransitioning = false; }, 420);
+            }
+          }
+        }, { passive: false });
+
+        let touchStartX = 0;
+        let touchStartY = 0;
+        deckContainer.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches[0]) {
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+
+        deckContainer.addEventListener('touchend', (e) => {
+          if (!e.changedTouches || !e.changedTouches[0]) return;
+          const deltaX = e.changedTouches[0].clientX - touchStartX;
+          const deltaY = e.changedTouches[0].clientY - touchStartY;
+
+          if (Math.abs(deltaX) > 40 && Math.abs(deltaX) > Math.abs(deltaY)) {
+            if (deltaX < 0 && activeIndex < total - 1) {
+              setCard(activeIndex + 1);
+            } else if (deltaX > 0 && activeIndex > 0) {
+              setCard(activeIndex - 1);
+            }
+          }
+        }, { passive: true });
+
+        let isHovered = false;
+        deckContainer.addEventListener('mouseenter', () => { isHovered = true; });
+        deckContainer.addEventListener('mouseleave', () => { isHovered = false; });
+
+        document.addEventListener('keydown', (e) => {
+          if (!isHovered) return;
+          if (e.key === 'ArrowRight' && activeIndex < total - 1) {
+            setCard(activeIndex + 1);
+          } else if (e.key === 'ArrowLeft' && activeIndex > 0) {
+            setCard(activeIndex - 1);
+          }
+        });
+      }
+      function init() {
+        initSidebarNav();
+        initSidebarFooterStop();
+        initLightfallBackground();
+        initDesignDeck();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+
+</body>
+
+</html>

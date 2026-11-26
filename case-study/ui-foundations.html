@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html class="scroll-smooth cs-page" lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>UI Foundations Case Study | Scalable Design System &amp; Tokens | Manav Tyagi</title>
+
+  <meta name="description"
+    content="UI Foundations UI/UX case study by Manav Tyagi: scalable design system with 120+ tokens, atomic component primitives, and 4x velocity gains." />
+  <meta name="keywords"
+    content="UI Foundations, Design System Case Study, Design Tokens, Atomic Design, Figma to Code, Manav Tyagi, CSS Custom Properties, WCAG AAA, Design Engineering" />
+  <meta name="author" content="Manav Tyagi">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://manavportfolio.in/case-study/ui-foundations.html" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Manav Tyagi Portfolio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="UI Foundations Case Study | Scalable Design System &amp; Design Tokens">
+  <meta property="og:description"
+    content="Learn how Manav Tyagi engineered a scalable design system with 120+ multi-tier design tokens, atomic component primitives, and WCAG AAA compliance.">
+  <meta property="og:url" content="https://manavportfolio.in/case-study/ui-foundations.html">
+  <meta property="og:image" content="https://manavportfolio.in/Images/img-case-study/ui-foundations/ui-foundation.png">
+  <meta property="og:image:secure_url"
+    content="https://manavportfolio.in/Images/img-case-study/ui-foundations/ui-foundation.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="UI Foundations Design System Architecture and Token System">
+  <meta property="article:published_time" content="2023-10-15T00:00:00Z">
+  <meta property="article:author" content="Manav Tyagi">
+  <meta property="article:section" content="Design Systems &amp; UI/UX Architecture">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UI Foundations Case Study | Scalable Design System &amp; Design Tokens">
+  <meta name="twitter:description"
+    content="Learn how Manav Tyagi engineered a scalable design system with 120+ multi-tier design tokens, atomic component primitives, and WCAG AAA compliance.">
+  <meta name="twitter:image" content="https://manavportfolio.in/Images/img-case-study/ui-foundations/ui-foundation.png">
+  <meta name="twitter:image:alt" content="UI Foundations Case Study Preview">
+
+  <!-- JSON-LD Structured Data: TechArticle & BreadcrumbList Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://manavportfolio.in/case-study/ui-foundations.html#article",
+        "headline": "UI Foundations Case Study — Scalable Design System & Multi-Tier Design Tokens",
+        "description": "A systematic approach to building enterprise design foundations: 120+ multi-tier design tokens, atomic component primitives, and fluid responsive design guidelines.",
+        "url": "https://manavportfolio.in/case-study/ui-foundations.html",
+        "image": "https://manavportfolio.in/Images/img-case-study/ui-foundations/ui-foundation.png",
+        "datePublished": "2023-10-15T00:00:00Z",
+        "dateModified": "2026-11-19T00:00:00Z",
+        "author": {
+          "@type": "Person",
+          "name": "Manav Tyagi",
+          "jobTitle": "UI/UX Designer",
+          "url": "https://manavportfolio.in/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Manav Tyagi",
+          "url": "https://manavportfolio.in/"
+        },
+        "mainEntityOfPage": "https://manavportfolio.in/case-study/ui-foundations.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://manavportfolio.in/case-study/ui-foundations.html#breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://manavportfolio.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Case Studies",
+            "item": "https://manavportfolio.in/projects.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "UI Foundations",
+            "item": "https://manavportfolio.in/case-study/ui-foundations.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/Images/logo/favicon-manav.png">
+  <link rel="apple-touch-icon" href="/Images/logo/favicon-manav.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Design System CSS (Root tokens) -->
+  <link rel="stylesheet" href="/css/common-css/common.css" />
+  <link rel="stylesheet" href="/css/common-css/responsive-global.css" />
+  <!-- Case Study V2 — Self-contained, no Tailwind dependency -->
+  <link rel="stylesheet" href="/css/all-css-files/case-study-v2.css" />
+  <link rel="stylesheet" href="/css/all-css-files/portfolio.css" />
+  <style>
+    :root {
+      --accent-color: #ff2438;
+      --accent-glow: rgba(255, 36, 56, 0.3);
+      --accent-dim: rgba(255, 36, 56, 0.12);
+      --accent-border: rgba(255, 36, 56, 0.35);
+    }
+  </style>
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- React 18 UMD (Matches project setup) -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+
+  <!-- Animation Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') {
+      var s = document.createElement('script'); s.defer = true;
+      s.src = '/_vercel/insights/script.js'; document.head.appendChild(s);
+    }
+  </script>
+  <!-- Client-Side SEO & UX Enhancer -->
+  <script src="/js/seo-enhancer.js" defer></script>
+  <!-- Sidebar Navigation Hovercard Popover -->
+  <script src="/js/nav-hovercard.js" defer></script>
+  <script src="/js/more-projects.js" defer></script>
+  <!-- Global Common Navigation Bar (Mounts into #navbar-placeholder) -->
+  <script src="/js/common-nav.js"></script>
+  <!-- Global Preloader Script (Executes First) -->
+  <script src="/js/preloader.js"></script>
+</head>
+
+<body class="preloader-active"
+  style="background-color: #050505; color: #ffffff; font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased;">
+  style="background-color: var(--primary-bg); color: var(--text-primary); font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;">
+
+  <!-- Global Preloader Placeholder (Loaded First on Frame 1) -->
+  <div id="preloader-placeholder">
+    <div class="cs-preloader" id="cs-preloader" role="status" aria-live="polite"
+      aria-label="Loading portfolio experience">
+      <!-- 6 Vertical Shutter Columns (Closing towards opposite directions) -->
+      <div class="cs-preloader-shutter" aria-hidden="true">
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 0;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 1;"></div>
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 2;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 3;"></div>
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 4;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 5;"></div>
+      </div>
+
+      <!-- Ambient glow orb -->
+      <div class="cs-preloader-ambient" aria-hidden="true">
+        <div class="cs-preloader-orb"></div>
+      </div>
+
+      <!-- Central identity & telemetry card -->
+      <div class="cs-preloader-content">
+        <div class="cs-preloader-brand">
+          <div class="cs-preloader-logo-ring">
+            <img src="/Images/logo/logo.svg" alt="Manav Tyagi Logo" class="cs-preloader-logo" width="36" height="36"
+              decoding="async" />
+            <div class="cs-preloader-spinner-ring" aria-hidden="true"></div>
+          </div>
+          <div class="cs-preloader-badge">
+            <span class="cs-preloader-beacon"></span>
+            <span class="cs-preloader-badge-text">CASE STUDY 05 &bull; DESIGN TOKENS</span>
+          </div>
+        </div>
+
+        <div class="cs-preloader-identity">
+          <h1 class="cs-preloader-hero-name" aria-label="UI Foundations">
+            <span class="preloader-word">
+              <span class="preloader-char" style="--char-i: 0;">U</span>
+              <span class="preloader-char" style="--char-i: 1;">I</span>
+            </span>
+            <span class="preloader-word">
+              <span class="preloader-char" style="--char-i: 2;">F</span>
+              <span class="preloader-char" style="--char-i: 3;">O</span>
+              <span class="preloader-char" style="--char-i: 4;">U</span>
+              <span class="preloader-char" style="--char-i: 5;">N</span>
+              <span class="preloader-char" style="--char-i: 6;">D</span>
+              <span class="preloader-char" style="--char-i: 7;">A</span>
+              <span class="preloader-char" style="--char-i: 8;">T</span>
+              <span class="preloader-char" style="--char-i: 9;">I</span>
+              <span class="preloader-char" style="--char-i: 10;">O</span>
+              <span class="preloader-char" style="--char-i: 11;">N</span>
+              <span class="preloader-char" style="--char-i: 12;">S</span>
+            </span>
+          </h1>
+          <div class="cs-preloader-status" id="cs-preloader-status">LOADING UI FOUNDATIONS...</div>
+        </div>
+
+        <div class="cs-preloader-progress-wrap">
+          <div class="cs-preloader-bar">
+            <div class="cs-preloader-fill" id="cs-preloader-fill" style="width: 0%;"></div>
+          </div>
+          <div class="cs-preloader-meta">
+            <span class="cs-preloader-percent" id="cs-preloader-percent">0%</span>
+            <span class="cs-preloader-ver">UI FOUNDATIONS // 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GLOBAL TOP NAVIGATION PLACEHOLDER ==================== -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Atmospheric Ambient Gradients -->
+  <div class="cs-ambient">
+    <div class="cs-ambient-orb cs-ambient-orb--1"></div>
+    <div class="cs-ambient-orb cs-ambient-orb--2"></div>
+    <div class="cs-ambient-orb cs-ambient-orb--3"></div>
+  </div>
+
+  <!-- Lightfall WebGL2 Interactive Background Layer (Root Background: Strictly behind content) -->
+  <div id="cs-lightfall-bg" class="cs-lightfall-container" aria-hidden="true">
+    <canvas class="lightfall-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <!-- ==================== LEFT: FIXED SIDEBAR ==================== -->
+  <aside class="cs-sidebar">
+    <!-- Top Brand, Project Identity & Navigation -->
+    <div>
+      <!-- Back to Projects Pill -->
+      <div class="cs-sidebar-back-wrap">
+        <a href="/projects.html" class="cs-sidebar-back-btn">
+          <i class="bi bi-arrow-left"></i>
+          <span>ALL PROJECTS</span>
+          <span class="cs-sidebar-back-tag">ESC</span>
+        </a>
+      </div>
+
+      <!-- Project Identity Header -->
+      <div class="cs-sidebar-project-block">
+        <div class="cs-sidebar-badge">
+          <span class="cs-sidebar-badge-dot"></span>
+          <span>CASE STUDY // 05 &bull; DESIGN SYSTEMS</span>
+        </div>
+        <h2 class="cs-sidebar-title">UI FOUNDATIONS</h2>
+        <p class="cs-sidebar-desc">Scalable Design Tokens, Component Primitives &amp; System Architecture</p>
+        <div class="cs-sidebar-chips">
+          <span class="cs-sidebar-chip"><i class="bi bi-layers-fill"></i> Design Tokens</span>
+          <span class="cs-sidebar-chip"><i class="bi bi-lightning-charge"></i> 4x Velocity</span>
+          <span class="cs-sidebar-chip"><i class="bi bi-calendar-check"></i> 2024</span>
+        </div>
+      </div>
+
+      <!-- Table of Contents Column Header -->
+      <div class="cs-sidebar-nav-header">
+        <span>CONTENTS</span>
+        <span>SECTION</span>
+      </div>
+
+      <!-- Section Navigation -->
+      <nav id="sidebar-nav" class="cs-sidebar-nav" aria-label="Case Study Navigation">
+        <a class="cs-nav-link active" href="#section-hero">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">01</span>
+            <span class="cs-nav-text">FULL OVERVIEW</span>
+          </div>
+          <span class="cs-nav-tag">OVERVIEW</span>
+        </a>
+        <a class="cs-nav-link" href="#section-problem-outcome">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">02</span>
+            <span class="cs-nav-text">PROBLEM &amp; OUTCOME</span>
+          </div>
+          <span class="cs-nav-tag">CHALLENGE</span>
+        </a>
+        <a class="cs-nav-link" href="#section-design-breakdown">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">03</span>
+            <span class="cs-nav-text">DESIGN SOLUTIONS</span>
+          </div>
+          <span class="cs-nav-tag">WALKTHROUGH</span>
+        </a>
+        <a class="cs-nav-link" href="#section-design-system">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">04</span>
+            <span class="cs-nav-text">DESIGN SYSTEM</span>
+          </div>
+          <span class="cs-nav-tag">SYSTEM</span>
+        </a>
+        <a class="cs-nav-link" href="#section-results">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">05</span>
+            <span class="cs-nav-text">OUTCOMES &amp; IMPACT</span>
+          </div>
+          <span class="cs-nav-tag">RESULTS</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Status & Author Widget -->
+    <div class="cs-sidebar-footer-widget">
+      <div class="cs-sidebar-author-row">
+        <div class="cs-sidebar-avatar-wrap">
+          <img src="/Images/profile/manav-portrait.png" alt="Manav Tyagi" class="cs-sidebar-avatar-img"
+            decoding="async" />
+        </div>
+        <div class="cs-sidebar-author-info">
+          <div class="cs-sidebar-author-name">
+            <span>Manav Tyagi</span>
+            <i class="bi bi-patch-check-fill" style="color: var(--accent-color); font-size: 11px;"
+              title="Verified Designer"></i>
+          </div>
+          <div class="cs-sidebar-author-role">UI/UX Designer</div>
+        </div>
+      </div>
+      <div class="cs-sidebar-meta-list">
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">DELIVERABLE</span>
+          <span class="cs-sidebar-meta-value">Enterprise Tokens &amp; Kit</span>
+        </div>
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">LOCATION</span>
+          <span class="cs-sidebar-meta-value">New Delhi, India (IST)</span>
+        </div>
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">LIVE STATUS</span>
+          <span class="cs-sidebar-meta-value cs-status-live">
+            <span class="cs-live-beacon"></span>
+            4x Velocity &bull; Zero Drift
+          </span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== RIGHT: SCROLLABLE CONTENT ==================== -->
+  <main class="cs-content cs-space-y-xl">
+
+    <!-- SECTION 00: HERO & SHOWCASE -->
+    <section id="section-hero" style="position: relative; padding-top: 1rem; scroll-margin-top: 3rem;">
+      <!-- Atmospheric Glow -->
+      <div class="cs-hero-glow"></div>
+
+      <!-- 2-Grid Overview: Image Left, Content Right -->
+      <div class="cs-hero-bento">
+        <div class="cs-hero-bento-left">
+          <!-- Showcase Bezel -->
+          <div class="cs-glass-bezel cs-showcase-wrap filterable-item"
+            data-tech="tokens figma css accessibility atomic inter" onclick="openLightbox(0)"
+            style="padding: 0.75rem; box-shadow: 0 25px 50px rgba(0,0,0,0.5);">
+            <!-- Status Pill Header -->
+            <div class="cs-showcase-status">
+              <div class="cs-status-left">
+                <div class="cs-ping">
+                  <span class="cs-ping-ring"></span>
+                  <span class="cs-ping-dot"></span>
+                </div>
+                <span class="cs-status-label">PRODUCTION SYSTEM // TOKENS V2.0</span>
+              </div>
+              <div class="cs-status-right">
+                <span class="cs-latency">VELOCITY: <span class="cs-latency-val">4x Faster</span></span>
+                <span class="cs-density-badge">WCAG AAA COMPLIANT</span>
+              </div>
+            </div>
+
+            <!-- Image Frame with Scanline -->
+            <div class="cs-img-frame">
+              <div class="cs-scanline"></div>
+              <img alt="UI Foundations High-Fidelity Design System Showcase Mockup"
+                src="/Images/img-case-study/ui-foundations/banner-2.png" decoding="async" />
+              <!-- Hover Expand -->
+              <div class="cs-expand-overlay">
+                <span class="cs-expand-pill">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M15 3h6m0 0v6m0-6L14 10M9 21H3m0 0v-6m0 6l7-7" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                  CLICK TO EXPAND // HIGH-RES INSPECT
+                </span>
+              </div>
+            </div>
+
+            <!-- Fig Label -->
+            <div class="cs-fig-bar">
+              <span class="cs-fig-title">
+                UI Foundations — Multi-Tier Design Tokens &amp; Component Primitives
+                <span style="font-size: 10px; color: var(--accent-color); opacity: 0.8; margin-left: 0.5rem;">↗ PREVIEW
+                  FULLSCREEN</span>
+              </span>
+              <span class="cs-fig-num">FIG 00 // HERO BANNER</span>
+            </div>
+          </div>
+
+          <!-- Executive Stats Matrix -->
+          <div class="cs-overview-grid filterable-item" data-tech="tokens figma accessibility components">
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">140<span>+</span></div>
+              <div class="cs-stat-label">Design Tokens Exported</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">45<span>+</span></div>
+              <div class="cs-stat-label">Production Ready Components</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">100<span>%</span></div>
+              <div class="cs-stat-label">WCAG AAA Color Contrast</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">3.2<span>x</span></div>
+              <div class="cs-stat-label">Faster Dev Handoff Velocity</div>
+            </div>
+          </div>
+
+
+          <!-- Quick Highlights & Metadata -->
+        </div><!-- /.cs-hero-bento-left -->
+
+        <div class="cs-hero-bento-right">
+          <div class="cs-glass-card cs-p-6 cs-mt-6 cs-space-y filterable-item"
+            data-tech="tokens figma accessibility components css">
+            <h2
+              style="font-size: clamp(1.4rem, 2.5vw, 1.85rem); font-weight: 700; letter-spacing: -0.025em; color: #fff; margin: 0; line-height: 1.2;">
+              UI Foundations: Scalable Mathematical Design Tokens &amp; Multi-Brand System
+            </h2>
+
+            <p style="font-size: 0.9375rem; color: var(--cs-muted); line-height: 1.7; margin: 0;">
+              A multi-tiered, mathematical design system engineered to establish <span class="cs-highlight">flawless
+                coherence across multi-product enterprise ecosystems</span>. By architecting 140+ semantic design
+              tokens—spanning mathematical 4px/8px spatial rhythms, fluid clamp typography, WCAG AAA accessible color
+              contrasts, and glassmorphic elevation tokens—UI Foundations creates an unbreakable contract between Figma
+              design files and production codebases.
+            </p>
+
+            <div class="cs-pills-row" style="margin-top: 1rem;">
+              <span class="cs-pill cs-pill--accent"
+                style="border-color: rgba(255,36,56,0.3); color: #ff2438; background: rgba(255,36,56,0.08);">Impact:
+                style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background:
+                rgba(var(--accent-rgb), 0.08);">Impact:
+                3.2x
+                Dev Handoff Velocity</span>
+              <span class="cs-pill cs-pill--white">Architecture: 140+ Design Tokens</span>
+              <span class="cs-pill cs-pill--green">Accessibility: 100% WCAG AAA</span>
+              <span class="cs-pill cs-pill--muted">Multi-Brand Architecture</span>
+            </div>
+
+            <!-- Structured Metadata Grid -->
+            <div class="cs-meta-grid"
+              style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06);">
+              <div style="border-bottom: 1px solid rgba(31,31,37,1); padding-bottom: 1rem;">
+                <span class="cs-meta-label">Industry</span>
+                <span class="cs-meta-value">Design Systems, Developer Platform Infrastructure &amp; Accessibility</span>
+              </div>
+              <div style="border-bottom: 1px solid rgba(31,31,37,1); padding-bottom: 1rem;">
+                <span class="cs-meta-label">My Role</span>
+                <span class="cs-meta-value">UI/UX Designer</span>
+              </div>
+              <div>
+                <span class="cs-meta-label">Timeline</span>
+                <span class="cs-meta-value">6 Weeks (Design Token Taxonomy, Component Audit, WCAG AAA Validation)</span>
+              </div>
+              <div>
+                <span class="cs-meta-label">Project Scope</span>
+                <span class="cs-meta-value">140+ Tokens, 45+ Production Components, Responsive Viewport Grid</span>
+              </div>
+              <div class="cs-meta-full">
+                <span class="cs-meta-label" style="margin-bottom: 0.5rem;">Tools &amp; Technologies</span>
+                <div class="cs-tools-row">
+                  <span class="cs-tool-tag">Figma Tokens Studio</span>
+                  <span class="cs-tool-tag">W3C Design Token Spec</span>
+                  <span class="cs-tool-tag">CSS Custom Properties</span>
+                  <span class="cs-tool-tag">Atomic Design</span>
+                  <span class="cs-tool-tag">WCAG AAA Accessibility</span>
+                  <span class="cs-tool-tag">Container Queries</span>
+                  <span class="cs-tool-tag">Fluid Typography Clamp</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div><!-- /.cs-hero-bento-right -->
+      </div><!-- /.cs-hero-bento -->
+    </section>
+
+    <!-- ==================== SECTION 02: PROBLEM & PROPOSED OUTCOME ==================== -->
+    <section id="section-problem-outcome" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">02 // CHALLENGE &amp; STRATEGY</span>
+        <h2 class="cs-section-title">Problem &amp; Proposed Outcome</h2>
+      </div>
+
+      <!-- Comparative Matrix -->
+      <div class="cs-po-container">
+        <div class="cs-po-grid">
+          <!-- The Problem -->
+          <div class="cs-po-card cs-po-card--problem filterable-item" data-tech="research tokens">
+            <div class="cs-po-header">
+              <span class="cs-po-badge cs-po-badge--problem">
+                <i class="bi bi-exclamation-triangle-fill"></i> THE FRICTION POINT
+              </span>
+              <span style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(249,115,22,0.8);">DESIGN-CODE
+                DEBT</span>
+            </div>
+            <h3 class="cs-po-title">Fragmented Styling &amp; Design Debt Proliferation</h3>
+            <p class="cs-po-desc">
+              Rapid product iteration across multiple frontend engineering squads caused severe design debt: 28
+              divergent button styles, hardcoded magic pixel numbers, missing accessibility focus rings, and endless QA
+              ping-pong during dev handoff.
+            </p>
+            <ul class="cs-po-list">
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Magic Number Proliferation:</strong> Frontend codebases contained 35+ non-standard margin
+                  values, creating visual inconsistency.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Accessibility Violations:</strong> Low-contrast gray text on dark cards and invisible
+                  keyboard focus rings failed WCAG auditing.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Engineering Rework:</strong> Developers spent up to 30% of each sprint rebuilding
+                  redundant UI components from scratch.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Proposed Outcome -->
+          <div class="cs-po-card cs-po-card--outcome filterable-item" data-tech="tokens figma components">
+            <div class="cs-po-header">
+              <span class="cs-po-badge cs-po-badge--outcome">
+                <i class="bi bi-bullseye"></i> THE PROPOSED OUTCOME
+              </span>
+              <span style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(255,36,56,0.8);">MATHEMATICAL
+                <span
+                  style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(var(--accent-rgb), 0.8);">MATHEMATICAL
+                  DESIGN TOKENS</span>
+            </div>
+            <h3 class="cs-po-title">Unified Token Hierarchy &amp; WCAG AAA Architecture</h3>
+            <p class="cs-po-desc">
+              Establish an atomic design system powered by mathematical 4px/8px tokens, fluid clamp typography, 100%
+              WCAG AAA accessible states, and an automated Figma-to-code component synchronization pipeline.
+            </p>
+            <ul class="cs-po-list">
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>140+ Scalable Tokens:</strong> Mathematical primitives for color, typography, elevation,
+                  and radius packaged as JSON, CSS, and SCSS.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>45+ Production Components:</strong> Fully audited atoms and molecules with built-in hover,
+                  active, focus-visible, and disabled states.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>3.2x Dev Handoff Velocity:</strong> Zero-friction handoff pipeline cutting frontend
+                  styling implementation time by over 60%.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Stakeholder Persona Cards -->
+        <div class="cs-glass-card cs-p-6 filterable-item" data-tech="tokens figma accessibility components">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+            <h4
+              style="font-size: 0.8125rem; font-family: var(--cs-font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); margin: 0;">
+              Stakeholders Addressed &amp; User Personas
+            </h4>
+            <span
+              style="font-size: 10px; font-family: var(--cs-font-mono); color: var(--cs-muted); background: rgba(255,255,255,0.04); padding: 0.2rem 0.6rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.06);">
+              USER PERSONAS // RESEARCH
+            </span>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Lead UI/UX
+                Designers</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Demand a single
+                source of truth across 4 product suites with tokenized color, spacing, and typographic clamps.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Staff Frontend
+                Engineers</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Require 1:1 CSS
+                custom properties mapping to Figma tokens, eliminating arbitrary hex values and CSS bloat.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Accessibility
+                Specialists</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Demand 100% WCAG AAA
+                color contrast ratios and keyboard focus rings built into every atom and molecule.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Design
+                Technologists</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Rely on automated
+                W3C Design Token Studio exports that synchronize tokens across Git repositories seamlessly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 03: INTERACTIVE DESIGN BREAKDOWN ==================== -->
+    <section id="section-design-breakdown" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">03 // INTERACTIVE DESIGN WALKTHROUGH</span>
+        <h2 class="cs-section-title">Design Solutions &amp; High-Fidelity Walkthrough</h2>
+      </div>
+
+      <p class="cs-editorial-lead" style="margin-bottom: 1.5rem;">
+        Examine the atomic design system architecture below. Click tabs or scroll inside the frame to navigate each core
+        system pillar, its architectural role, and the engineering friction it eliminated.
+      </p>
+
+      <div class="cs-deck-container" id="csDesignDeck">
+
+        <!-- Deck Navigation Tabs & Controls -->
+        <div class="cs-deck-toolbar">
+          <div class="cs-deck-tabs-wrap">
+            <button class="cs-deck-tab active" data-card-index="0">
+              <span class="cs-deck-tab-num">01</span>
+              <span class="cs-deck-tab-name">Design Token Scale</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="1">
+              <span class="cs-deck-tab-num">02</span>
+              <span class="cs-deck-tab-name">Component Matrix</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="2">
+              <span class="cs-deck-tab-num">03</span>
+              <span class="cs-deck-tab-name">Responsive Grid</span>
+            </button>
+          </div>
+
+          <div class="cs-deck-controls">
+            <span class="cs-deck-counter" id="csDeckCounter">01 <span style="opacity: 0.4;">/ 03</span></span>
+            <div class="cs-deck-nav-btns">
+              <button class="cs-deck-btn" id="csDeckPrev" aria-label="Previous design card"
+                title="Previous screen (Left Arrow)" disabled>
+                <i class="bi bi-chevron-left"></i>
+              </button>
+              <button class="cs-deck-btn" id="csDeckNext" aria-label="Next design card"
+                title="Next screen (Right Arrow)">
+                <i class="bi bi-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards Deck Container -->
+        <div class="cs-deck-stage" id="csDeckStage">
+
+          <!-- CARD 01 -->
+          <article class="cs-split-card active" data-index="0">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 01 // TOKEN PRIMITIVES</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(1)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(1)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/ui-foundations/ui-case-banner.png"
+                  alt="UI Foundations Token Architecture & Spacing Grid" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Mathematical Token Architecture &bull; 4px / 8px Spatial Rhythm</span>
+                <span class="cs-media-tech">Semantic Color Tokens &bull; WCAG AAA Contrast</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(255,36,56,0.3); color: #ff2438; background: rgba(255,36,56,0.1);">STEP 01 OF
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background:
+                  rgba(var(--accent-rgb), 0.1);">STEP 01 OF
+                  03</span>
+                <span class="cs-card-role-badge">TOKEN INFRASTRUCTURE</span>
+              </div>
+              <h3 class="cs-card-title">Design Token Architecture &amp; Spacing Primitives</h3>
+              <p class="cs-card-summary">
+                A mathematical token taxonomy formalizing 4px/8px spatial scales, fluid typography clamps, and semantic
+                color roles across light and dark viewports.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(255,36,56,0.15); color: #ff2438;">
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-grid-3x3-gap-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Acts as the bedrock foundation for all UI development. Replaces hardcoded pixel values with semantic
+                  variables (`--space-4`, `--color-surface-elevated`, `--radius-md`), enabling instantaneous
+                  platform-wide theming without rewriting components.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(16,185,129,0.15); color: #10b981;">
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Hardcoded CSS Magic Numbers:</strong> Banished ad-hoc CSS rules across engineering
+                  teams, standardizing spacing and cutting production CSS bundle payloads by <strong>42%</strong>.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: #ff2438;"></i> 4px / 8px
+                  <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                    4px / 8px
+                    Spatial Rhythm</span>
+                  <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: #ff2438;"></i> Semantic
+                    <span class="cs-card-chip"><i class="bi bi-check-circle-fill"
+                        style="color: var(--accent-color);"></i> Semantic
+                      Light / Dark Variables</span>
+                    <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: #ff2438;"></i> -42% CSS
+                      <span class="cs-card-chip"><i class="bi bi-graph-up-arrow"
+                          style="color: var(--accent-color);"></i> -42% CSS
+                        Weight</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 02 -->
+          <article class="cs-split-card" data-index="1">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 02 // COMPONENT SUITE</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(2)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(2)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/ui-foundations/ui-foundation.png"
+                  alt="UI Foundations Component Library & States" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Production Atom &amp; Molecule Suite &bull; Complete Interactive
+                  States</span>
+                <span class="cs-media-tech">Default &bull; Hover &bull; Active &bull; Focus-Visible &bull;
+                  Disabled</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(255,36,56,0.3); color: #ff2438; background: rgba(255,36,56,0.1);">STEP 02 OF
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background:
+                  rgba(var(--accent-rgb), 0.1);">STEP 02 OF
+                  03</span>
+                <span class="cs-card-role-badge">COMPONENT ARCHITECTURE</span>
+              </div>
+              <h3 class="cs-card-title">Component Library &amp; Interactive State Matrix</h3>
+              <p class="cs-card-summary">
+                A hardened production library of 45+ UI atoms and molecules specifying comprehensive interactive
+                behavior, keyboard navigation, and focus rings.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(255,36,56,0.15); color: #ff2438;">
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-collection-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Standardizes buttons, inputs, segmented controls, modal sheets, and notifications. Each element
+                  includes fully mapped interactive states so developers never deploy buttons without accessible focus
+                  indicators or disabled cursor styles.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(16,185,129,0.15); color: #10b981;">
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Missing Edge States &amp; Accessibility Bugs:</strong> Guaranteed <strong>100% WCAG
+                    AAA focus compliance</strong>, preventing regressions and reducing design-to-engineering QA tickets
+                  by <strong>74%</strong>.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: #ff2438;"></i> 45+
+                  <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                    45+
+                    Production Atoms</span>
+                  <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: #ff2438;"></i> WCAG AAA
+                    <span class="cs-card-chip"><i class="bi bi-check-circle-fill"
+                        style="color: var(--accent-color);"></i> WCAG AAA
+                      Focus Rings</span>
+                    <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: #ff2438;"></i> -74% QA
+                      <span class="cs-card-chip"><i class="bi bi-graph-up-arrow"
+                          style="color: var(--accent-color);"></i> -74% QA
+                        Re-tickets</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 03 -->
+          <article class="cs-split-card" data-index="2">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 03 // RESPONSIVE GRID</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(3)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(3)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/ui-foundations/banner-2.png"
+                  alt="UI Foundations Cross-Platform Layout Standards" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Fluid Container Queries &bull; Responsive Layout Standards</span>
+                <span class="cs-media-tech">Mobile (320px) to Ultra-Wide (4K) &bull; Zero Layout Shift</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(255,36,56,0.3); color: #ff2438; background: rgba(255,36,56,0.1);">STEP 03 OF
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background:
+                  rgba(var(--accent-rgb), 0.1);">STEP 03 OF
+                  03</span>
+                <span class="cs-card-role-badge">RESPONSIVE STANDARDS</span>
+              </div>
+              <h3 class="cs-card-title">Cross-Platform Responsive Layout Standards</h3>
+              <p class="cs-card-summary">
+                A responsive viewport orchestration system leveraging CSS container queries and fluid clamp typography
+                for resilient cross-platform scaling.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(255,36,56,0.15); color: #ff2438;">
+                    style="background: rgba(var(--accent-rgb), 0.15); color: var(--accent-color);">
+                    <i class="bi bi-aspect-ratio-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Dictates how components adapt across 320px mobile viewports, tablet foldables, desktop displays, and
+                  4K ultra-wide monitors. Standardizes container query thresholds so cards self-reorganize without media
+                  query bloat.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(16,185,129,0.15); color: #10b981;">
+                    style="background: rgba(var(--cs-green-rgb), 0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Breakpoint Fragility &amp; Layout Shift:</strong> Achieved a <strong>0.00
+                    Cumulative Layout Shift (CLS)</strong> score and accelerated frontend cross-device feature velocity
+                  by <strong>3.2x</strong>.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: #ff2438;"></i> Fluid
+                  <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                    Fluid
+                    Container Queries</span>
+                  <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: #ff2438;"></i> 0.00 CLS
+                    <span class="cs-card-chip"><i class="bi bi-check-circle-fill"
+                        style="color: var(--accent-color);"></i> 0.00 CLS
+                      Layout Stability</span>
+                    <span class="cs-card-chip"><i class="bi bi-graph-up-arrow" style="color: #ff2438;"></i> 3.2x Handoff
+                      <span class="cs-card-chip"><i class="bi bi-graph-up-arrow"
+                          style="color: var(--accent-color);"></i> 3.2x Handoff
+                        Speed</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Bottom Deck Footer -->
+        <div class="cs-deck-footer">
+          <div class="cs-deck-dots" id="csDeckDots">
+            <span class="cs-deck-dot active" data-index="0" title="Slide 01"></span>
+            <span class="cs-deck-dot" data-index="1" title="Slide 02"></span>
+            <span class="cs-deck-dot" data-index="2" title="Slide 03"></span>
+          </div>
+          <div class="cs-deck-hint">
+            <i class="bi bi-mouse" style="color: #ff2438;"></i>
+            <i class="bi bi-mouse" style="color: var(--accent-color);"></i>
+            <span>Scroll inside card or use &larr; &rarr; arrows / tabs to navigate</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 04: DESIGN SYSTEM ==================== -->
+    <section id="section-design-system" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">04 // DESIGN SYSTEM &amp; TOKENS</span>
+        <h2 class="cs-section-title">Design System Specification</h2>
+      </div>
+
+      <p style="color: var(--cs-muted); line-height: 1.6; margin-bottom: 2rem;">
+        The UI Foundations token engine operates on strict 4px/8px spatial cadence, liquid glassmorphic elevation
+        formulas, and fluid typographic clamps.
+      </p>
+
+      <div class="cs-glass-card cs-p-8 cs-space-y-lg filterable-item" data-tech="tokens css inter atomic">
+        <!-- Color Palette -->
+        <div class="filterable-item" data-tech="tokens css">
+          <span class="cs-meta-label" style="margin-bottom: 1rem;">Core Token Palette</span>
+          <div class="cs-color-grid">
+            <div>
+              <div class="cs-color-swatch cs-color-swatch--accent"></div>
+              <div class="cs-color-hex">#ff5757</div>
+              <div class="cs-color-name">--accent-color</div>
+            </div>
+            <div>
+              <div class="cs-color-swatch cs-color-swatch--dark"></div>
+              <div class="cs-color-hex">#050505</div>
+              <div class="cs-color-name">--primary-bg</div>
+            </div>
+            <div>
+              <div class="cs-color-swatch cs-color-swatch--secondary"></div>
+              <div class="cs-color-hex">#0a0a0a</div>
+              <div class="cs-color-name">--secondary-bg</div>
+            </div>
+            <div>
+              <div class="cs-color-swatch cs-color-swatch--green"></div>
+              <div class="cs-color-hex">#00D26A</div>
+              <div class="cs-color-name">--success-green</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography -->
+        <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 1.5rem;" class="filterable-item"
+          data-tech="inter css">
+          <span class="cs-meta-label" style="margin-bottom: 0.75rem;">Typography System (Inter &amp; JetBrains
+            Mono)</span>
+          <div class="cs-type-grid-2col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+            <div class="cs-type-card">
+              <div class="cs-type-label">PRIMARY HEADINGS &amp; INTERFACE [INTER]</div>
+              <div class="cs-type-name">Inter Variable</div>
+              <div class="cs-type-desc">High optical clarity with tailored letter-spacing and tall x-height designed for
+                fast visual parsing across high-density layouts.</div>
+            </div>
+            <div class="cs-type-card cs-type-card--accent">
+              <div class="cs-type-label">CODE TOKENS &amp; LINING NUMERALS [JETBRAINS]</div>
+              <div class="cs-type-name cs-type-name--mono">JetBrains Mono</div>
+              <div class="cs-type-desc">Fixed-width characters ensuring column-aligned metric telemetry, code variables,
+                and token value documentation.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buttons & Inputs -->
+        <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 1.5rem;" class="filterable-item"
+          data-tech="atomic css">
+          <span class="cs-meta-label" style="margin-bottom: 1rem;">Component Actions &amp; Interactive Spec
+            Search</span>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
+            <button class="cs-btn-primary">Inspect Design Tokens</button>
+            <button class="cs-btn-secondary">View Component Library</button>
+            <div class="cs-search-demo">
+              <input class="cs-search-input" type="text" value="--radius-md: 16px; --accent-glow" readonly
+                placeholder="Search token identifier...">
+              <span class="cs-search-shortcut">⌘K</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 05: OUTCOMES & IMPACT ==================== -->
+    <section id="section-results" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">05 // OUTCOMES &amp; IMPACT</span>
+        <h2 class="cs-section-title">Design Velocity, Token Impact &amp; Metrics</h2>
+      </div>
+
+      <!-- Testimonial Quote -->
+      <div class="cs-glass-card cs-p-8 cs-quote-card cs-mb-10 filterable-item"
+        data-tech="tokens figma css accessibility atomic inter">
+        <div class="cs-quote-glow"></div>
+        <blockquote class="cs-quote-text">
+          &ldquo;UI Foundations proves that great digital design isn&apos;t just surface decoration—it is an engineering
+          discipline. Standardizing 120+ design tokens and bridging Figma styles directly to native CSS variables
+          accelerated cross-team design velocity by 4x while eliminating style drift permanently.&rdquo;
+        </blockquote>
+        <div class="cs-quote-footer">
+          <div>
+            <div class="cs-quote-name">Design Systems Architecture Review</div>
+            <div class="cs-quote-role">Scalable Frontend &amp; Token Architecture Benchmark</div>
+          </div>
+          <div class="cs-verified-badge">SYSTEM EVALUATION // 5.0 RATING</div>
+        </div>
+      </div>
+
+      <!-- Key Learnings -->
+      <div style="color: var(--cs-muted); line-height: 1.7; margin-bottom: 3rem;">
+        <h3 style="font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.015em; margin-bottom: 0.75rem;">
+          Key Learnings &amp; Systemic Takeaway</h3>
+        <p style="margin: 0;">
+          Building scalable design foundations reinforced that <span class="cs-highlight">design consistency is an
+            outcome of rigorous token architecture, not manual discipline</span>. When design and engineering teams
+          share an immutable design language codified into native CSS custom properties, velocity compounds with every
+          new feature shipped.
+        </p>
+      </div>
+
+      <!-- End Links -->
+      <div class="cs-end-links">
+        <a class="cs-end-link" href="/index.html">
+          <span>←</span> BACK TO MAIN PORTFOLIO
+        </a>
+        <a class="cs-end-btn" href="#section-hero">
+          <span>BACK TO TOP // OVERVIEW</span>
+          <span>↑</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== MORE PROJECTS (Case Study Pages Only) ==================== -->
+    <div id="more-projects-placeholder"></div>
+
+  </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="cs-lightbox" id="lightbox" onclick="closeLightboxOnBackdrop(event)">
+    <div class="cs-lightbox-glow">
+      <div class="cs-lightbox-glow-orb"></div>
+    </div>
+    <div class="cs-lightbox-panel" onclick="event.stopPropagation()">
+      <!-- Header -->
+      <div class="cs-lightbox-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span class="cs-lightbox-index" id="lightbox-index">01 / 04</span>
+          <span class="cs-lightbox-title" id="lightbox-title">FIG 00 // HERO BANNER - HIGH RESOLUTION VIEW</span>
+        </div>
+        <div class="cs-lightbox-controls">
+          <div
+            style="display: flex; align-items: center; gap: 0.25rem; border-right: 1px solid rgba(38,38,46,1); padding-right: 0.75rem;">
+            <button class="cs-lightbox-nav-btn" onclick="prevImage()" aria-label="Previous image"
+              title="Previous (Left Arrow)">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="cs-lightbox-nav-btn" onclick="nextImage()" aria-label="Next image"
+              title="Next (Right Arrow)">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+          <button class="cs-lightbox-close" onclick="closeLightbox()">
+            <span style="font-size: 10px; opacity: 0.7;">ESC</span>
+            <span style="font-size: 0.875rem; font-weight: 600; line-height: 1;">✕</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Image Area -->
+      <div class="cs-lightbox-body">
+        <img id="lightbox-img" alt="Expanded High-Res Case Study Screen"
+          src="/Images/img-case-study/ui-foundations/ui-foundation.png" decoding="async" />
+        <!-- Side Navigation -->
+        <button class="cs-lightbox-side-btn cs-lightbox-side-btn--prev" onclick="prevImage()"
+          aria-label="Previous image">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button class="cs-lightbox-side-btn cs-lightbox-side-btn--next" onclick="nextImage()" aria-label="Next image">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Footer -->
+      <div class="cs-lightbox-footer">
+        <div class="cs-lightbox-caption">
+          <span class="cs-lightbox-caption-dot"></span>
+          <span id="lightbox-caption">UI Foundations — Design System &amp; Token Architecture</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <span class="cs-lightbox-tech" id="lightbox-tech">Tokens Studio · Modern CSS · Atomic Design</span>
+          <span class="cs-lightbox-hint">ARROWS TO NAVIGATE · ESC TO CLOSE</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="/js/lightfall.js"></script>
+
+  <!-- Case Study V2 — Self-contained JS -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ═══════════════════════════════════════════════
+         LIGHTBOX IMAGE DATA (UI FOUNDATIONS ASSETS)
+         ═══════════════════════════════════════════════ */
+      const LIGHTBOX_DATA = [
+        {
+          src: '/Images/img-case-study/ui-foundations/ui-case-banner.png',
+          title: 'FIG 00 // HERO BANNER — SYSTEM OVERVIEW',
+          caption: 'UI Foundations Design System Architecture & Multi-Tier Token Dashboard',
+          tech: 'Tokens Studio · CSS Variables · Atomic Design'
+        },
+        {
+          src: '/Images/img-case-study/ui-foundations/ui-case-banner.png',
+          title: 'FIG 01 // DESIGN TOKEN ARCHITECTURE & SPACING PRIMITIVES',
+          caption: 'Mathematical token taxonomy formalizing 4px/8px spatial scales, fluid typography clamps, and semantic color roles',
+          tech: '4px / 8px Spatial Rhythm · Semantic Variables · -42% CSS Weight'
+        },
+        {
+          src: '/Images/img-case-study/ui-foundations/ui-foundation.png',
+          title: 'FIG 02 // COMPONENT LIBRARY & INTERACTIVE STATE MATRIX',
+          caption: 'Comprehensive production library of 45+ UI atoms and molecules specifying interactive behavior and focus rings',
+          tech: '45+ Production Atoms · WCAG AAA Focus Rings · Zero-Friction Handoff'
+        },
+        {
+          src: '/Images/img-case-study/ui-foundations/banner-2.png',
+          title: 'FIG 03 // CROSS-PLATFORM RESPONSIVE LAYOUT STANDARDS',
+          caption: 'Responsive viewport orchestration system leveraging CSS container queries and fluid clamp typography for resilient scaling',
+          tech: 'Fluid Container Queries · 0.00 CLS Layout Stability · 3.2x Handoff Speed'
+        }
+      ];
+
+      let currentLightboxIndex = 0;
+
+      /* ═══════════════════════════════════════════════
+         LIGHTBOX FUNCTIONS
+         ═══════════════════════════════════════════════ */
+      window.openLightbox = function (index) {
+        currentLightboxIndex = index % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+        document.getElementById('lightbox').classList.add('open');
+        document.body.style.overflow = 'hidden';
+      };
+
+      window.closeLightbox = function () {
+        document.getElementById('lightbox').classList.remove('open');
+        document.body.style.overflow = '';
+      };
+
+      window.closeLightboxOnBackdrop = function (e) {
+        if (e.target === e.currentTarget) closeLightbox();
+      };
+
+      window.nextImage = function () {
+        currentLightboxIndex = (currentLightboxIndex + 1) % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+      };
+
+      window.prevImage = function () {
+        currentLightboxIndex = (currentLightboxIndex - 1 + LIGHTBOX_DATA.length) % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+      };
+
+      function updateLightboxContent() {
+        const data = LIGHTBOX_DATA[currentLightboxIndex];
+        document.getElementById('lightbox-img').src = data.src;
+        document.getElementById('lightbox-title').textContent = data.title;
+        document.getElementById('lightbox-caption').textContent = data.caption;
+        document.getElementById('lightbox-tech').textContent = data.tech;
+        document.getElementById('lightbox-index').textContent =
+          String(currentLightboxIndex + 1).padStart(2, '0') + ' / ' + String(LIGHTBOX_DATA.length).padStart(2, '0');
+      }
+
+      // Keyboard navigation
+      document.addEventListener('keydown', function (e) {
+        const lb = document.getElementById('lightbox');
+        if (!lb || !lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') nextImage();
+        if (e.key === 'ArrowLeft') prevImage();
+      });
+
+      /* ═══════════════════════════════════════════════
+         TECH FILTER
+         ═══════════════════════════════════════════════ */
+      window.setTechFilter = function (filter) {
+        const items = document.querySelectorAll('.filterable-item');
+        const buttons = document.querySelectorAll('.cs-filter-btn');
+        const banner = document.getElementById('filter-banner');
+        const bannerName = document.getElementById('filter-banner-name');
+        const matchCount = document.getElementById('filter-match-count');
+
+        // Update buttons
+        buttons.forEach(btn => {
+          const isActive = btn.getAttribute('data-filter') === filter;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        // Filter items
+        let visible = 0;
+        items.forEach(item => {
+          if (filter === 'all') {
+            item.style.display = '';
+            item.style.opacity = '1';
+            visible++;
+          } else {
+            const techs = (item.getAttribute('data-tech') || '').split(' ');
+            if (techs.includes(filter)) {
+              item.style.display = '';
+              item.style.opacity = '1';
+              visible++;
+            } else {
+              item.style.opacity = '0.15';
+            }
+          }
+        });
+
+        // Banner
+        if (filter === 'all') {
+          banner.classList.remove('visible');
+        } else {
+          banner.classList.add('visible');
+          if (bannerName) bannerName.textContent = filter.toUpperCase();
+          if (matchCount) matchCount.textContent = `(${visible} matches)`;
+        }
+      };
+
+      /* ═══════════════════════════════════════════════
+         SIDEBAR NAV ACTIVE STATE TRACKING
+         ═══════════════════════════════════════════════ */
+      function initSidebarNav() {
+        const links = document.querySelectorAll('#sidebar-nav .cs-nav-link');
+        if (!links.length) return;
+
+        const sections = [];
+        links.forEach(link => {
+          const href = link.getAttribute('href');
+          if (href && href.startsWith('#')) {
+            const section = document.getElementById(href.slice(1));
+            if (section) sections.push({ link, section });
+          }
+        });
+
+        if (!sections.length) return;
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const activeId = entry.target.id;
+              links.forEach(link => {
+                const matches = link.getAttribute('href') === '#' + activeId;
+                link.classList.toggle('active', matches);
+              });
+            }
+          });
+        }, {
+          root: null,
+          rootMargin: '-100px 0px -60% 0px',
+          threshold: 0
+        });
+
+        sections.forEach(({ section }) => observer.observe(section));
+
+        // Smooth scroll
+        links.forEach(link => {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetId = link.getAttribute('href')?.slice(1);
+            const target = targetId ? document.getElementById(targetId) : null;
+            if (target) {
+              const offset = 100;
+              const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+              window.scrollTo({ top, behavior: 'smooth' });
+              if (history.replaceState) history.replaceState(null, null, '#' + targetId);
+            }
+          });
+        });
+      }
+
+      /* ═══════════════════════════════════════════════
+         SIDEBAR STOPS ABOVE FOOTER (DESKTOP)
+         ═══════════════════════════════════════════════ */
+      function initSidebarFooterStop() {
+        const sidebar = document.querySelector('.cs-sidebar');
+        if (!sidebar) return;
+
+        const mq = window.matchMedia('(min-width: 992px)');
+
+        function getFooter() {
+          return document.getElementById('footer-placeholder')?.querySelector('footer')
+            || document.getElementById('footer-placeholder');
+        }
+
+        let ticking = false;
+
+        function onScroll() {
+          if (!ticking) {
+            window.requestAnimationFrame(() => {
+              handleScroll();
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }
+
+        function clearInlineStyles() {
+          sidebar.style.removeProperty('bottom');
+          sidebar.style.removeProperty('top');
+          sidebar.style.removeProperty('position');
+          sidebar.classList.remove('cs-sidebar--docked');
+        }
+
+        function handleScroll() {
+          if (!mq.matches) {
+            clearInlineStyles();
+            return;
+          }
+
+          const footer = getFooter();
+          if (!footer || footer.offsetHeight === 0) return;
+
+          const footerRect = footer.getBoundingClientRect();
+          const navbarH = 90;
+          const sidebarH = sidebar.offsetHeight;
+          const sidebarBottomFixed = navbarH + sidebarH;
+
+          if (footerRect.top <= sidebarBottomFixed) {
+            const overlap = sidebarBottomFixed - footerRect.top;
+            sidebar.classList.add('cs-sidebar--docked');
+            sidebar.style.bottom = overlap + 'px';
+            sidebar.style.top = 'auto';
+            sidebar.style.position = 'fixed';
+          } else {
+            sidebar.classList.remove('cs-sidebar--docked');
+            sidebar.style.bottom = '';
+            sidebar.style.top = navbarH + 'px';
+            sidebar.style.position = 'fixed';
+          }
+        }
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', () => {
+          if (!mq.matches) clearInlineStyles();
+          else handleScroll();
+        }, { passive: true });
+
+        mq.addEventListener('change', (e) => {
+          if (!e.matches) clearInlineStyles();
+          else handleScroll();
+        });
+
+        setTimeout(handleScroll, 500);
+        setTimeout(handleScroll, 1500);
+      }
+
+      /* ═══════════════════════════════════════════════
+         LIGHTFALL WEBGL2 BACKGROUND INITIALIZATION
+         ═══════════════════════════════════════════════ */
+      function initLightfallBackground() {
+        if (typeof window.initLightfall === 'function') {
+          const runLightfall = () => {
+            window.initLightfall('#cs-lightfall-bg', {
+              colors: ["#ff3344", "#ff5263", "#ff7382", "#ff9aa5", "#ff2438"],
+              backgroundColor: "#200608",
+              colors: ["#ff5757", "#ff7070", "#ff3344", "#ff8a8a", "#e04848"],
+              backgroundColor: "#050505",
+              speed: 0.05,
+              streakCount: 2,
+              streakWidth: 0.45,
+              twinkle: 0.25,
+              backgroundGlow: 0.08,
+              headGlow: 0.6,
+              bloom: 0.22,
+              mouseInteraction: false,
+              holdToWarp: false,
+              intro: true,
+              streakLength: 1.0,
+              density: 0.38,
+              glow: 0.75,
+              depth: 0.5,
+              zoom: 3.0,
+              fade: 0.1,
+              opacity: 0.72,
+              lightMode: false
+            });
+          };
+
+          if (document.body && document.body.classList.contains('preloader-active')) {
+            window.addEventListener('preloaderDismissed', runLightfall, { once: true });
+          } else {
+            runLightfall();
+          }
+        }
+      }
+
+      /* ═══════════════════════════════════════════════
+         INIT
+         ═══════════════════════════════════════════════ */
+
+      /* ═══════════════════════════════════════════════
+         INTERACTIVE DESIGN DECK (SCROLL + CLICK)
+         ═══════════════════════════════════════════════ */
+      function initDesignDeck() {
+        const deckContainer = document.getElementById('csDesignDeck');
+        if (!deckContainer) return;
+
+        const tabs = deckContainer.querySelectorAll('.cs-deck-tab');
+        const cards = deckContainer.querySelectorAll('.cs-split-card');
+        const dots = deckContainer.querySelectorAll('.cs-deck-dot');
+        const prevBtn = document.getElementById('csDeckPrev');
+        const nextBtn = document.getElementById('csDeckNext');
+        const counter = document.getElementById('csDeckCounter');
+
+        const total = cards.length;
+        if (!total) return;
+        let activeIndex = 0;
+        let isTransitioning = false;
+
+        function setCard(newIndex) {
+          if (newIndex < 0 || newIndex >= total || newIndex === activeIndex) return;
+
+          activeIndex = newIndex;
+
+          cards.forEach((card, idx) => {
+            card.classList.toggle('active', idx === activeIndex);
+          });
+
+          tabs.forEach((tab, idx) => {
+            tab.classList.toggle('active', idx === activeIndex);
+          });
+
+          dots.forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === activeIndex);
+          });
+
+          if (counter) {
+            counter.innerHTML = String(activeIndex + 1).padStart(2, '0') + ' <span style="opacity: 0.4;">/ ' + String(total).padStart(2, '0') + '</span>';
+          }
+
+          if (prevBtn) prevBtn.disabled = activeIndex === 0;
+          if (nextBtn) nextBtn.disabled = activeIndex === total - 1;
+        }
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const idx = parseInt(tab.getAttribute('data-card-index'), 10);
+            if (!isNaN(idx)) setCard(idx);
+          });
+        });
+
+        dots.forEach((dot) => {
+          dot.addEventListener('click', () => {
+            const idx = parseInt(dot.getAttribute('data-index'), 10);
+            if (!isNaN(idx)) setCard(idx);
+          });
+        });
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => setCard(activeIndex - 1));
+          prevBtn.disabled = activeIndex === 0;
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => setCard(activeIndex + 1));
+        }
+
+        let wheelDebounceTimer = null;
+        deckContainer.addEventListener('wheel', (e) => {
+          if (isTransitioning) return;
+
+          const delta = e.deltaY;
+
+          if (delta > 25) {
+            if (activeIndex < total - 1) {
+              e.preventDefault();
+              setCard(activeIndex + 1);
+              isTransitioning = true;
+              clearTimeout(wheelDebounceTimer);
+              wheelDebounceTimer = setTimeout(() => { isTransitioning = false; }, 420);
+            }
+          } else if (delta < -25) {
+            if (activeIndex > 0) {
+              e.preventDefault();
+              setCard(activeIndex - 1);
+              isTransitioning = true;
+              clearTimeout(wheelDebounceTimer);
+              wheelDebounceTimer = setTimeout(() => { isTransitioning = false; }, 420);
+            }
+          }
+        }, { passive: false });
+
+        let touchStartX = 0;
+        let touchStartY = 0;
+        deckContainer.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches[0]) {
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+
+        deckContainer.addEventListener('touchend', (e) => {
+          if (!e.changedTouches || !e.changedTouches[0]) return;
+          const deltaX = e.changedTouches[0].clientX - touchStartX;
+          const deltaY = e.changedTouches[0].clientY - touchStartY;
+
+          if (Math.abs(deltaX) > 40 && Math.abs(deltaX) > Math.abs(deltaY)) {
+            if (deltaX < 0 && activeIndex < total - 1) {
+              setCard(activeIndex + 1);
+            } else if (deltaX > 0 && activeIndex > 0) {
+              setCard(activeIndex - 1);
+            }
+          }
+        }, { passive: true });
+
+        let isHovered = false;
+        deckContainer.addEventListener('mouseenter', () => { isHovered = true; });
+        deckContainer.addEventListener('mouseleave', () => { isHovered = false; });
+
+        document.addEventListener('keydown', (e) => {
+          if (!isHovered) return;
+          if (e.key === 'ArrowRight' && activeIndex < total - 1) {
+            setCard(activeIndex + 1);
+          } else if (e.key === 'ArrowLeft' && activeIndex > 0) {
+            setCard(activeIndex - 1);
+          }
+        });
+      }
+      function init() {
+        initSidebarNav();
+        initSidebarFooterStop();
+        initLightfallBackground();
+        initDesignDeck();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
