@@ -4,6 +4,8 @@
 
 No cloud subscriptions, no API keys, and zero external network tracking — all processing, reasoning, and conversations stay private on your hardware.
 
+> **Property of [manavportfolio.in](https://manavportfolio.in)** · Created by Manav Tyagi.
+
 ---
 
 ## ✨ Core Features
@@ -111,6 +113,37 @@ PORT=3000
 
 ---
 
+## 🔌 API Reference
+
+The Express backend (`backend/server.js`) exposes:
+
+| Method | Route | Purpose |
+|---|---|---|
+| `GET` | `/` | Serves the frontend (`Frontend/index.html`) |
+| `GET` | `/api/status` | Ollama health check; returns reachable models |
+| `POST` | `/api/models/pull` | Downloads a model from the Ollama library |
+| `POST` | `/api/chat` | Proxies a chat turn (with history) to Ollama |
+
+`body-parser` accepts JSON payloads up to 5 MB, and CORS is open so the frontend can be served from anywhere during development.
+
+## 🚢 Deployment
+
+This is a local-first app and is meant to run on your own machine:
+
+1. Install Ollama and at least one model on the host.
+2. `cd backend && npm install`
+3. `npm start` from the project root (or `node backend/server.js`).
+4. Open `http://localhost:3000`.
+
+It can also be hosted on any Node-capable host, but the Ollama instance must be reachable from that host (set `OLLAMA_URL` accordingly). Do not expose it publicly without adding authentication.
+
+---
+
 ## 👨‍💻 Author & License
 - **Created by:** Manav Tyagi
+- **Property of:** [manavportfolio.in](https://manavportfolio.in)
 - **License:** MIT License
+
+---
+
+**Property of [manavportfolio.in](https://manavportfolio.in)**
