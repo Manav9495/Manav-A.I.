@@ -6,6 +6,8 @@ No cloud subscriptions, no API keys, and zero external network tracking — all 
 
 > **Property of [manavportfolio.in](https://manavportfolio.in)** · Created by Manav Tyagi.
 
+> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+
 ---
 
 ## ✨ Core Features
