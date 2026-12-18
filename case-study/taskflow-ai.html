@@ -1,0 +1,2540 @@
+<!DOCTYPE html>
+<html class="scroll-smooth cs-page" lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Taskflow AI Case Study | AI SaaS Product Design | Manav Tyagi</title>
+
+  <meta name="description"
+    content="Taskflow AI UI/UX case study by Manav Tyagi: A conceptual AI-powered productivity SaaS platform unifying tasks, projects, meetings, calendars, documents, and contextual Manav.AI assistance." />
+  <meta name="keywords"
+    content="Taskflow AI, AI Productivity SaaS, Enterprise Workspace UX, Manav.AI, Local-First AI, Manav Tyagi, Product Design, Figma" />
+  <meta name="author" content="Manav Tyagi">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://manavportfolio.in/case-study/taskflow-ai.html" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Manav Tyagi Portfolio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Taskflow AI Case Study | Your AI. Your Data. Your Workspace.">
+  <meta property="og:description"
+    content="Conceptual AI-powered productivity and workspace management platform designed by Manav Tyagi across 10 core modules and 15+ high-fidelity Figma screens.">
+  <meta property="og:url" content="https://manavportfolio.in/case-study/taskflow-ai.html">
+  <meta property="og:image"
+    content="https://manavportfolio.in/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png">
+  <meta property="og:image:secure_url"
+    content="https://manavportfolio.in/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Taskflow AI Enterprise Productivity Dashboard Showcase">
+  <meta property="article:published_time" content="2026-01-01T00:00:00Z">
+  <meta property="article:author" content="Manav Tyagi">
+  <meta property="article:section" content="AI SaaS Product Design">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Taskflow AI Case Study | AI SaaS Product Design">
+  <meta name="twitter:description"
+    content="Conceptual AI-powered productivity workspace uniting tasks, projects, meetings, documents, and contextual Manav.AI assistance.">
+  <meta name="twitter:image"
+    content="https://manavportfolio.in/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png">
+  <meta name="twitter:image:alt" content="Taskflow AI Case Study Preview">
+
+  <!-- JSON-LD Structured Data: TechArticle & BreadcrumbList Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://manavportfolio.in/case-study/taskflow-ai.html#article",
+        "headline": "Taskflow AI Case Study — Your AI. Your Data. Your Workspace.",
+        "description": "Conceptual AI-powered productivity SaaS platform design case study by Manav Tyagi.",
+        "url": "https://manavportfolio.in/case-study/taskflow-ai.html",
+        "image": "https://manavportfolio.in/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png",
+        "datePublished": "2026-01-01T00:00:00Z",
+        "dateModified": "2026-11-25T00:00:00Z",
+        "author": {
+          "@type": "Person",
+          "name": "Manav Tyagi",
+          "jobTitle": "UI/UX Designer",
+          "url": "https://manavportfolio.in/"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Manav Tyagi",
+          "url": "https://manavportfolio.in/"
+        },
+        "mainEntityOfPage": "https://manavportfolio.in/case-study/taskflow-ai.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://manavportfolio.in/case-study/taskflow-ai.html#breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://manavportfolio.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Case Studies",
+            "item": "https://manavportfolio.in/projects.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Taskflow AI",
+            "item": "https://manavportfolio.in/case-study/taskflow-ai.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/Images/logo/favicon-manav.png">
+  <link rel="apple-touch-icon" href="/Images/logo/favicon-manav.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Design System CSS (Root tokens) -->
+  <link rel="stylesheet" href="/css/common-css/common.css" />
+  <link rel="stylesheet" href="/css/common-css/responsive-global.css" />
+  <!-- Case Study V2 — Self-contained, no Tailwind dependency -->
+  <link rel="stylesheet" href="/css/all-css-files/case-study-v2.css" />
+  <link rel="stylesheet" href="/css/all-css-files/portfolio.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <script src="/js/seo-enhancer.js" defer></script>
+  <script src="/js/nav-hovercard.js" defer></script>
+  <script src="/js/more-projects.js" defer></script>
+  <script src="/js/common-nav.js"></script>
+  <script src="/js/common-footer.js"></script>
+  <script src="/js/preloader.js"></script>
+</head>
+
+<body class="preloader-active"
+  style="background-color: var(--primary-bg); color: var(--text-primary); font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased;">
+
+  <!-- ==================== GLOBAL PRELOADER ==================== -->
+  <div id="preloader-placeholder">
+    <div class="cs-preloader" id="cs-preloader" role="status" aria-live="polite"
+      aria-label="Loading Taskflow AI Case Study">
+      <!-- 6 Vertical Shutter Columns (Closing towards opposite directions) -->
+      <div class="cs-preloader-shutter" aria-hidden="true">
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 0;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 1;"></div>
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 2;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 3;"></div>
+        <div class="cs-preloader-col cs-col--up" style="--col-idx: 4;"></div>
+        <div class="cs-preloader-col cs-col--down" style="--col-idx: 5;"></div>
+      </div>
+
+      <!-- Ambient glow orb -->
+      <div class="cs-preloader-ambient" aria-hidden="true">
+        <div class="cs-preloader-orb"></div>
+      </div>
+
+      <!-- Central identity & telemetry card -->
+      <div class="cs-preloader-content">
+        <div class="cs-preloader-brand">
+          <div class="cs-preloader-logo-ring">
+            <img src="/Images/logo/logo.svg" alt="Manav Tyagi Logo" class="cs-preloader-logo" width="36" height="36"
+              decoding="async" />
+            <div class="cs-preloader-spinner-ring" aria-hidden="true"></div>
+          </div>
+          <div class="cs-preloader-badge">
+            <span class="cs-preloader-beacon"></span>
+            <span class="cs-preloader-badge-text">CASE STUDY 06 &bull; AI SAAS PRODUCT</span>
+          </div>
+        </div>
+
+        <div class="cs-preloader-identity">
+          <h1 class="cs-preloader-hero-name" aria-label="Taskflow AI">
+            <span class="preloader-word">
+              <span class="preloader-char" style="--char-i: 0;">T</span>
+              <span class="preloader-char" style="--char-i: 1;">A</span>
+              <span class="preloader-char" style="--char-i: 2;">S</span>
+              <span class="preloader-char" style="--char-i: 3;">K</span>
+              <span class="preloader-char" style="--char-i: 4;">F</span>
+              <span class="preloader-char" style="--char-i: 5;">L</span>
+              <span class="preloader-char" style="--char-i: 6;">O</span>
+              <span class="preloader-char" style="--char-i: 7;">W</span>
+            </span>
+            <span class="preloader-word">
+              <span class="preloader-char" style="--char-i: 8;">A</span>
+              <span class="preloader-char" style="--char-i: 9;">I</span>
+            </span>
+          </h1>
+          <div class="cs-preloader-status" id="cs-preloader-status">LOADING TASKFLOW AI...</div>
+        </div>
+
+        <div class="cs-preloader-progress-wrap">
+          <div class="cs-preloader-bar">
+            <div class="cs-preloader-fill" id="cs-preloader-fill" style="width: 0%;"></div>
+          </div>
+          <div class="cs-preloader-meta">
+            <span class="cs-preloader-percent" id="cs-preloader-percent">0%</span>
+            <span class="cs-preloader-ver">TASKFLOW AI // 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GLOBAL NAVBAR ==================== -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ==================== WEBGL LIGHTFALL BACKGROUND ==================== -->
+  <div id="cs-lightfall-bg" class="cs-lightfall-container" aria-hidden="true">
+    <canvas id="cs-lightfall-canvas"></canvas>
+  </div>
+
+  <!-- ==================== LEFT: FIXED SIDEBAR ==================== -->
+  <aside class="cs-sidebar">
+    <!-- Top Brand, Project Identity & Navigation -->
+    <div>
+      <!-- Back to Projects Pill -->
+      <div class="cs-sidebar-back-wrap">
+        <a href="/projects.html" class="cs-sidebar-back-btn">
+          <i class="bi bi-arrow-left"></i>
+          <span>ALL PROJECTS</span>
+          <span class="cs-sidebar-back-tag">ESC</span>
+        </a>
+      </div>
+
+      <!-- Project Identity Header -->
+      <div class="cs-sidebar-project-block">
+        <div class="cs-sidebar-badge"
+          style="background: rgba(var(--accent-rgb), 0.08); border-color: rgba(var(--accent-rgb), 0.28); color: var(--accent-color);">
+          <span class="cs-sidebar-badge-dot"
+            style="background: var(--accent-color); box-shadow: 0 0 8px var(--accent-color);"></span>
+          <span>CASE STUDY // 06 &bull; AI SAAS</span>
+        </div>
+        <h2 class="cs-sidebar-title">TASKFLOW AI</h2>
+        <p class="cs-sidebar-desc">Unified AI Productivity Workspace — Tasks, Projects, Meetings &amp; Contextual
+          Manav.AI
+        </p>
+        <div class="cs-sidebar-chips">
+          <span class="cs-sidebar-chip"><i class="bi bi-shield-lock-fill" style="color: var(--accent-color);"></i>
+            Local-First</span>
+          <span class="cs-sidebar-chip"><i class="bi bi-grid-3x3-gap-fill" style="color: var(--accent-color);"></i> 10
+            Modules</span>
+          <span class="cs-sidebar-chip"><i class="bi bi-figma" style="color: var(--accent-color);"></i> Figma
+            Concept</span>
+        </div>
+      </div>
+
+      <!-- Table of Contents Column Header -->
+      <div class="cs-sidebar-nav-header">
+        <span>CONTENTS</span>
+        <span>SECTION</span>
+      </div>
+
+      <!-- Sidebar Navigation Links (01-05) -->
+      <nav id="sidebar-nav" class="cs-sidebar-nav" aria-label="Case Study Navigation">
+        <a class="cs-nav-link active" href="#section-hero">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">01</span>
+            <span class="cs-nav-text">FULL OVERVIEW</span>
+          </div>
+          <span class="cs-nav-tag">OVERVIEW</span>
+        </a>
+        <a class="cs-nav-link" href="#section-problem-outcome">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">02</span>
+            <span class="cs-nav-text">PROBLEM &amp; OUTCOME</span>
+          </div>
+          <span class="cs-nav-tag">CHALLENGE</span>
+        </a>
+        <a class="cs-nav-link" href="#section-design-breakdown">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">03</span>
+            <span class="cs-nav-text">DESIGN SOLUTIONS</span>
+          </div>
+          <span class="cs-nav-tag">WALKTHROUGH</span>
+        </a>
+        <a class="cs-nav-link" href="#section-design-system">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">04</span>
+            <span class="cs-nav-text">DESIGN SYSTEM</span>
+          </div>
+          <span class="cs-nav-tag">SYSTEM</span>
+        </a>
+        <a class="cs-nav-link" href="#section-results">
+          <div class="cs-nav-left">
+            <span class="cs-nav-num">05</span>
+            <span class="cs-nav-text">OUTCOMES &amp; IMPACT</span>
+          </div>
+          <span class="cs-nav-tag">RESULTS</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Status & Author Details -->
+    <div class="cs-sidebar-footer-widget">
+      <div class="cs-sidebar-author-row">
+        <div class="cs-sidebar-avatar-wrap">
+          <img src="/Images/profile/manav-portrait.png" alt="Manav Tyagi" class="cs-sidebar-avatar-img"
+            decoding="async" />
+        </div>
+        <div class="cs-sidebar-author-info">
+          <div class="cs-sidebar-author-name">
+            <span>Manav Tyagi</span>
+            <i class="bi bi-patch-check-fill" style="color: var(--accent-color); font-size: 11px;"
+              title="Verified Designer"></i>
+          </div>
+          <div class="cs-sidebar-author-role">UI/UX &amp; Product Designer</div>
+        </div>
+      </div>
+      <div class="cs-sidebar-meta-list">
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">DELIVERABLE</span>
+          <span class="cs-sidebar-meta-value">Desktop SaaS &amp; Prototype</span>
+        </div>
+        <div class="cs-sidebar-meta-item">
+          <span class="cs-sidebar-meta-label">VISION</span>
+          <span class="cs-sidebar-meta-value cs-status-live">
+            <span class="cs-live-beacon"></span>
+            Your AI. Your Data.
+          </span>
+        </div>
+        <div class="cs-sidebar-meta-item"
+          style="padding-top: 0.35rem; border-top: 1px dashed rgba(255, 255, 255, 0.08);">
+          <span class="cs-sidebar-meta-label">PROJECT STAGE</span>
+          <span class="cs-sidebar-meta-value" style="color: var(--accent-color);">Conceptual Design</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== RIGHT: SCROLLABLE CONTENT ==================== -->
+  <main class="cs-content cs-space-y-xl">
+
+    <!-- SECTION 01: HERO & SHOWCASE -->
+    <section id="section-hero" style="position: relative; padding-top: 1rem; scroll-margin-top: 3rem;">
+      <!-- Atmospheric Glow -->
+      <div class="cs-hero-glow"
+        style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.16) 0%, rgba(var(--accent-rgb), 0.25) 50%, transparent 80%);">
+      </div>
+
+      <!-- 2-Grid Overview: Image Left, Content Right -->
+      <div class="cs-hero-bento">
+        <div class="cs-hero-bento-left">
+          <!-- Showcase Bezel -->
+          <div class="cs-glass-bezel cs-showcase-wrap filterable-item" data-tech="ai privacy frontend ux system"
+            onclick="openLightbox(0)" style="padding: 0.75rem; box-shadow: 0 25px 50px rgba(0,0,0,0.5);">
+            <!-- Status Pill Header -->
+            <div class="cs-showcase-status">
+              <div class="cs-status-left">
+                <div class="cs-ping">
+                  <span class="cs-ping-ring" style="border-color: var(--accent-color);"></span>
+                  <span class="cs-ping-dot" style="background: var(--accent-color);"></span>
+                </div>
+                <span class="cs-status-label" style="color: var(--accent-color);">TASKFLOW AI WORKSPACE ARCHITECTURE //
+                  2026</span>
+              </div>
+              <div class="cs-status-right">
+                <span class="cs-latency">CONCEPT SCOPE: <span class="cs-latency-val">10 MODULES</span></span>
+                <span class="cs-density-badge"
+                  style="border-color: rgba(var(--accent-rgb), 0.3); color: var(--accent-color); background: rgba(var(--accent-rgb), 0.08);">YOUR
+                  AI &bull; YOUR DATA &bull; YOUR WORKSPACE</span>
+              </div>
+            </div>
+
+            <!-- Image Frame with Scanline -->
+            <div class="cs-img-frame">
+              <div class="cs-scanline"></div>
+              <img alt="Taskflow AI Enterprise Productivity Dashboard Interface"
+                src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png"
+                decoding="async" />
+              <!-- Hover Expand -->
+              <div class="cs-expand-overlay">
+                <span class="cs-expand-pill">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M15 3h6m0 0v6m0-6L14 10M9 21H3m0 0v-6m0 6l7-7" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                  CLICK TO EXPAND // HIGH-RES INSPECT
+                </span>
+              </div>
+            </div>
+
+            <!-- Fig Label -->
+            <div class="cs-fig-bar">
+              <span class="cs-fig-title">
+                Taskflow AI — Enterprise Productivity Dashboard with Task Telemetry, Active Projects, Meeting Notes
+                &amp;
+                Manav.AI Companion
+              </span>
+              <span class="cs-fig-num">FIG 00 // HERO SHOWCASE</span>
+            </div>
+          </div>
+
+          <!-- Executive Stats Matrix -->
+          <div class="cs-overview-grid filterable-item" data-tech="ai ux system">
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">10</div>
+              <div class="cs-stat-label">Unified Product Modules</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">15<span>+</span></div>
+              <div class="cs-stat-label">High-Fidelity Figma Screens</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">3</div>
+              <div class="cs-stat-label">Role Perspectives</div>
+            </div>
+            <div class="cs-stat-card">
+              <div class="cs-stat-val">7</div>
+              <div class="cs-stat-label">End-to-End Design Phases</div>
+            </div>
+          </div>
+
+        </div><!-- /.cs-hero-bento-left -->
+
+        <div class="cs-hero-bento-right">
+          <div class="cs-glass-card cs-p-6 cs-mt-6 cs-space-y filterable-item"
+            data-tech="ai privacy frontend ux system">
+            <h2
+              style="font-size: clamp(1.4rem, 2.5vw, 1.85rem); font-weight: 700; letter-spacing: -0.025em; color: #fff; margin: 0; line-height: 1.2;">
+              Taskflow AI: Your AI. Your Data. Your Workspace.
+            </h2>
+
+            <p style="font-size: 0.9375rem; color: var(--cs-muted); line-height: 1.7; margin: 0;">
+              Taskflow AI is a <span class="cs-highlight">conceptual AI-powered productivity and workspace management
+                platform</span> designed to bring tasks, projects, meetings, calendars, documents, team collaboration,
+              and
+              contextual AI assistance into one unified desktop-first experience. Built around a <span
+                class="cs-highlight">local-first and privacy-conscious vision</span>, it explores how professionals can
+              work
+              with an embedded AI companion (<span class="cs-highlight">Manav.AI</span>) while retaining clear control
+              over
+              workspace data, permissions, and proposed privacy settings.
+            </p>
+
+            <p style="font-size: 0.8125rem; color: rgba(255,255,255,0.48); line-height: 1.6; margin: 0;">
+              <em>Note: This is a conceptual product design project. Local processing, encryption, offline
+                functionality,
+                and integrations represent proposed product principles and interface concepts rather than verified
+                implemented capabilities.</em>
+            </p>
+
+            <div class="cs-pills-row" style="margin-top: 1rem;">
+              <span class="cs-pill cs-pill--accent"
+                style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.08);">Scope:
+                10
+                Connected Modules</span>
+              <span class="cs-pill cs-pill--white">Platform: Desktop-First Web App</span>
+              <span class="cs-pill cs-pill--green">Vision: Local-First &amp; Privacy-Focused</span>
+              <span class="cs-pill cs-pill--muted">Conceptual Product Design</span>
+            </div>
+
+            <!-- Structured Metadata Grid -->
+            <div class="cs-meta-grid"
+              style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06);">
+              <div style="border-bottom: 1px solid rgba(31,31,37,1); padding-bottom: 1rem;">
+                <span class="cs-meta-label">Category</span>
+                <span class="cs-meta-value">SaaS / Enterprise Productivity / AI Product Design</span>
+              </div>
+              <div style="border-bottom: 1px solid rgba(31,31,37,1); padding-bottom: 1rem;">
+                <span class="cs-meta-label">My Role</span>
+                <span class="cs-meta-value">UI/UX Designer &amp; Product Designer</span>
+              </div>
+              <div>
+                <span class="cs-meta-label">Design Stage</span>
+                <span class="cs-meta-value">Product Strategy, IA, UX/UI Design &amp; Interactive Prototyping</span>
+              </div>
+              <div>
+                <span class="cs-meta-label">Project Scope</span>
+                <span class="cs-meta-value">Dashboard, Projects, Tasks, Inbox, Meetings, Calendar, Docs, Manav.AI &amp;
+                  Roles</span>
+              </div>
+              <div class="cs-meta-full">
+                <span class="cs-meta-label" style="margin-bottom: 0.5rem;">Tools &amp; Design Stack</span>
+                <div class="cs-tools-row">
+                  <span class="cs-tool-tag">Figma</span>
+                  <span class="cs-tool-tag">Information Architecture</span>
+                  <span class="cs-tool-tag">Design System &amp; Tokens</span>
+                  <span class="cs-tool-tag">Interactive Prototyping</span>
+                  <span class="cs-tool-tag">Inter / JetBrains Mono</span>
+                  <span class="cs-tool-tag">Contextual AI UX</span>
+                  <span class="cs-tool-tag">Role-Based Permissions</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div><!-- /.cs-hero-bento-right -->
+      </div><!-- /.cs-hero-bento -->
+    </section>
+
+    <!-- ==================== SECTION 02: PROBLEM & PROPOSED OUTCOME ==================== -->
+    <section id="section-problem-outcome" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">02 // CHALLENGE &amp; STRATEGY</span>
+        <h2 class="cs-section-title">Problem &amp; Proposed Outcome</h2>
+      </div>
+
+      <!-- Comparative Matrix -->
+      <div class="cs-po-container">
+        <div class="cs-po-grid">
+          <!-- The Problem -->
+          <div class="cs-po-card cs-po-card--problem filterable-item" data-tech="ux privacy">
+            <div class="cs-po-header">
+              <span class="cs-po-badge cs-po-badge--problem">
+                <i class="bi bi-exclamation-triangle-fill"></i> THE FRICTION POINT
+              </span>
+              <span style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(249,115,22,0.8);">WORKFLOW
+                FRAGMENTATION</span>
+            </div>
+            <h3 class="cs-po-title">Disconnected Tools, Lost Context &amp; AI Privacy Anxiety</h3>
+            <p class="cs-po-desc">
+              Modern teams switch constantly between separate apps for tasks, meetings, calendars, docs, and chat.
+              Information scatters, meeting discussions fail to become trackable work, and cloud AI tools raise
+              concerns around sensitive workspace data.
+            </p>
+            <ul class="cs-po-list">
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Fragmented Information:</strong> Tasks, meeting notes, and project files live in siloed
+                  platforms with no shared context.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Manual Overhead:</strong> Repetitive task updates and meeting discussions that never
+                  translate into actionable deliverables.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-x-circle-fill cs-po-icon cs-po-icon--problem"></i>
+                <span><strong>Data Control Concerns:</strong> Lack of contextual workspace intelligence paired with
+                  uncertainty about how sensitive data is handled by AI.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Proposed Outcome -->
+          <div class="cs-po-card cs-po-card--outcome filterable-item" data-tech="ai ux frontend">
+            <div class="cs-po-header">
+              <span class="cs-po-badge cs-po-badge--outcome">
+                <i class="bi bi-bullseye"></i> THE PROPOSED OUTCOME
+              </span>
+              <span
+                style="font-family: var(--cs-font-mono); font-size: 10px; color: rgba(var(--accent-rgb),0.8);">UNIFIED
+                LOCAL-FIRST WORKSPACE</span>
+            </div>
+            <h3 class="cs-po-title">One Connected Product Across 10 Workspace Modules</h3>
+            <p class="cs-po-desc">
+              Design a single cohesive workspace combining project management, personal tasks, unified inbox, meetings,
+              calendar focus blocks, documents, contextual Manav.AI assistance, and role-based administration.
+            </p>
+            <ul class="cs-po-list">
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>Connected Workflows:</strong> Meetings generate transcripts, AI summaries, and extracted
+                  action items directly into Projects and My Tasks.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>Contextual Manav.AI:</strong> Embedded workspace companion that answers project questions,
+                  summarizes activity, and surfaces reasoning context.</span>
+              </li>
+              <li class="cs-po-item">
+                <i class="bi bi-check-circle-fill cs-po-icon cs-po-icon--outcome"></i>
+                <span><strong>Privacy &amp; Role Perspectives:</strong> Transparent workspace settings alongside
+                  tailored
+                  Employee, Administrator, and Executive views.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Stakeholder Persona Cards -->
+        <div class="cs-glass-card cs-p-6 filterable-item" data-tech="ux privacy">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+            <h4
+              style="font-size: 0.8125rem; font-family: var(--cs-font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-color); margin: 0;">
+              Target Users &amp; Primary Personas
+            </h4>
+            <span
+              style="font-size: 10px; font-family: var(--cs-font-mono); color: var(--cs-muted); background: rgba(255,255,255,0.04); padding: 0.2rem 0.6rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.06);">
+              USER PERSONAS // STRATEGY
+            </span>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Product Managers
+              </div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Manage multiple
+                projects, track deliverables and sprint milestones, coordinate meetings, and monitor team progress.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Designers &amp;
+                Developers</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Organize sprint
+                tasks, access linked documentation, collaborate with teammates, and leverage contextual AI.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Founders &amp;
+                Team Leads</div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Understand workspace
+                activity, monitor team velocity, manage priorities, and make faster operational decisions.</p>
+            </div>
+            <div
+              style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 1rem;">
+              <div style="font-weight: 700; color: #fff; font-size: 0.875rem; margin-bottom: 0.25rem;">Enterprise Teams
+              </div>
+              <p style="font-size: 0.8125rem; color: var(--cs-muted); margin: 0; line-height: 1.5;">Coordinate across
+                departments, safeguard sensitive documents, and configure access and workspace policies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 03: INTERACTIVE DESIGN BREAKDOWN ==================== -->
+    <section id="section-design-breakdown" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">03 // INTERACTIVE DESIGN WALKTHROUGH</span>
+        <h2 class="cs-section-title">Design Solutions &amp; High-Fidelity Walkthrough</h2>
+      </div>
+
+      <p class="cs-editorial-lead" style="margin-bottom: 1.5rem;">
+        Explore the Taskflow AI workspace architecture below. Switch tabs or scroll inside the deck to inspect each core
+        module, the workflow friction it addresses, and how all screens connect into one coherent product.
+      </p>
+
+      <div class="cs-deck-container" id="csDesignDeck">
+
+        <!-- Deck Navigation Tabs & Controls -->
+        <div class="cs-deck-toolbar">
+          <div class="cs-deck-tabs-wrap">
+            <button class="cs-deck-tab active" data-card-index="0">
+              <span class="cs-deck-tab-num">01</span>
+              <span class="cs-deck-tab-name">Dashboard</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="1">
+              <span class="cs-deck-tab-num">02</span>
+              <span class="cs-deck-tab-name">Projects</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="2">
+              <span class="cs-deck-tab-num">03</span>
+              <span class="cs-deck-tab-name">Meetings Hub</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="3">
+              <span class="cs-deck-tab-num">04</span>
+              <span class="cs-deck-tab-name">Manav.AI</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="4">
+              <span class="cs-deck-tab-num">05</span>
+              <span class="cs-deck-tab-name">Calendar</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="5">
+              <span class="cs-deck-tab-num">06</span>
+              <span class="cs-deck-tab-name">Settings</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="6">
+              <span class="cs-deck-tab-num">07</span>
+              <span class="cs-deck-tab-name">Call Chamber</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="7">
+              <span class="cs-deck-tab-num">08</span>
+              <span class="cs-deck-tab-name">Screen Share</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="8">
+              <span class="cs-deck-tab-num">09</span>
+              <span class="cs-deck-tab-name">Inbox</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="9">
+              <span class="cs-deck-tab-num">10</span>
+              <span class="cs-deck-tab-name">Meetings List</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="10">
+              <span class="cs-deck-tab-num">11</span>
+              <span class="cs-deck-tab-name">Employee View</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="11">
+              <span class="cs-deck-tab-num">12</span>
+              <span class="cs-deck-tab-name">Admin View</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="12">
+              <span class="cs-deck-tab-num">13</span>
+              <span class="cs-deck-tab-name">CEO View</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="13">
+              <span class="cs-deck-tab-num">14</span>
+              <span class="cs-deck-tab-name">Sign Up</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="14">
+              <span class="cs-deck-tab-num">15</span>
+              <span class="cs-deck-tab-name">Sign Up Step 2</span>
+            </button>
+            <button class="cs-deck-tab" data-card-index="15">
+              <span class="cs-deck-tab-num">16</span>
+              <span class="cs-deck-tab-name">Brand Mark</span>
+            </button>
+          </div>
+
+          <div class="cs-deck-controls">
+            <span class="cs-deck-counter" id="csDeckCounter">01 <span style="opacity: 0.4;">/ 16</span></span>
+            <div class="cs-deck-nav-btns">
+              <button class="cs-deck-btn" id="csDeckPrev" aria-label="Previous design card"
+                title="Previous screen (Left Arrow)" disabled>
+                <i class="bi bi-chevron-left"></i>
+              </button>
+              <button class="cs-deck-btn" id="csDeckNext" aria-label="Next design card"
+                title="Next screen (Right Arrow)">
+                <i class="bi bi-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards Deck Container -->
+        <div class="cs-deck-stage" id="csDeckStage">
+
+          <!-- CARD 01: ENTERPRISE DASHBOARD -->
+          <article class="cs-split-card active" data-index="0">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 01 // ENTERPRISE DASHBOARD</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(1)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(1)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png"
+                  alt="Taskflow AI Enterprise Productivity Dashboard" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Centralized Workspace Nerve Centre &bull; Live Telemetry</span>
+                <span class="cs-media-tech">Tasks &bull; Active Projects &bull; Manav.AI Panel</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  01
+                  OF 16</span>
+                <span class="cs-card-role-badge">WORKSPACE COMMAND</span>
+              </div>
+              <h3 class="cs-card-title">Enterprise Productivity Dashboard</h3>
+              <p class="cs-card-summary">
+                A centralized overview surfacing total, pending, and completed tasks alongside active project cards,
+                activity charts, meeting notes, and the embedded Manav.AI assistant panel.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);">
+                    <i class="bi bi-speedometer2"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Gives users an immediate, calm understanding of their daily workload, project progress, and upcoming
+                  meetings the moment they open the workspace.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Eliminated Morning Context Switching:</strong> Instead of checking 4 different apps to piece
+                  together priorities, task statistics, meeting notes, and AI insights appear in one scannable grid.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Task
+                  Statistics</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Active
+                  Projects</span>
+                <span class="cs-card-chip"><i class="bi bi-robot" style="color: var(--accent-color);"></i> Embedded
+                  Manav.AI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 02: PROJECT MANAGEMENT -->
+          <article class="cs-split-card" data-index="1">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 02 // PROJECT MANAGEMENT</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(2)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(2)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Projects.png"
+                  alt="Taskflow AI Project Management Workspace" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Multi-Project Cards, Milestones &amp; Sprint Velocity</span>
+                <span class="cs-media-tech">Git Environment Concept &bull; Activity Feed</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  02
+                  OF 16</span>
+                <span class="cs-card-role-badge">DELIVERY &amp; SPRINTS</span>
+              </div>
+              <h3 class="cs-card-title">Project Management &amp; Velocity Tracking</h3>
+              <p class="cs-card-summary">
+                A structured workspace for managing multiple projects with status badges, priority indicators, sprint
+                velocity, milestones, team assignments, and a live activity feed.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);">
+                    <i class="bi bi-kanban-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Enables product managers and engineering leads to scan complex multi-project portfolios, monitor
+                  sprint
+                  velocity, and filter deliverables by status or priority.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>High-Density Clarity:</strong> Card and list views pair progress indicators with a proposed
+                  Git
+                  environment feed so design, product, and dev activity stay aligned.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Sprint
+                  Velocity</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Milestones
+                  &amp; Priorities</span>
+                <span class="cs-card-chip"><i class="bi bi-git" style="color: var(--accent-color);"></i> Git
+                  Context</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 03: MEETINGS HUB -->
+          <article class="cs-split-card" data-index="2">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 03 // MEETINGS HUB</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(3)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(3)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings Hub.png"
+                  alt="Taskflow AI Meetings & Collaboration Hub" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Meetings Hub, Active Call Chamber &amp; Transcripts</span>
+                <span class="cs-media-tech">AI Summaries &bull; Action Item Extraction</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  03
+                  OF 16</span>
+                <span class="cs-card-role-badge">LIVE COLLABORATION</span>
+              </div>
+              <h3 class="cs-card-title">Meetings Hub &amp; Active Call Chamber</h3>
+              <p class="cs-card-summary">
+                Connects meeting scheduling, live video collaboration, screen sharing, shared notes, transcripts, and
+                AI-extracted action items directly with project workflows.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);">
+                    <i class="bi bi-camera-video-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Supports pre-meeting scheduling, active call chambers with participant controls and screen sharing,
+                  and
+                  post-meeting review of recordings and transcripts.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Actionable Decisions:</strong> Three distinct layout modes transition smoothly so discussions
+                  automatically surface AI summaries and convertible action items.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Active Call
+                  Chamber</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Shared
+                  Transcripts</span>
+                <span class="cs-card-chip"><i class="bi bi-magic" style="color: var(--accent-color);"></i> Action
+                  Extraction</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 04: MANAV.AI COMPANION -->
+          <article class="cs-split-card" data-index="3">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 04 // MANAV.AI COMPANION</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(4)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(4)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — AI Assistant.png"
+                  alt="Taskflow AI — Manav.AI Contextual Companion" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Contextual Workspace AI &amp; Execution Reasoning</span>
+                <span class="cs-media-tech">Project Queries &bull; Doc Search &bull; Summaries</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  04
+                  OF 16</span>
+                <span class="cs-card-role-badge">CONTEXTUAL INTELLIGENCE</span>
+              </div>
+              <h3 class="cs-card-title">Manav.AI Companion Interface</h3>
+              <p class="cs-card-summary">
+                Designed as an integral workspace partner rather than a separate chatbot — capable of summarizing
+                activity, searching workspace documents, and presenting transparent reasoning steps.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);">
+                    <i class="bi bi-robot"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Allows users to ask questions about active projects, generate meeting recaps, identify overdue tasks,
+                  and explore suggested workflow improvements.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Workspace-Aware Assistance:</strong> Showing reasoning and execution context builds trust
+                  while keeping AI grounded in the user's tasks, docs, and projects.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Reasoning
+                  Context</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Document
+                  Search</span>
+                <span class="cs-card-chip"><i class="bi bi-shield-check" style="color: var(--accent-color);"></i>
+                  Local-First
+                  Concept</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 05: CALENDAR & INBOX -->
+          <article class="cs-split-card" data-index="4">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 05 // CALENDAR &amp; FOCUS</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(5)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(5)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Calendar.png"
+                  alt="Taskflow AI Calendar & Focus Planner" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Interactive Timeline, Focus Windows &amp; Unified Inbox</span>
+                <span class="cs-media-tech">Deep-Work Blocks &bull; Action-Required Triage</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  05
+                  OF 16</span>
+                <span class="cs-card-role-badge">TIME &amp; TRIAGE</span>
+              </div>
+              <h3 class="cs-card-title">Calendar Focus Planner &amp; Unified Inbox</h3>
+              <p class="cs-card-summary">
+                Balances meetings with protected deep-work blocks across day, week, and month views while the Unified
+                Inbox turns mentions and alerts into actionable tasks.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);">
+                    <i class="bi bi-calendar4-week"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Helps professionals protect uninterrupted focus windows, manage calendar sources, and triage inbox
+                  messages with AI-generated summaries and suggested replies.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Reduced Overload:</strong> Direct mentions, security alerts, and action-required items are
+                  separated from noise and convert into tasks in one click.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Deep-Work
+                  Blocks</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  AI
+                  Suggested Replies</span>
+                <span class="cs-card-chip"><i class="bi bi-inbox-fill" style="color: var(--accent-color);"></i> Action
+                  Conversion</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 06: SETTINGS & ROLES -->
+          <article class="cs-split-card" data-index="5">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 06 // PRIVACY &amp; ROLES</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(6)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(6)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Settings.png"
+                  alt="Taskflow AI Settings & Privacy Controls" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill">
+                    <i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES
+                  </span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Workspace Settings, AI Preferences &amp; Role Perspectives</span>
+                <span class="cs-media-tech">Employee &bull; Admin &bull; Executive Views</span>
+              </div>
+            </div>
+
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  06
+                  OF 16</span>
+                <span class="cs-card-role-badge">GOVERNANCE &amp; ROLES</span>
+              </div>
+              <h3 class="cs-card-title">Settings, Privacy &amp; Role Perspectives</h3>
+              <p class="cs-card-summary">
+                Gives teams transparent control over AI model preferences, proposed storage and security policies, and
+                tailored Employee, Administrator, and Executive (CEO) views.
+              </p>
+
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);">
+                    <i class="bi bi-gear-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  Adapts workspace statistics, permissions, and available actions to each user's organizational role
+                  while keeping privacy controls visible and understandable.
+                </p>
+              </div>
+
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text">
+                  <strong>Unified Role Architecture:</strong> One consistent profile system adapts data density across
+                  Employee, Admin, and CEO perspectives without building separate apps.
+                </p>
+              </div>
+
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Privacy
+                  Controls</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i> 3
+                  Role
+                  Perspectives</span>
+                <span class="cs-card-chip"><i class="bi bi-sliders" style="color: var(--accent-color);"></i> AI Model
+                  Config</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 07: ACTIVE MEETING CHAMBER -->
+          <article class="cs-split-card" data-index="6">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 07 // ACTIVE MEETING CHAMBER</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(7)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(7)">
+                <div class="cs-media-scanline"></div>
+                <img
+                  src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings Hub - B - (Active Meeting & Call Chamber).png"
+                  alt="Taskflow AI Active Meeting & Call Chamber" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Live Video Chamber &amp; Shared Meeting Notes</span>
+                <span class="cs-media-tech">Live Transcript &bull; AI Action Extraction</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  07 OF 16</span>
+                <span class="cs-card-role-badge">LIVE CALL CHAMBER</span>
+              </div>
+              <h3 class="cs-card-title">Active Meeting &amp; Call Chamber</h3>
+              <p class="cs-card-summary">Live video conferencing chamber uniting participant management, meeting
+                controls, shared notes, and real-time AI transcription.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-camera-video-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Keeps live discussion, shared notes, and AI-detected action items
+                  side-by-side during active team calls.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>No Lost Decisions:</strong> Meeting notes and transcripts feed
+                  directly into project deliverables without switching apps.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Live Video Grid</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Shared Notes</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 08: SCREEN SHARE MODE -->
+          <article class="cs-split-card" data-index="7">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 08 // SCREEN SHARE MODE</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(8)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(8)">
+                <div class="cs-media-scanline"></div>
+                <img
+                  src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings Hub - C - (Active Meeting & Call Chamber) - Screen Share.png"
+                  alt="Taskflow AI Screen Share Mode" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Active Call Chamber &bull; Presenter Screen Share</span>
+                <span class="cs-media-tech">Focus Stage &bull; Attendee Rail</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  08 OF 16</span>
+                <span class="cs-card-role-badge">PRESENTER COLLABORATION</span>
+              </div>
+              <h3 class="cs-card-title">Active Meeting — Screen Share Mode</h3>
+              <p class="cs-card-summary">Dedicated presenter layout prioritizing shared screens while keeping
+                participant context and meeting controls accessible.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-display-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Maximizes readable canvas space for design critiques, code walkthroughs,
+                  and sprint reviews.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Clutter-Free Presenting:</strong> Collapses secondary chrome
+                  cleanly without hiding live transcript or call controls.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Presenter Focus</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Call Controls</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 09: UNIFIED INBOX -->
+          <article class="cs-split-card" data-index="8">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 09 // UNIFIED INBOX</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(9)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(9)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Inbox.png" alt="Taskflow AI Unified Inbox"
+                  decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Unified Inbox &amp; Activity Feed</span>
+                <span class="cs-media-tech">AI Summaries &bull; Suggested Replies</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  09 OF 16</span>
+                <span class="cs-card-role-badge">COMMUNICATION TRIAGE</span>
+              </div>
+              <h3 class="cs-card-title">Unified Inbox &amp; Action Triage</h3>
+              <p class="cs-card-summary">Consolidates direct mentions, action-required messages, security alerts, and
+                AI-suggested replies in one calm stream.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-inbox-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Helps users review sender context, linked projects, and AI summaries
+                  without drowning in notification noise.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Message-to-Task Conversion:</strong> Turns incoming requests
+                  directly into tracked action items in one click.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  AI Summaries</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Convert to Task</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 10: MEETINGS DIRECTORY -->
+          <article class="cs-split-card" data-index="9">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 10 // MEETINGS DIRECTORY</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(10)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(10)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings.png"
+                  alt="Taskflow AI Meetings Directory & History" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Meetings Directory, Recordings &amp; History</span>
+                <span class="cs-media-tech">Search &amp; Filter &bull; Past Summaries</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  10 OF 16</span>
+                <span class="cs-card-role-badge">MEETING ARCHIVE</span>
+              </div>
+              <h3 class="cs-card-title">Meetings History &amp; Search</h3>
+              <p class="cs-card-summary">Searchable archive of past meeting recordings, AI-generated summaries, and
+                extracted action items linked to projects.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-clock-history"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Lets teammates catch up on missed sessions and locate past decisions in
+                  seconds.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Institutional Memory:</strong> Eliminates re-asking "what did we
+                  decide last week?" across teams.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Past Recordings</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Project Linked</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 11: EMPLOYEE PERSPECTIVE -->
+          <article class="cs-split-card" data-index="10">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 11 // EMPLOYEE PERSPECTIVE</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(11)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(11)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — User Profile (Employee Perspective).png"
+                  alt="Taskflow AI User Profile Employee Perspective" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">User Profile &bull; Employee Perspective</span>
+                <span class="cs-media-tech">Personal Tasks &bull; Focus Stats</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  11 OF 16</span>
+                <span class="cs-card-role-badge">ROLE: EMPLOYEE</span>
+              </div>
+              <h3 class="cs-card-title">User Profile — Employee Perspective</h3>
+              <p class="cs-card-summary">Tailored individual contributor view highlighting assigned deliverables, focus
+                sessions, and personal activity metrics.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-person-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Keeps contributors focused on daily priorities and personal progress
+                  without executive or admin clutter.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Focused Clarity:</strong> Surfaces only the permissions and
+                  telemetry relevant to individual execution.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Personal Stats</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Role-Adapted UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 12: ADMIN PERSPECTIVE -->
+          <article class="cs-split-card" data-index="11">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 12 // ADMIN PERSPECTIVE</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(12)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(12)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — User Profile (Admin Perspective).png"
+                  alt="Taskflow AI User Profile Admin Perspective" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">User Profile &bull; Administrator Perspective</span>
+                <span class="cs-media-tech">Permissions &bull; Workspace Policies</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  12 OF 16</span>
+                <span class="cs-card-role-badge">ROLE: ADMINISTRATOR</span>
+              </div>
+              <h3 class="cs-card-title">User Profile — Administrator Perspective</h3>
+              <p class="cs-card-summary">Governance-focused profile state surfacing team permissions, workspace access
+                controls, and system configuration.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-shield-lock-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Empowers workspace administrators to audit access policies and manage team
+                  permissions from one consistent profile layout.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Unified Governance:</strong> Reuses the same profile architecture
+                  while elevating security and team management controls.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Access Policies</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Team Controls</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 13: CEO PERSPECTIVE -->
+          <article class="cs-split-card" data-index="12">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 13 // EXECUTIVE PERSPECTIVE</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(13)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(13)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — User Profile (CEO Perspective).png"
+                  alt="Taskflow AI User Profile CEO Perspective" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">User Profile &bull; Executive (CEO) Perspective</span>
+                <span class="cs-media-tech">Org KPIs &bull; Strategic Oversight</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  13 OF 16</span>
+                <span class="cs-card-role-badge">ROLE: EXECUTIVE</span>
+              </div>
+              <h3 class="cs-card-title">User Profile — Executive (CEO) Perspective</h3>
+              <p class="cs-card-summary">High-level leadership perspective summarizing cross-department velocity,
+                strategic KPIs, and workspace health.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-graph-up-arrow"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Enables founders and executives to monitor organization-wide momentum and
+                  make faster operational decisions.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Zero-Noise Oversight:</strong> Distills multi-team execution into
+                  executive telemetry without manual status decks.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Org Telemetry</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Strategic KPIs</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 14: SIGN UP -->
+          <article class="cs-split-card" data-index="13">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 14 // WORKSPACE SIGN UP</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(14)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(14)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Sign Up.png" alt="Taskflow AI Sign Up"
+                  decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Workspace Onboarding &amp; Sign Up</span>
+                <span class="cs-media-tech">Account Creation &bull; Local-First Promise</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  14 OF 16</span>
+                <span class="cs-card-role-badge">ONBOARDING FLOW</span>
+              </div>
+              <h3 class="cs-card-title">Workspace Onboarding &amp; Sign Up</h3>
+              <p class="cs-card-summary">Clean entry experience introducing Taskflow AI's "Your AI. Your Data. Your
+                Workspace." philosophy from the first screen.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-door-open-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Guides new users through account creation and workspace initialization with
+                  minimal friction.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Immediate Trust:</strong> Communicates data ownership and calm
+                  workspace clarity before the user even enters the dashboard.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Clean Entry</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Trust Cues</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 15: SIGN UP STEP 2 -->
+          <article class="cs-split-card" data-index="14">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 15 // ONBOARDING STEP 2</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(15)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(15)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Sign Up-1.png"
+                  alt="Taskflow AI Sign Up Step 2" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Onboarding Step 2 &bull; Role &amp; Privacy Setup</span>
+                <span class="cs-media-tech">Workspace Config &bull; Team Setup</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  15 OF 16</span>
+                <span class="cs-card-role-badge">WORKSPACE SETUP</span>
+              </div>
+              <h3 class="cs-card-title">Onboarding — Role &amp; Privacy Setup</h3>
+              <p class="cs-card-summary">Secondary onboarding state configuring role perspective, workspace preferences,
+                and initial privacy settings.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-person-check-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Tailors the initial dashboard and Manav.AI workspace context to the user's
+                  role from day one.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Personalized Start:</strong> Eliminates blank-state friction by
+                  pre-configuring relevant modules during signup.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Role Selection</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Privacy Defaults</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 16: BRAND & MEETING MARK -->
+          <article class="cs-split-card" data-index="15">
+            <div class="cs-split-media">
+              <div class="cs-media-header">
+                <div class="cs-window-dots">
+                  <span class="cs-dot cs-dot--red"></span>
+                  <span class="cs-dot cs-dot--yellow"></span>
+                  <span class="cs-dot cs-dot--green"></span>
+                </div>
+                <span class="cs-media-badge">FIG 16 // BRAND IDENTITY MARK</span>
+                <button class="cs-inspect-btn" onclick="openLightbox(16)" title="Open High-Resolution Lightbox">
+                  <i class="bi bi-arrows-angle-expand"></i>
+                  <span>INSPECT</span>
+                </button>
+              </div>
+              <div class="cs-media-frame" onclick="openLightbox(16)">
+                <div class="cs-media-scanline"></div>
+                <img src="/Images/img-case-study/Task-flow-AI/Modern Green Meeting Logo.png"
+                  alt="Taskflow AI Brand & Meeting Identity Mark" decoding="async" />
+                <div class="cs-media-overlay">
+                  <span class="cs-media-overlay-pill"><i class="bi bi-zoom-in"></i> CLICK TO EXPAND FULL-RES</span>
+                </div>
+              </div>
+              <div class="cs-media-footer">
+                <span class="cs-media-caption">Taskflow AI Brand &amp; Meeting Identity Mark</span>
+                <span class="cs-media-tech">Emerald Visual System &bull; var(--accent-hover) /
+                  var(--accent-color)</span>
+              </div>
+            </div>
+            <div class="cs-split-content">
+              <div class="cs-card-subhead">
+                <span class="cs-card-step-badge"
+                  style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color); background: rgba(var(--accent-rgb),0.1);">STEP
+                  16 OF 16</span>
+                <span class="cs-card-role-badge">VISUAL IDENTITY</span>
+              </div>
+              <h3 class="cs-card-title">Brand &amp; Meeting Identity Mark</h3>
+              <p class="cs-card-summary">Modern emerald green identity mark designed to express trust, clarity, and
+                connected workspace collaboration.</p>
+              <div class="cs-rationale-box cs-rationale-box--purpose">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--purpose"
+                    style="background: rgba(var(--accent-rgb),0.15); color: var(--accent-color);"><i
+                      class="bi bi-palette-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IT IS FOR</h4>
+                </div>
+                <p class="cs-rationale-text">Anchors the Taskflow AI product identity across the app shell, meetings
+                  hub, and workspace onboarding.</p>
+              </div>
+              <div class="cs-rationale-box cs-rationale-box--solved">
+                <div class="cs-rationale-header">
+                  <div class="cs-rationale-icon cs-rationale-icon--solved"
+                    style="background: rgba(var(--cs-green-rgb),0.15); color: var(--cs-green);"><i
+                      class="bi bi-check-circle-fill"></i></div>
+                  <h4 class="cs-rationale-title">WHAT IS SOLVED WITH THIS DESIGN</h4>
+                </div>
+                <p class="cs-rationale-text"><strong>Distinctive Calm:</strong> Avoids cold clinical blues in favor of
+                  an approachable, privacy-first emerald palette.</p>
+              </div>
+              <div class="cs-card-chips">
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Brand Mark</span>
+                <span class="cs-card-chip"><i class="bi bi-check-circle-fill" style="color: var(--accent-color);"></i>
+                  Emerald System</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 04: DESIGN SYSTEM ==================== -->
+    <section id="section-design-system" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">04 // DESIGN SYSTEM &amp; TOKENS</span>
+        <h2 class="cs-section-title">Design System &amp; Workspace UI Tokens</h2>
+      </div>
+
+      <p style="color: var(--cs-muted); line-height: 1.6; margin-bottom: 2rem;">
+        Taskflow AI's visual language pairs calm emerald trust cues with crisp high-density data surfaces, mathematical
+        8px spatial rhythm, and reusable Figma components across all 10 modules.
+      </p>
+
+      <div class="cs-glass-card cs-p-8 cs-space-y-lg filterable-item" data-tech="system ux frontend">
+        <!-- Color Tokens Grid -->
+        <div class="cs-space-y">
+          <span class="cs-meta-label" style="margin-bottom: 1rem;">Core Workspace Color Tokens</span>
+          <div class="cs-color-grid">
+            <div class="cs-color-card">
+              <div class="cs-color-swatch"
+                style="background: var(--accent-hover); box-shadow: 0 0 16px rgba(var(--accent-rgb),0.45);"></div>
+              <div class="cs-color-hex">var(--accent-hover)</div>
+              <div class="cs-color-name">Forest Primary</div>
+            </div>
+            <div class="cs-color-card">
+              <div class="cs-color-swatch"
+                style="background: var(--accent-color); box-shadow: 0 0 16px rgba(var(--accent-rgb),0.4);"></div>
+              <div class="cs-color-hex">var(--accent-color)</div>
+              <div class="cs-color-name">Emerald AI Accent</div>
+            </div>
+            <div class="cs-color-card">
+              <div class="cs-color-swatch" style="background: #f8f9ff; border: 1px solid #cbd5e1;"></div>
+              <div class="cs-color-hex">#F8F9FF</div>
+              <div class="cs-color-name">Workspace Canvas</div>
+            </div>
+            <div class="cs-color-card">
+              <div class="cs-color-swatch" style="background: #0f172a; border: 1px solid #1e293b;"></div>
+              <div class="cs-color-hex">#0F172A</div>
+              <div class="cs-color-name">High-Contrast Ink</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography Breakdown -->
+        <div class="cs-space-y" style="margin-top: 2rem;">
+          <span class="cs-meta-label" style="margin-bottom: 1rem;">Typography Hierarchy &amp; Pairing</span>
+          <div class="cs-type-grid-2col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+            <div class="cs-type-card" style="border-left: 2px solid var(--accent-color);">
+              <div class="cs-type-label" style="color: var(--accent-color);">INTERFACE, CARDS &amp; HIERARCHY [INTER]
+              </div>
+              <div class="cs-type-name" style="font-family: 'Inter', sans-serif;">Inter</div>
+              <div class="cs-type-desc">Clean neutral grotesque engineered for high-density SaaS dashboards, task
+                tables, meeting notes, and long-form workspace readability.</div>
+            </div>
+            <div class="cs-type-card" style="border-left: 2px solid var(--accent-hover);">
+              <div class="cs-type-label" style="color: var(--accent-color);">TELEMETRY, TAGS &amp; SHORTCUTS [JETBRAINS
+                MONO]
+              </div>
+              <div class="cs-type-name" style="font-family: 'JetBrains Mono', monospace;">JetBrains Mono</div>
+              <div class="cs-type-desc">Tabular monospace metrics, sprint counters, keyboard shortcut badges, and
+                system status indicators across all 10 modules.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 05: OUTCOMES & REFLECTION ==================== -->
+    <section id="section-results" style="padding-top: 1rem; scroll-margin-top: 3rem;">
+      <div class="cs-section-header">
+        <span class="cs-section-label">05 // DESIGN DECISIONS &amp; REFLECTION</span>
+        <h2 class="cs-section-title">System Thinking, Limitations &amp; Next Steps</h2>
+      </div>
+
+      <!-- Design Reflection Quote -->
+      <div class="cs-glass-card cs-p-8 cs-quote-card cs-mb-10 filterable-item" data-tech="ux ai system privacy">
+        <div class="cs-quote-glow"
+          style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.18) 0%, transparent 70%);"></div>
+        <blockquote class="cs-quote-text">
+          &ldquo;Designing across 10 interconnected modules taught me that navigation architecture matters far more than
+          surface polish. When Manav.AI, meetings, tasks, and role permissions share one coherent system, users stop
+          thinking about tool-switching and focus on the work.&rdquo;
+        </blockquote>
+        <div class="cs-quote-footer">
+          <div>
+            <div class="cs-quote-name">Manav Tyagi</div>
+            <div class="cs-quote-role">UI/UX &amp; Product Designer &bull; Conceptual Case Study Reflection</div>
+          </div>
+          <div class="cs-verified-badge" style="border-color: rgba(var(--accent-rgb),0.3); color: var(--accent-color);">
+            CONCEPTUAL DESIGN
+            // 7 PHASES</div>
+        </div>
+      </div>
+
+      <!-- Key Learnings -->
+      <div style="color: var(--cs-muted); line-height: 1.7; margin-bottom: 3rem;">
+        <h3 style="font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.015em; margin-bottom: 0.75rem;">
+          Key Learnings, Limitations &amp; Next Steps</h3>
+        <p style="margin-bottom: 0.85rem;">
+          Working at this scale forced me to think in <span class="cs-highlight">reusable systems rather than isolated
+            screens</span>: solving sidebar cognitive overload across 10 modules, embedding Manav.AI as a contextual
+          partner, adapting the Meetings Hub across pre-call, active-call, and review states, and unifying Employee,
+          Admin, and CEO profiles inside one component architecture.
+        </p>
+        <p style="margin: 0;">
+          Because this is a conceptual product design study, local-first AI execution, encryption, and third-party
+          calendar sync are proposed design principles rather than implemented engineering. Next steps would include
+          moderated usability testing on the navigation hierarchy and validating the contextual AI interaction pattern
+          with product and engineering teams.
+        </p>
+      </div>
+
+      <!-- End Links -->
+      <div class="cs-end-links">
+        <a class="cs-end-link" href="/projects.html">
+          <span>&larr;</span> BACK TO ALL PROJECTS
+        </a>
+        <a class="cs-end-btn" href="/case-study/manav-ai.html" style="border-color: var(--accent-color); color: #fff;">
+          <span>VIEW MANAV A.I. CASE STUDY</span>
+          <span>&nearr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== MORE PROJECTS (Case Study Pages Only) ==================== -->
+    <div id="more-projects-placeholder"></div>
+
+  </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="cs-lightbox" id="lightbox" onclick="closeLightboxOnBackdrop(event)">
+    <div class="cs-lightbox-glow">
+      <div class="cs-lightbox-glow-orb"
+        style="background: radial-gradient(circle, rgba(var(--accent-rgb), 0.25) 0%, transparent 70%);"></div>
+    </div>
+    <div class="cs-lightbox-panel" onclick="event.stopPropagation()">
+      <!-- Header -->
+      <div class="cs-lightbox-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span class="cs-lightbox-dot" style="background: var(--accent-color);"></span>
+          <span class="cs-lightbox-title" id="lightbox-title">FIG 00 // HERO SHOWCASE</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <span class="cs-lightbox-index" id="lightbox-index">01 / 15</span>
+          <button class="cs-lightbox-close" onclick="closeLightbox()" title="Close Lightbox (Esc)">✕</button>
+        </div>
+      </div>
+
+      <!-- Main Image View -->
+      <div class="cs-lightbox-body">
+        <button class="cs-lightbox-nav cs-lightbox-nav--prev" onclick="prevImage()" title="Previous Image (←)">
+          ‹
+        </button>
+
+        <img id="lightbox-img" src="" alt="Taskflow AI High Resolution Preview" />
+
+        <button class="cs-lightbox-nav cs-lightbox-nav--next" onclick="nextImage()" title="Next Image (→)">
+          ›
+        </button>
+      </div>
+
+      <!-- Footer Info -->
+      <div class="cs-lightbox-footer">
+        <div class="cs-lightbox-info">
+          <div class="cs-lightbox-caption" id="lightbox-caption"></div>
+          <div class="cs-lightbox-tech" id="lightbox-tech"></div>
+        </div>
+        <div class="cs-lightbox-hint">
+          <span>ESC: CLOSE</span>
+          <span>←/→: NAVIGATE</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER PLACEHOLDER ==================== -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Vendor Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="/js/lightfall.js"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ═══════════════════════════════════════════════
+         LIGHTBOX IMAGE DATA (TASKFLOW AI ASSETS)
+         ═══════════════════════════════════════════════ */
+      const LIGHTBOX_DATA = [
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png',
+          title: 'FIG 00 // HERO SHOWCASE — ENTERPRISE PRODUCTIVITY DASHBOARD',
+          caption: 'Centralized workspace dashboard showing total/pending/completed tasks, active projects, meeting notes, and the embedded Manav.AI assistant.',
+          tech: '10 Modules · Desktop-First SaaS · Figma Concept'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png',
+          title: 'FIG 01 // ENTERPRISE PRODUCTIVITY DASHBOARD',
+          caption: 'Immediate workload visibility combining task statistics, sprint charts, recent tasks, and contextual AI recommendations.',
+          tech: 'Task Telemetry · Active Projects · Manav.AI Panel'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Projects.png',
+          title: 'FIG 02 // PROJECT MANAGEMENT & VELOCITY',
+          caption: 'Multi-project portfolio management with status indicators, sprint velocity, milestones, team assignments, and activity feed.',
+          tech: 'Project Cards · Milestones · Git Context Concept'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings Hub.png',
+          title: 'FIG 03 // MEETINGS HUB & COLLABORATION',
+          caption: 'Unified meetings overview connecting upcoming schedules, past recordings, AI summaries, and extracted action items.',
+          tech: 'Scheduling · Transcripts · Action Item Extraction'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — AI Assistant.png',
+          title: 'FIG 04 // MANAV.AI CONTEXTUAL COMPANION',
+          caption: 'Workspace-aware AI companion capable of answering project questions, summarizing activity, searching docs, and showing reasoning context.',
+          tech: 'Contextual AI · Document Search · Reasoning Context'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Calendar.png',
+          title: 'FIG 05 // CALENDAR & FOCUS PLANNER',
+          caption: 'Interactive timeline balancing scheduled meetings with deep-work focus blocks across day, week, and month views.',
+          tech: 'Focus Allocation · Deep-Work Blocks · Schedule Optimization'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Settings.png',
+          title: 'FIG 06 // SETTINGS, PRIVACY & AI CONFIGURATION',
+          caption: 'Workspace administration controls for general preferences, AI model configuration, storage concepts, and privacy settings.',
+          tech: 'Privacy Controls · Team Permissions · AI Preferences'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings Hub - B - (Active Meeting & Call Chamber).png',
+          title: 'FIG 07 // ACTIVE MEETING & CALL CHAMBER',
+          caption: 'Live video conferencing chamber with participant controls, shared meeting notes, live transcript, and AI action extraction.',
+          tech: 'Live Video · Shared Notes · AI Transcript'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings Hub - C - (Active Meeting & Call Chamber) - Screen Share.png',
+          title: 'FIG 08 // ACTIVE MEETING — SCREEN SHARE MODE',
+          caption: 'Dedicated presenter layout keeping participant context and meeting controls accessible during screen sharing.',
+          tech: 'Screen Share Layout · Presenter Controls'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Inbox.png',
+          title: 'FIG 09 // UNIFIED INBOX & ACTIVITY FEED',
+          caption: 'Centralized message triage separating direct mentions, action-required alerts, and security notifications with AI suggested replies.',
+          tech: 'AI Summaries · Suggested Replies · Convert to Task'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Meetings.png',
+          title: 'FIG 10 // MEETINGS DIRECTORY & ARCHIVE',
+          caption: 'Searchable history of past meetings, recordings, and AI-generated summaries linked to projects.',
+          tech: 'Meeting History · Search & Filter · Project Links'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — User Profile (Employee Perspective).png',
+          title: 'FIG 11 // USER PROFILE — EMPLOYEE PERSPECTIVE',
+          caption: 'Role-adapted profile view emphasizing personal tasks, focus stats, and individual contributions.',
+          tech: 'Role-Based Architecture · Employee View'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — User Profile (Admin Perspective).png',
+          title: 'FIG 12 // USER PROFILE — ADMINISTRATOR PERSPECTIVE',
+          caption: 'Role-adapted profile view surfacing workspace governance, team permissions, and system configuration.',
+          tech: 'Role-Based Architecture · Admin View'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — User Profile (CEO Perspective).png',
+          title: 'FIG 13 // USER PROFILE — EXECUTIVE (CEO) PERSPECTIVE',
+          caption: 'Role-adapted executive perspective highlighting organization-wide metrics, project health, and strategic oversight.',
+          tech: 'Role-Based Architecture · Executive View'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Sign Up.png',
+          title: 'FIG 14 // WORKSPACE ONBOARDING & SIGN UP',
+          caption: 'Clean onboarding flow introducing Taskflow AI’s privacy-first workspace setup.',
+          tech: 'Onboarding Flow · Workspace Creation'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Taskflow AI — Sign Up-1.png',
+          title: 'FIG 15 // ONBOARDING ROLE & PRIVACY CONFIGURATION',
+          caption: 'Secondary onboarding state configuring workspace role, local-first preferences, and initial team setup.',
+          tech: 'Onboarding Step 2 · Role & Privacy Preferences'
+        },
+        {
+          src: '/Images/img-case-study/Task-flow-AI/Modern Green Meeting Logo.png',
+          title: 'FIG 16 // TASKFLOW AI BRAND & MEETING IDENTITY MARK',
+          caption: 'Emerald green visual mark designed to communicate clarity, trust, and connected collaboration.',
+          tech: 'Brand Identity · var(--accent-hover) / var(--accent-color)'
+        }
+      ];
+
+      let currentLightboxIndex = 0;
+
+      /* ═══════════════════════════════════════════════
+         LIGHTBOX CONTROLLER
+         ═══════════════════════════════════════════════ */
+      window.openLightbox = function (index) {
+        currentLightboxIndex = index % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+        document.getElementById('lightbox').classList.add('open');
+        document.body.style.overflow = 'hidden';
+      };
+
+      window.closeLightbox = function () {
+        document.getElementById('lightbox').classList.remove('open');
+        document.body.style.overflow = '';
+      };
+
+      window.closeLightboxOnBackdrop = function (e) {
+        if (e.target === e.currentTarget) closeLightbox();
+      };
+
+      window.nextImage = function () {
+        currentLightboxIndex = (currentLightboxIndex + 1) % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+      };
+
+      window.prevImage = function () {
+        currentLightboxIndex = (currentLightboxIndex - 1 + LIGHTBOX_DATA.length) % LIGHTBOX_DATA.length;
+        updateLightboxContent();
+      };
+
+      function updateLightboxContent() {
+        const data = LIGHTBOX_DATA[currentLightboxIndex];
+        document.getElementById('lightbox-img').src = data.src;
+        document.getElementById('lightbox-title').textContent = data.title;
+        document.getElementById('lightbox-caption').textContent = data.caption;
+        document.getElementById('lightbox-tech').textContent = data.tech;
+        document.getElementById('lightbox-index').textContent =
+          String(currentLightboxIndex + 1).padStart(2, '0') + ' / ' + String(LIGHTBOX_DATA.length).padStart(2, '0');
+      }
+
+      document.addEventListener('keydown', function (e) {
+        const lb = document.getElementById('lightbox');
+        if (!lb || !lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') nextImage();
+        if (e.key === 'ArrowLeft') prevImage();
+      });
+
+      /* ═══════════════════════════════════════════════
+         INTERACTIVE DISCIPLINE FILTER
+         ═══════════════════════════════════════════════ */
+      window.setTechFilter = function (filter) {
+        const items = document.querySelectorAll('.filterable-item');
+        const buttons = document.querySelectorAll('.cs-filter-btn');
+        const banner = document.getElementById('filter-banner');
+        const bannerName = document.getElementById('filter-banner-name');
+        const matchCount = document.getElementById('filter-match-count');
+
+        buttons.forEach(btn => {
+          const isActive = btn.getAttribute('data-filter') === filter;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        if (filter === 'all') {
+          items.forEach(item => {
+            item.style.opacity = '1';
+            item.style.filter = 'none';
+          });
+          banner.classList.remove('active');
+          const indicator = document.getElementById('filter-status-indicator');
+          if (indicator) indicator.textContent = 'CLICK TO FILTER CASE STUDY';
+          return;
+        }
+
+        let matches = 0;
+        items.forEach(item => {
+          const techList = item.getAttribute('data-tech') || '';
+          if (techList.split(' ').includes(filter)) {
+            item.style.opacity = '1';
+            item.style.filter = 'none';
+            matches++;
+          } else {
+            item.style.opacity = '0.2';
+            item.style.filter = 'grayscale(80%)';
+          }
+        });
+
+        banner.classList.add('active');
+        const filterNames = {
+          ux: 'Product Strategy & IA',
+          ai: 'Manav.AI Companion',
+          frontend: 'Workspace Modules UI',
+          privacy: 'Privacy & Role Views',
+          system: 'Design System & Tokens'
+        };
+        bannerName.textContent = filterNames[filter] || filter.toUpperCase();
+        matchCount.textContent = `(${matches} sections highlighted)`;
+        const indicator = document.getElementById('filter-status-indicator');
+        if (indicator) indicator.textContent = `FILTER ACTIVE: ${filterNames[filter] || filter}`;
+      };
+
+      /* ═══════════════════════════════════════════════
+         SIDEBAR NAVIGATION & SCROLLSPY
+         ═══════════════════════════════════════════════ */
+      function initSidebarNav() {
+        const links = document.querySelectorAll('.cs-sidebar .cs-nav-link');
+        const sections = Array.from(links).map(link => {
+          const targetId = link.getAttribute('href')?.slice(1);
+          return { link, section: document.getElementById(targetId) };
+        }).filter(item => item.section !== null);
+
+        if (!sections.length) return;
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const activeId = entry.target.id;
+              links.forEach(l => {
+                const matches = l.getAttribute('href') === '#' + activeId;
+                l.classList.toggle('active', matches);
+                const num = l.querySelector('.cs-nav-num');
+                if (num) num.classList.toggle('active-num', matches);
+              });
+            }
+          });
+        }, {
+          root: null,
+          rootMargin: '-100px 0px -60% 0px',
+          threshold: 0
+        });
+
+        sections.forEach(({ section }) => observer.observe(section));
+
+        links.forEach(link => {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const targetId = link.getAttribute('href')?.slice(1);
+            const target = targetId ? document.getElementById(targetId) : null;
+            if (target) {
+              const offset = 100;
+              const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+              window.scrollTo({ top, behavior: 'smooth' });
+              if (history.replaceState) history.replaceState(null, null, '#' + targetId);
+            }
+          });
+        });
+      }
+
+      /* ═══════════════════════════════════════════════
+         LIGHTFALL WEBGL2 BACKGROUND INITIALIZATION
+         ═══════════════════════════════════════════════ */
+      function initLightfallBackground() {
+        if (typeof window.initLightfall === 'function') {
+          const runLightfall = () => {
+            window.initLightfall('#cs-lightfall-bg', {
+              colors: ["#ff5757", "#ff7070", "#ff3344", "#ff8a8a", "#e04848"],
+              backgroundColor: "#050505",
+              speed: 0.05,
+              streakCount: 2,
+              streakWidth: 0.45,
+              twinkle: 0.25,
+              backgroundGlow: 0.08,
+              headGlow: 0.6,
+              bloom: 0.22,
+              mouseInteraction: false,
+              holdToWarp: false,
+              intro: true,
+              streakLength: 1.0,
+              density: 0.38,
+              glow: 0.75,
+              depth: 0.5,
+              zoom: 3.0,
+              fade: 0.1,
+              opacity: 0.72,
+              lightMode: false
+            });
+          };
+
+          if (document.body && document.body.classList.contains('preloader-active')) {
+            window.addEventListener('preloaderDismissed', runLightfall, { once: true });
+          } else {
+            runLightfall();
+          }
+        }
+      }
+
+      /* ═══════════════════════════════════════════════
+         INTERACTIVE DESIGN DECK (SCROLL + CLICK)
+         ═══════════════════════════════════════════════ */
+      function initDesignDeck() {
+        const deckContainer = document.getElementById('csDesignDeck');
+        if (!deckContainer) return;
+
+        const tabs = deckContainer.querySelectorAll('.cs-deck-tab');
+        const cards = deckContainer.querySelectorAll('.cs-split-card');
+        const dots = deckContainer.querySelectorAll('.cs-deck-dot');
+        const prevBtn = document.getElementById('csDeckPrev');
+        const nextBtn = document.getElementById('csDeckNext');
+        const counter = document.getElementById('csDeckCounter');
+
+        const total = cards.length;
+        if (!total) return;
+        let activeIndex = 0;
+        let isTransitioning = false;
+
+        function setCard(newIndex) {
+          if (newIndex < 0 || newIndex >= total || newIndex === activeIndex) return;
+
+          activeIndex = newIndex;
+
+          cards.forEach((card, idx) => {
+            card.classList.toggle('active', idx === activeIndex);
+          });
+
+          tabs.forEach((tab, idx) => {
+            tab.classList.toggle('active', idx === activeIndex);
+          });
+          if (tabs[activeIndex]) {
+            tabs[activeIndex].scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+          }
+
+          dots.forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === activeIndex);
+          });
+
+          if (counter) {
+            counter.innerHTML = String(activeIndex + 1).padStart(2, '0') + ' <span style="opacity: 0.4;">/ ' + String(total).padStart(2, '0') + '</span>';
+          }
+
+          if (prevBtn) prevBtn.disabled = activeIndex === 0;
+          if (nextBtn) nextBtn.disabled = activeIndex === total - 1;
+        }
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const idx = parseInt(tab.getAttribute('data-card-index'), 10);
+            if (!isNaN(idx)) setCard(idx);
+          });
+        });
+
+        dots.forEach((dot) => {
+          dot.addEventListener('click', () => {
+            const idx = parseInt(dot.getAttribute('data-index'), 10);
+            if (!isNaN(idx)) setCard(idx);
+          });
+        });
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => setCard(activeIndex - 1));
+          prevBtn.disabled = activeIndex === 0;
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => setCard(activeIndex + 1));
+        }
+
+        let wheelDebounceTimer = null;
+        deckContainer.addEventListener('wheel', (e) => {
+          if (isTransitioning) return;
+
+          const delta = e.deltaY;
+
+          if (delta > 25) {
+            if (activeIndex < total - 1) {
+              e.preventDefault();
+              setCard(activeIndex + 1);
+              isTransitioning = true;
+              clearTimeout(wheelDebounceTimer);
+              wheelDebounceTimer = setTimeout(() => { isTransitioning = false; }, 420);
+            }
+          } else if (delta < -25) {
+            if (activeIndex > 0) {
+              e.preventDefault();
+              setCard(activeIndex - 1);
+              isTransitioning = true;
+              clearTimeout(wheelDebounceTimer);
+              wheelDebounceTimer = setTimeout(() => { isTransitioning = false; }, 420);
+            }
+          }
+        }, { passive: false });
+
+        let touchStartX = 0;
+        let touchStartY = 0;
+        deckContainer.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches[0]) {
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+
+        deckContainer.addEventListener('touchend', (e) => {
+          if (!e.changedTouches || !e.changedTouches[0]) return;
+          const deltaX = e.changedTouches[0].clientX - touchStartX;
+          const deltaY = e.changedTouches[0].clientY - touchStartY;
+
+          if (Math.abs(deltaX) > 40 && Math.abs(deltaX) > Math.abs(deltaY)) {
+            if (deltaX < 0 && activeIndex < total - 1) {
+              setCard(activeIndex + 1);
+            } else if (deltaX > 0 && activeIndex > 0) {
+              setCard(activeIndex - 1);
+            }
+          }
+        }, { passive: true });
+
+        let isHovered = false;
+        deckContainer.addEventListener('mouseenter', () => { isHovered = true; });
+        deckContainer.addEventListener('mouseleave', () => { isHovered = false; });
+
+        document.addEventListener('keydown', (e) => {
+          if (!isHovered) return;
+          if (e.key === 'ArrowRight' && activeIndex < total - 1) {
+            setCard(activeIndex + 1);
+          } else if (e.key === 'ArrowLeft' && activeIndex > 0) {
+            setCard(activeIndex - 1);
+          }
+        });
+      }
+
+      function init() {
+        initSidebarNav();
+        initLightfallBackground();
+        initDesignDeck();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+
+</body>
+
+</html>

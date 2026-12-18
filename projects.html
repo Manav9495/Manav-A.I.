@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth preloader-active">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Selected UI/UX Projects &amp; Case Studies | Manav Tyagi</title>
+
+  <meta name="description"
+    content="Explore selected UI/UX design projects and deep-dive case studies by Manav Tyagi: Ayushi Elevators, Canopy Paws, DKSS Legal, Manav A.I., and UI Foundations." />
+  <meta name="keywords"
+    content="Manav Tyagi, UI/UX Designer, UI UX Designer Projects, UI/UX Case Studies, Figma Design Systems, B2B SaaS Design, Mobile UX Design, Design Tokens" />
+  <meta name="author" content="Manav Tyagi" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://manavportfolio.in/projects.html" />
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manav Tyagi UI/UX Designer Portfolio" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Selected UI/UX Projects &amp; Case Studies | Manav Tyagi" />
+  <meta property="og:description"
+    content="Explore production case studies by UI/UX Designer Manav Tyagi: Enterprise SaaS, mobile UX, AI systems, and design tokens." />
+  <meta property="og:url" content="https://manavportfolio.in/projects.html" />
+  <meta property="og:image" content="https://manavportfolio.in/Images/img-case-study/ayushi/hero.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Selected UI/UX Projects &amp; Case Studies | Manav Tyagi" />
+  <meta name="twitter:description"
+    content="Explore production case studies by UI/UX Designer Manav Tyagi: Enterprise SaaS, mobile UX, AI systems, and design tokens." />
+  <meta name="twitter:image" content="https://manavportfolio.in/Images/img-case-study/ayushi/hero.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://manavportfolio.in/#person",
+        "name": "Manav Tyagi",
+        "jobTitle": "UI/UX Designer",
+        "url": "https://manavportfolio.in/"
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://manavportfolio.in/projects.html#webpage",
+        "name": "Manav Tyagi — UI/UX Projects & Case Studies",
+        "description": "Selected UI/UX design projects and production case studies by Manav Tyagi.",
+        "url": "https://manavportfolio.in/projects.html",
+        "author": {
+          "@id": "https://manavportfolio.in/#person"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/Images/logo/logo.svg" />
+  <link rel="apple-touch-icon" href="/Images/logo/favicon-manav.png" />
+  <meta name="theme-color" content="#050505" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Shared & Layout CSS -->
+  <link rel="stylesheet" href="/css/common-css/common.css" />
+  <link rel="stylesheet" href="/css/all-css-files/case-study-v2.css" />
+  <link rel="stylesheet" href="/css/all-css-files/portfolio.css" />
+
+  <!-- Client Scripts -->
+  <script src="/js/seo-enhancer.js" defer></script>
+  <script src="/js/nav-hovercard.js" defer></script>
+  <!-- Global Common Navigation Bar (Mounts into #navbar-placeholder) -->
+  <script src="/js/common-nav.js"></script>
+  <!-- Global Common Footer Bar (Mounts into #footer-placeholder) -->
+  <script src="/js/common-footer.js"></script>
+  <script src="/js/preloader.js"></script>
+
+  <style>
+    /* Projects Page Enhanced Apple HIG Segmented Control Filter (segmented-controls.md) */
+    .projects-filter-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      max-width: 100%;
+      box-sizing: border-box;
+      margin-bottom: 2.25rem;
+      padding: 0.35rem 0.45rem;
+      background: rgba(14, 18, 28, 0.75);
+      backdrop-filter: blur(28px) saturate(180%);
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 8px 28px -6px rgba(0, 0, 0, 0.55);
+    }
+
+    .projects-filter-btn {
+      font-family: var(--cs-font-sans);
+      font-size: 0.825rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      padding: 0.46rem 1.05rem;
+      border-radius: 980px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--apple-label-secondary, rgba(255, 255, 255, 0.7));
+      cursor: pointer;
+      transition: all 0.22s var(--apple-ease-spring, cubic-bezier(0.16, 1, 0.3, 1));
+      white-space: nowrap;
+      min-height: 38px;
+    }
+
+    .projects-filter-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.06);
+    }
+
+    .projects-filter-btn:active {
+      transform: scale(0.96);
+    }
+
+    .projects-filter-btn.active {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-weight: 600;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.24),
+        0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    .projects-filter-btn:focus-visible {
+      outline: 2px solid var(--accent-color);
+      outline-offset: 2px;
+    }
+
+    /* Projects 1-Card-Per-Row Rich Editorial Showcase */
+    .projects-grid-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+      margin-bottom: 3.5rem;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+    }
+
+    .project-hero-card {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.015) 40%, rgba(8, 11, 20, 0.72) 100%),
+        rgba(12, 15, 24, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 26px;
+      padding: 1.75rem;
+      margin-bottom: 0;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.22),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.03),
+        0 24px 64px -14px rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(32px) saturate(175%);
+      -webkit-backdrop-filter: blur(32px) saturate(175%);
+      transition:
+        transform 0.35s var(--apple-ease-spring, cubic-bezier(0.16, 1, 0.3, 1)),
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-hero-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 28px;
+      right: 28px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.36), rgba(var(--accent-rgb), 0.28), transparent);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .project-hero-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.20);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.30),
+        0 32px 72px -10px rgba(0, 0, 0, 0.92),
+        0 0 36px rgba(var(--accent-rgb), 0.08);
+    }
+
+    .project-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      gap: 2.15rem;
+      align-items: center;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .project-preview-col {
+      order: -1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .project-preview-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      background: #07080d;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.16),
+        0 16px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    .project-preview-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.55s var(--apple-ease-spring, cubic-bezier(0.16, 1, 0.3, 1));
+    }
+
+    .project-hero-card:hover .project-preview-img {
+      transform: scale(1.035);
+    }
+
+    .project-preview-overlay {
+      padding: 0.65rem 0.9rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.9rem;
+      font-family: var(--cs-font-mono, monospace);
+      font-size: 11px;
+      color: #cbd5e1;
+      letter-spacing: 0.02em;
+    }
+
+    .project-preview-overlay strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .project-info-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      justify-content: space-between;
+      min-width: 0;
+    }
+
+    .project-card-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .project-role-meta {
+      font-family: var(--cs-font-mono, monospace);
+      font-size: 11px;
+      color: #94a3b8;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .project-hero-card h2 {
+      font-family: 'Outfit', var(--cs-font-sans);
+      font-size: clamp(1.35rem, 2.05vw, 1.72rem) !important;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+
+    .project-hero-card p.project-summary {
+      font-size: 0.94rem !important;
+      color: var(--apple-label-secondary, #cbd5e1) !important;
+      line-height: 1.64 !important;
+      margin: 0 !important;
+    }
+
+    /* Rich Information: Challenge vs Solution Spec Grid */
+    .project-dossier-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .project-dossier-item {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.075);
+      border-radius: 14px;
+      padding: 0.75rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .project-dossier-label {
+      font-family: var(--cs-font-mono, monospace);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .project-dossier-label--solution {
+      color: #34d399;
+    }
+
+    .project-dossier-text {
+      font-size: 0.83rem;
+      color: #d6dde8;
+      line-height: 1.48;
+    }
+
+    .project-stat-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin: 0.15rem 0;
+    }
+
+    .project-stat-box {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 0.7rem 0.65rem;
+      text-align: center;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .project-stat-box:hover {
+      background: rgba(255, 255, 255, 0.055);
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .project-stat-num {
+      font-family: 'Outfit', var(--cs-font-sans);
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      line-height: 1.18;
+    }
+
+    .project-stat-lbl {
+      font-family: var(--cs-font-mono, monospace);
+      font-size: 11px;
+      color: var(--apple-label-tertiary, #94a3b8);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 0.25rem;
+    }
+
+    .project-actions-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding-top: 0.4rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .project-actions-btns {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 1099.98px) {
+      .project-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
+      }
+
+      .project-preview-frame {
+        min-height: 240px;
+        aspect-ratio: 16 / 10;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .project-hero-card {
+        padding: 1.25rem;
+        border-radius: 20px;
+      }
+
+      .project-dossier-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-stat-strip {
+        gap: 0.5rem;
+      }
+
+      .project-stat-num {
+        font-size: 1.15rem;
+      }
+
+      .project-preview-overlay {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body class="preloader-active"
+  style="background-color: var(--primary-bg); color: var(--text-primary); font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased;">
+
+  <!-- Global Preloader Placeholder -->
+  <div id="preloader-placeholder"></div>
+
+  <!-- Atmospheric Ambient Gradients -->
+  <div class="portfolio-ambient" aria-hidden="true">
+    <div class="portfolio-orb portfolio-orb--1"></div>
+    <div class="portfolio-orb portfolio-orb--2"></div>
+    <div class="portfolio-orb portfolio-orb--3"></div>
+  </div>
+
+  <!-- Lightfall WebGL2 Interactive Background Layer -->
+  <div id="cs-lightfall-bg" class="cs-lightfall-container" aria-hidden="true">
+    <canvas class="lightfall-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <!-- ==================== GLOBAL TOP NAVIGATION PLACEHOLDER ==================== -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ==================== LEFT: FIXED SIDEBAR ==================== -->
+  <aside class="cs-sidebar cs-sidebar--left" aria-label="Profile and Navigation">
+
+    <!-- ── SCROLL WRAPPER ───────────────────────────────────────────── -->
+    <div class="sidebar-content-inner">
+
+      <!-- ── SECTION 1: IDENTITY ──────────────────────────────────── -->
+      <!-- <div class="sidebar-identity-block">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+          <div class="sidebar-role-tag" style="margin-bottom: 0;">
+            <span
+              style="width:5px;height:5px;border-radius:50%;background:var(--accent-color);display:inline-block;"></span>
+            UI/UX DESIGNER
+          </div>
+          <div class="sidebar-status-pill" style="position: static; padding: 3px 8px; font-size: 10px;"
+            title="Open to work / freelance">
+            <span class="sidebar-status-beacon">
+              <span class="sidebar-status-ping"></span>
+              <span class="sidebar-status-dot"></span>
+            </span>
+            AVAILABLE
+          </div>
+        </div>
+        <h1 class="sidebar-name">
+          MANAV TYAGI
+          <i class="bi bi-patch-check-fill sidebar-verified-badge" title="Google &amp; IBM Certified"></i>
+        </h1>
+        <div class="sidebar-title">UI/UX Designer</div>
+        <p class="sidebar-bio-text">
+          3.5 yrs designing scalable SaaS, FinTech &amp; web/mobile applications — from UX research to high-fidelity
+          design systems.
+        </p>
+      </div> -->
+
+      <!-- ── SECTION 2: NAVIGATION ─────────────────────────────── -->
+      <div class="sidebar-nav-header" aria-hidden="true">
+        <span class="sidebar-nav-label">Case Studies</span>
+        <span class="sidebar-nav-label">Archive</span>
+      </div>
+      <nav id="sidebar-nav" aria-label="Projects Navigation">
+        <a class="cs-nav-link active" href="#proj-ayushi" aria-current="true">
+          <span style="display:flex;align-items:center;gap:0.65rem;">
+            <span class="cs-nav-num active-num">01</span>
+            <span>AYUSHI ELEVATORS</span>
+          </span>
+          <span class="cs-nav-tag">B2B CPQ</span>
+        </a>
+        <a class="cs-nav-link" href="#proj-canopy">
+          <span style="display:flex;align-items:center;gap:0.65rem;">
+            <span class="cs-nav-num">02</span>
+            <span>CANOPY PAWS</span>
+          </span>
+          <span class="cs-nav-tag">MOBILE UX</span>
+        </a>
+        <a class="cs-nav-link" href="#proj-dsk">
+          <span style="display:flex;align-items:center;gap:0.65rem;">
+            <span class="cs-nav-num">03</span>
+            <span>DKSS LEGAL</span>
+          </span>
+          <span class="cs-nav-tag">LEGALTECH</span>
+        </a>
+        <a class="cs-nav-link" href="#proj-manav-ai">
+          <span style="display:flex;align-items:center;gap:0.65rem;">
+            <span class="cs-nav-num">04</span>
+            <span>MANAV A.I.</span>
+          </span>
+          <span class="cs-nav-tag">LOCAL AI</span>
+        </a>
+        <!-- <a class="cs-nav-link" href="#proj-ui-foundations">
+          <span style="display:flex;align-items:center;gap:0.65rem;">
+            <span class="cs-nav-num">05</span>
+            <span>UI FOUNDATIONS</span>
+          </span>
+          <span class="cs-nav-tag">TOKENS</span>
+        </a> -->
+        <a class="cs-nav-link" href="#proj-taskflow-ai">
+          <span style="display:flex;align-items:center;gap:0.65rem;">
+            <span class="cs-nav-num">06</span>
+            <span>TASKFLOW AI</span>
+          </span>
+          <span class="cs-nav-tag">AI SAAS</span>
+        </a>
+      </nav>
+
+      <!-- ── SECTION 3: EXECUTIVE METRICS (Career Stats) ──────────────── -->
+      <div class="sidebar-nav-header" aria-hidden="true">
+        <span class="sidebar-nav-label">Executive Metrics</span>
+        <span class="sidebar-nav-label">Impact</span>
+      </div>
+      <div class="sidebar-metrics-row" aria-label="Career stats">
+        <div class="sidebar-metric-box">
+          <div class="sidebar-metric-num">3.5<span style="font-size:0.65rem;color:var(--accent-color);">+</span>
+          </div>
+          <div class="sidebar-metric-lbl">Yrs Exp.</div>
+        </div>
+        <div class="sidebar-metric-box">
+          <div class="sidebar-metric-num">120<span style="font-size:0.65rem;color:var(--accent-color);">+</span>
+          </div>
+          <div class="sidebar-metric-lbl">Components</div>
+        </div>
+        <div class="sidebar-metric-box">
+          <div class="sidebar-metric-num">22<span style="font-size:0.65rem;color:var(--accent-color);">%</span>
+          </div>
+          <div class="sidebar-metric-lbl">CVR Lift</div>
+        </div>
+      </div>
+
+      <!-- ── SECTION 4: DIRECT CONTACT CLUSTER ───────────────────────────── -->
+      <div class="sidebar-nav-header" aria-hidden="true">
+        <span class="sidebar-nav-label">Direct Contact</span>
+        <span class="sidebar-nav-label">Channels</span>
+      </div>
+      <div class="sidebar-contact-cluster">
+        <!-- Email row w/ copy button -->
+        <div class="sidebar-contact-row">
+          <a href="mailto:contact@manavportfolio.in" class="sidebar-contact-main" title="Send email">
+            <i class="bi bi-envelope-fill"></i>
+            contact@manavportfolio.in
+          </a>
+          <button id="copy-email-btn" class="sidebar-copy-btn copy-email-btn" title="Copy email address"
+            aria-label="Copy email address">
+            <i class="bi bi-clipboard" id="copy-icon"></i>
+          </button>
+        </div>
+
+        <!-- Phone + Location split row -->
+        <div class="sidebar-contact-split">
+          <a href="tel:+917303157792" class="sidebar-contact-chip">
+            <i class="bi bi-telephone-fill"></i>
+            +91 73031 57792
+          </a>
+          <div class="sidebar-contact-chip">
+            <i class="bi bi-geo-alt-fill"></i>
+            Delhi NCR, India
+          </div>
+        </div>
+      </div>
+
+      <!-- ── SECTION 5: PROFILES & SOCIAL NETWORK ───────────────────────────────── -->
+      <div class="sidebar-nav-header" aria-hidden="true">
+        <span class="sidebar-nav-label">Profiles &amp; Code</span>
+        <span class="sidebar-nav-label">Network</span>
+      </div>
+      <div class="sidebar-social-grid">
+        <a href="https://www.linkedin.com/in/manavtyagi0606/" target="_blank" rel="noopener noreferrer"
+          class="sidebar-social-btn" title="LinkedIn" aria-label="LinkedIn Profile">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" class="sidebar-social-btn"
+          title="Behance" aria-label="Behance Portfolio">
+          <i class="bi bi-behance"></i>
+        </a>
+        <a href="https://github.com/manavtyagi0606" target="_blank" rel="noopener noreferrer" class="sidebar-social-btn"
+          title="GitHub" aria-label="GitHub">
+          <i class="bi bi-github"></i>
+        </a>
+        <a href="mailto:contact@manavportfolio.in" class="sidebar-social-btn" title="Email" aria-label="Send Email">
+          <i class="bi bi-envelope-at-fill"></i>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== RIGHT: SCROLLABLE CONTENT ==================== -->
+  <main class="cs-content cs-space-y-xl">
+
+    <!-- Header Section (2-Grid Liquid Glass Intro) -->
+    <section id="section-intro" tabindex="-1">
+      <div class="page-intro-bento">
+        <!-- Left Grid: Editorial Narrative -->
+        <div class="page-intro-card">
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <span class="page-intro-eyebrow">
+              <i class="bi bi-layers-fill"></i> SELECTED CASE STUDIES // ARCHIVE
+            </span>
+            <h1 class="page-intro-title">
+              Designing clear, intuitive digital experiences through thoughtful UX and polished UI
+            </h1>
+            <p class="page-intro-lead">
+              Deep-dive production case studies spanning SaaS, enterprise configurators, mobile geolocation apps,
+              air-gapped AI tools, and multi-brand design tokens. Each project reflects end-to-end design rigor: from
+              discovery research to high-fidelity Figma components and developer handoff.
+            </p>
+            <!-- Domain Tags -->
+            <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; padding-top: 0.25rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.72rem; border-radius: 980px; background: rgba(var(--accent-rgb), 0.08); border: 1px solid rgba(var(--accent-rgb), 0.22); color: var(--accent-color);">Industrial
+                B2B &amp; SaaS</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.72rem; border-radius: 980px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #94a3b8;">Mobile
+                &amp; Geolocation</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.72rem; border-radius: 980px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #94a3b8;">LegalTech
+                Portal</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.72rem; border-radius: 980px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #94a3b8;">Local
+                Private AI</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.72rem; border-radius: 980px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #94a3b8;">Design
+                Systems</span>
+            </div>
+          </div>
+          <!-- Bottom row: role meta -->
+          <div
+            style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.07); flex-wrap: wrap;">
+            <span
+              style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #64748b; letter-spacing: 0.04em;">UI/UX
+              DESIGNER &bull; PRODUCT DESIGNER</span>
+            <a href="/certificates.html" class="portfolio-btn portfolio-btn--outline"
+              style="padding: 0.38rem 0.9rem; font-size: 0.78rem; gap: 0.4rem;">
+              <span>View Credentials</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Grid: Archive Telemetry & Domains -->
+        <aside class="page-intro-aside" aria-label="Projects Archive Summary">
+          <div class="page-intro-aside-head">
+            <span>ARCHIVE SNAPSHOT</span>
+            <span style="color: #34d399; display: inline-flex; align-items: center; gap: 0.35rem;">
+              <span
+                style="width: 6px; height: 6px; border-radius: 50%; background: #34d399; box-shadow: 0 0 6px #34d399;"></span>
+              LIVE
+            </span>
+          </div>
+
+          <div class="page-intro-kpi-grid">
+            <div class="page-intro-kpi">
+              <div class="page-intro-kpi-val">06<span>+</span></div>
+              <div class="page-intro-kpi-lbl">Case Studies</div>
+            </div>
+            <div class="page-intro-kpi">
+              <div class="page-intro-kpi-val">+210<span>%</span></div>
+              <div class="page-intro-kpi-lbl">Peak Lead Lift</div>
+            </div>
+            <div class="page-intro-kpi">
+              <div class="page-intro-kpi-val">3.5<span>+ yrs</span></div>
+              <div class="page-intro-kpi-lbl">Product Craft</div>
+            </div>
+            <div class="page-intro-kpi">
+              <div class="page-intro-kpi-val">100<span>%</span></div>
+              <div class="page-intro-kpi-lbl">Token Parity</div>
+            </div>
+          </div>
+
+          <!-- Domain discipline list -->
+          <div
+            style="display: flex; flex-direction: column; gap: 0.45rem; padding: 0.75rem 0; border-top: 1px solid rgba(255,255,255,0.07); border-bottom: 1px solid rgba(255,255,255,0.07);">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #cbd5e1; letter-spacing: 0.03em;">SaaS
+                &amp; Enterprise CPQ</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: var(--accent-color); letter-spacing: 0.05em;">01</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #cbd5e1; letter-spacing: 0.03em;">Mobile
+                UX &amp; Geolocation</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: #64748b; letter-spacing: 0.05em;">02</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #cbd5e1; letter-spacing: 0.03em;">LegalTech
+                Portal</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: #64748b; letter-spacing: 0.05em;">03</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #cbd5e1; letter-spacing: 0.03em;">Local
+                Private AI</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: #64748b; letter-spacing: 0.05em;">04</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #cbd5e1; letter-spacing: 0.03em;">Design
+                Systems &amp; Tokens</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: #64748b; letter-spacing: 0.05em;">05</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;">
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 11px; color: #cbd5e1; letter-spacing: 0.03em;">AI
+                SaaS Product</span>
+              <span
+                style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: #64748b; letter-spacing: 0.05em;">06</span>
+            </div>
+          </div>
+
+          <div class="page-intro-aside-foot">
+            <span
+              style="font-size: 0.8rem; color: #94a3b8; font-family: var(--cs-font-mono,monospace); font-size: 10.5px; letter-spacing: 0.04em;">B2B
+              SaaS &bull; MOBILE &bull; AI &bull; SYSTEMS</span>
+            <span
+              style="font-family: var(--cs-font-mono,monospace); font-size: 10px; color: #64748b; letter-spacing: 0.04em;">2022
+              — 2026</span>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Category Filter Pills (Apple Segmented Control - segmented-controls.md) -->
+      <!-- <div class="projects-filter-bar" role="tablist" aria-label="Filter case studies">
+        <button type="button" class="projects-filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (5)</button>
+        <button type="button" class="projects-filter-btn" data-filter="b2b" role="tab" aria-selected="false">Industrial B2B &amp; SaaS</button>
+        <button type="button" class="projects-filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile &amp; Geolocation</button>
+        <button type="button" class="projects-filter-btn" data-filter="legal" role="tab" aria-selected="false">LegalTech Portal</button>
+        <button type="button" class="projects-filter-btn" data-filter="ai" role="tab" aria-selected="false">Local Private AI</button>
+        <button type="button" class="projects-filter-btn" data-filter="tokens" role="tab" aria-selected="false">Design Systems</button>
+      </div> -->
+    </section>
+
+    <!-- Projects 1-Card-Per-Row Rich Editorial Showcase -->
+    <div class="projects-grid-wrapper">
+
+      <!-- Project 1: Ayushi Elevators -->
+      <article id="proj-ayushi" class="project-hero-card" data-category="b2b" style="scroll-margin-top: 100px;">
+        <div class="project-hero-grid">
+          <div class="project-preview-col">
+            <div class="project-preview-frame">
+              <img src="/Images/img-case-study/ayushi/hero.png" alt="Ayushi Elevators Showcase"
+                class="project-preview-img" decoding="async" />
+            </div>
+            <div class="project-preview-overlay">
+              <span><strong>Client:</strong> Ayushi Elevators</span>
+              <span><strong>Deliverable:</strong> Web CPQ + 3D Visualizer</span>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-card-header-row">
+              <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+                <span class="cs-tag"><span class="cs-tag-dot"></span> CASE STUDY // 01</span>
+                <span class="cs-pill cs-pill--accent">INDUSTRIAL B2B</span>
+                <span class="cs-pill cs-pill--green">LIVE PRODUCTION</span>
+              </div>
+              <span class="project-role-meta">Lead UI/UX Designer &bull; 2025</span>
+            </div>
+
+            <h2>Ayushi Elevators Enterprise Redesign &amp; CPQ Configurator</h2>
+
+            <p class="project-summary">
+              Transformed a fragmented 45-minute offline quoting workflow into a self-service digital CPQ platform with
+              interactive 3D cabin visualizers, instant technical spec sheets, and an automated B2B sales inquiry
+              funnel.
+            </p>
+
+            <div class="project-dossier-grid">
+              <div class="project-dossier-item">
+                <span class="project-dossier-label"><i class="bi bi-exclamation-circle"></i> Challenge</span>
+                <span class="project-dossier-text">Contractors waited 45+ min for manual quotes with zero preview of
+                  cabin finishes or shaft tolerances.</span>
+              </div>
+              <div class="project-dossier-item">
+                <span class="project-dossier-label project-dossier-label--solution"><i class="bi bi-check2-circle"></i>
+                  Solution</span>
+                <span class="project-dossier-text">Real-time CPQ configurator with 3D interior preview, automated spec
+                  PDF export, and guided lead capture.</span>
+              </div>
+            </div>
+
+            <div class="project-stat-strip">
+              <div class="project-stat-box">
+                <div class="project-stat-num">+210%</div>
+                <div class="project-stat-lbl">Inquiry Lift</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">0.4s</div>
+                <div class="project-stat-lbl">Spec Retrieval</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">2,500+</div>
+                <div class="project-stat-lbl">Active Lifts</div>
+              </div>
+            </div>
+
+            <div class="project-actions-bar">
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="portfolio-proj-tag">UX Research</span>
+                <span class="portfolio-proj-tag">3D Configurator</span>
+                <span class="portfolio-proj-tag">Design Systems</span>
+                <span class="portfolio-proj-tag">B2B Portal</span>
+              </div>
+
+              <div class="project-actions-btns">
+                <a href="/case-study/ayushi-elevators.html" class="portfolio-btn portfolio-btn--primary">
+                  <span>Read Case Study</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="https://ayushi-elevators.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="portfolio-btn portfolio-btn--outline" title="Open Live Production Website">
+                  <i class="bi bi-box-arrow-up-right text-accent"></i>
+                  <span>Live Site</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Canopy Paws -->
+      <article id="proj-canopy" class="project-hero-card" data-category="mobile" style="scroll-margin-top: 100px;">
+        <div class="project-hero-grid">
+          <div class="project-preview-col">
+            <div class="project-preview-frame">
+              <img src="/Images/img-case-study/Canopy-paws/canopy-paws-hero-showcase.png" alt="Canopy Paws Showcase"
+                class="project-preview-img" decoding="async" />
+            </div>
+            <div class="project-preview-overlay">
+              <span><strong>Platform:</strong> iOS &amp; Android Native</span>
+              <span><strong>Scope:</strong> 32+ High-Fi Screens</span>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-card-header-row">
+              <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+                <span class="cs-tag"><span class="cs-tag-dot"></span> CASE STUDY // 02</span>
+                <span class="cs-pill cs-pill--accent">MOBILE &amp; GPS</span>
+                <span class="cs-pill cs-pill--green">32+ SCREENS</span>
+              </div>
+              <span class="project-role-meta">Product Designer &bull; 2024</span>
+            </div>
+
+            <h2>Canopy Paws On-Demand Dog Walking &amp; Live Telemetry App</h2>
+
+            <p class="project-summary">
+              End-to-end iOS &amp; Android product design solving pet owner anxiety around unvetted caretakers.
+              Engineered around a thumb-friendly 1-handed walk logger, real-time GPS route telemetry, and verified pack
+              discovery.
+            </p>
+
+            <div class="project-dossier-grid">
+              <div class="project-dossier-item">
+                <span class="project-dossier-label"><i class="bi bi-exclamation-circle"></i> Challenge</span>
+                <span class="project-dossier-text">Walkers struggled logging activity mid-leash while pet parents lacked
+                  live visibility into routes &amp; safety.</span>
+              </div>
+              <div class="project-dossier-item">
+                <span class="project-dossier-label project-dossier-label--solution"><i class="bi bi-check2-circle"></i>
+                  Solution</span>
+                <span class="project-dossier-text">Thumb-zone 1-tap milestone logger, live encrypted GPS tracking map,
+                  and trust-first walker credential cards.</span>
+              </div>
+            </div>
+
+            <div class="project-stat-strip">
+              <div class="project-stat-box">
+                <div class="project-stat-num">99.2%</div>
+                <div class="project-stat-lbl">GPS Precision</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">4.9&#9733;</div>
+                <div class="project-stat-lbl">Parent Rating</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">1-Hand</div>
+                <div class="project-stat-lbl">Ergonomic UI</div>
+              </div>
+            </div>
+
+            <div class="project-actions-bar">
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="portfolio-proj-tag">Mobile UX</span>
+                <span class="portfolio-proj-tag">Real-Time GPS</span>
+                <span class="portfolio-proj-tag">Design Tokens</span>
+                <span class="portfolio-proj-tag">User Flows</span>
+              </div>
+
+              <div class="project-actions-btns">
+                <a href="/case-study/canopy-paws.html" class="portfolio-btn portfolio-btn--primary">
+                  <span>Read Case Study</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: DKSS Legal -->
+      <article id="proj-dsk" class="project-hero-card" data-category="legal" style="scroll-margin-top: 100px;">
+        <div class="project-hero-grid">
+          <div class="project-preview-col">
+            <div class="project-preview-frame">
+              <img src="/Images/img-case-study/dsk-legal/dsk-hero-section.png" alt="DKSS Legal Showcase"
+                class="project-preview-img" decoding="async" />
+            </div>
+            <div class="project-preview-overlay">
+              <span><strong>Client:</strong> DKSS Legal Associates</span>
+              <span><strong>Deliverable:</strong> Corporate IA + Intake Portal</span>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-card-header-row">
+              <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+                <span class="cs-tag"><span class="cs-tag-dot"></span> CASE STUDY // 03</span>
+                <span class="cs-pill cs-pill--accent">LEGALTECH</span>
+                <span class="cs-pill cs-pill--white">ENTERPRISE IA</span>
+              </div>
+              <span class="project-role-meta">UI/UX Architect &bull; 2024</span>
+            </div>
+
+            <h2>DKSS Legal Practice Area Portal &amp; Consultation Intake</h2>
+
+            <p class="project-summary">
+              Re-architected an authoritative corporate law firm portal. Replaced dense statutory text walls with
+              scannable practice area matrices, verified partner credentials, and a confidential retainer intake
+              experience.
+            </p>
+
+            <div class="project-dossier-grid">
+              <div class="project-dossier-item">
+                <span class="project-dossier-label"><i class="bi bi-exclamation-circle"></i> Challenge</span>
+                <span class="project-dossier-text">High corporate bounce rate caused by buried practice directories and
+                  generic unguided contact forms.</span>
+              </div>
+              <div class="project-dossier-item">
+                <span class="project-dossier-label project-dossier-label--solution"><i class="bi bi-check2-circle"></i>
+                  Solution</span>
+                <span class="project-dossier-text">Domain-indexed legal IA, transparent partner authority cues, and a
+                  3-step confidential matter triage intake.</span>
+              </div>
+            </div>
+
+            <div class="project-stat-strip">
+              <div class="project-stat-box">
+                <div class="project-stat-num">+185%</div>
+                <div class="project-stat-lbl">Client Retainers</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">68%</div>
+                <div class="project-stat-lbl">Mobile Lift</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">100%</div>
+                <div class="project-stat-lbl">Confidential IA</div>
+              </div>
+            </div>
+
+            <div class="project-actions-bar">
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="portfolio-proj-tag">Corporate IA</span>
+                <span class="portfolio-proj-tag">Legal Discovery</span>
+                <span class="portfolio-proj-tag">Trust Signals</span>
+                <span class="portfolio-proj-tag">High-Fi UI</span>
+              </div>
+
+              <div class="project-actions-btns">
+                <a href="/case-study/dsk-legal.html" class="portfolio-btn portfolio-btn--primary">
+                  <span>Read Case Study</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="https://dksslegal.netlify.app/" target="_blank" rel="noopener noreferrer"
+                  class="portfolio-btn portfolio-btn--outline" title="Open Live Website">
+                  <i class="bi bi-box-arrow-up-right text-accent"></i>
+                  <span>Live Site</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: Manav A.I. -->
+      <article id="proj-manav-ai" class="project-hero-card" data-category="ai" style="scroll-margin-top: 100px;">
+        <div class="project-hero-grid">
+          <div class="project-preview-col">
+            <div class="project-preview-frame">
+              <img src="/Images/img-case-study/manav-ai/hero-imag.png" alt="Manav A.I. Showcase"
+                class="project-preview-img" decoding="async" />
+            </div>
+            <div class="project-preview-overlay">
+              <span><strong>Runtime:</strong> Llama 3 / Mistral Local</span>
+              <span><strong>Architecture:</strong> Air-Gapped Desktop UI</span>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-card-header-row">
+              <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+                <span class="cs-tag"><span class="cs-tag-dot"></span> CASE STUDY // 04</span>
+                <span class="cs-pill cs-pill--accent">LOCAL AI</span>
+                <span class="cs-pill cs-pill--green">ZERO EGRESS</span>
+              </div>
+              <span class="project-role-meta">Product Architect &bull; 2025</span>
+            </div>
+
+            <h2>Manav A.I. 100% On-Device Private LLM Workstation</h2>
+
+            <p class="project-summary">
+              Designed a desktop AI workstation running local open-source models (Llama 3, Mistral) with zero cloud
+              telemetry. Features real-time token throughput HUDs, instant model switching, and encrypted local RAG
+              indexing.
+            </p>
+
+            <div class="project-dossier-grid">
+              <div class="project-dossier-item">
+                <span class="project-dossier-label"><i class="bi bi-exclamation-circle"></i> Challenge</span>
+                <span class="project-dossier-text">Local LLM tools felt like raw CLI scripts with opaque VRAM
+                  bottlenecks and intimidating parameter tuning.</span>
+              </div>
+              <div class="project-dossier-item">
+                <span class="project-dossier-label project-dossier-label--solution"><i class="bi bi-check2-circle"></i>
+                  Solution</span>
+                <span class="project-dossier-text">Visual hardware telemetry ribbon, zero-config local RAG workspace,
+                  and transparent offline-first security cues.</span>
+              </div>
+            </div>
+
+            <div class="project-stat-strip">
+              <div class="project-stat-box">
+                <div class="project-stat-num">0 KB</div>
+                <div class="project-stat-lbl">Cloud Leakage</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">120ms</div>
+                <div class="project-stat-lbl">Token Latency</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">100%</div>
+                <div class="project-stat-lbl">Private Silicon</div>
+              </div>
+            </div>
+
+            <div class="project-actions-bar">
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="portfolio-proj-tag">Local LLM UX</span>
+                <span class="portfolio-proj-tag">Dark Terminal</span>
+                <span class="portfolio-proj-tag">Token Streaming</span>
+                <span class="portfolio-proj-tag">Privacy UX</span>
+              </div>
+
+              <div class="project-actions-btns">
+                <a href="/case-study/manav-ai.html" class="portfolio-btn portfolio-btn--primary">
+                  <span>Read Case Study</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5: UI Foundations -->
+      <!-- <article id="proj-ui-foundations" class="project-hero-card" data-category="tokens"
+        style="scroll-margin-top: 100px;">
+        <div class="project-hero-grid">
+          <div class="project-preview-col">
+            <div class="project-preview-frame">
+              <img src="/Images/img-case-study/ui-foundations/ui-case-banner.png" alt="UI Foundations Showcase"
+                class="project-preview-img" decoding="async" />
+            </div>
+            <div class="project-preview-overlay">
+              <span><strong>System:</strong> 3-Tier Figma &rarr; CSS</span>
+              <span><strong>Standard:</strong> WCAG AAA Parity</span>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-card-header-row">
+              <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+                <span class="cs-tag"><span class="cs-tag-dot"></span> CASE STUDY // 05</span>
+                <span class="cs-pill cs-pill--accent">DESIGN TOKENS</span>
+                <span class="cs-pill cs-pill--white">WCAG AAA</span>
+              </div>
+              <span class="project-role-meta">Design Systems Lead &bull; 2025</span>
+            </div>
+
+            <h2>UI Foundations Multi-Brand Design Token Architecture</h2>
+
+            <p class="project-summary">
+              Engineered a 3-tier semantic token architecture bridging Figma Variables directly with production CSS
+              custom properties. Eliminates handoff drift, enforces mathematical spacing scales, and automates
+              dark/light contrast compliance.
+            </p>
+
+            <div class="project-dossier-grid">
+              <div class="project-dossier-item">
+                <span class="project-dossier-label"><i class="bi bi-exclamation-circle"></i> Challenge</span>
+                <span class="project-dossier-text">Multi-product teams shipped inconsistent hex values, ad-hoc spacing,
+                  and broken dark-mode contrast ratios.</span>
+              </div>
+              <div class="project-dossier-item">
+                <span class="project-dossier-label project-dossier-label--solution"><i class="bi bi-check2-circle"></i>
+                  Solution</span>
+                <span class="project-dossier-text">Primitive &rarr; Semantic &rarr; Component token pipeline with
+                  automated Figma-to-code parity &amp; AAA audits.</span>
+              </div>
+            </div>
+
+            <div class="project-stat-strip">
+              <div class="project-stat-box">
+                <div class="project-stat-num">4x</div>
+                <div class="project-stat-lbl">Sprint Speed</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">120+</div>
+                <div class="project-stat-lbl">Tokens</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">100%</div>
+                <div class="project-stat-lbl">Design Parity</div>
+              </div>
+            </div>
+
+            <div class="project-actions-bar">
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="portfolio-proj-tag">Design Systems</span>
+                <span class="portfolio-proj-tag">Figma Variables</span>
+                <span class="portfolio-proj-tag">Atomic Design</span>
+                <span class="portfolio-proj-tag">Accessibility</span>
+              </div>
+
+              <div class="project-actions-btns">
+                <a href="/case-study/ui-foundations.html" class="portfolio-btn portfolio-btn--primary">
+                  <span>Read Case Study</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article> -->
+
+      <!-- Project 6: Taskflow AI -->
+      <article id="proj-taskflow-ai" class="project-hero-card" data-category="ai" style="scroll-margin-top: 100px;">
+        <div class="project-hero-grid">
+          <div class="project-preview-col">
+            <div class="project-preview-frame">
+              <img src="/Images/img-case-study/Task-flow-AI/Taskflow AI — Enterprise Productivity Dashboard.png"
+                alt="Taskflow AI Enterprise Productivity Dashboard" class="project-preview-img" decoding="async" />
+            </div>
+            <div class="project-preview-overlay">
+              <span><strong>Concept:</strong> AI Productivity SaaS</span>
+              <span><strong>Scope:</strong> 10 Core Modules</span>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-card-header-row">
+              <div style="display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap;">
+                <span class="cs-tag"><span class="cs-tag-dot"></span> CASE STUDY // 06</span>
+                <span class="cs-pill cs-pill--accent">AI SAAS</span>
+                <span class="cs-pill cs-pill--white">CONCEPTUAL</span>
+              </div>
+              <span class="project-role-meta">UI/UX &amp; Product Designer &bull; 2026</span>
+            </div>
+
+            <h2>Taskflow AI — Your AI. Your Data. Your Workspace.</h2>
+
+            <p class="project-summary">
+              Conceptual AI-powered productivity and workspace platform unifying tasks, projects, meetings, calendars,
+              documents, and contextual AI assistance (Manav.AI) into one local-first, privacy-conscious desktop web
+              experience.
+            </p>
+
+            <div class="project-dossier-grid">
+              <div class="project-dossier-item">
+                <span class="project-dossier-label"><i class="bi bi-exclamation-circle"></i> Challenge</span>
+                <span class="project-dossier-text">Fragmented workflows across 5–6 disconnected tools with scattered
+                  meeting notes, manual task tracking, and cloud AI privacy concerns.</span>
+              </div>
+              <div class="project-dossier-item">
+                <span class="project-dossier-label project-dossier-label--solution"><i class="bi bi-check2-circle"></i>
+                  Solution</span>
+                <span class="project-dossier-text">Unified 10-module workspace with contextual Manav.AI companion,
+                  meeting-to-action extraction, and role-based Employee/Admin/CEO views.</span>
+              </div>
+            </div>
+
+            <div class="project-stat-strip">
+              <div class="project-stat-box">
+                <div class="project-stat-num">10</div>
+                <div class="project-stat-lbl">Core Modules</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">15+</div>
+                <div class="project-stat-lbl">Hi-Fi Screens</div>
+              </div>
+              <div class="project-stat-box">
+                <div class="project-stat-num">3</div>
+                <div class="project-stat-lbl">Role Views</div>
+              </div>
+            </div>
+
+            <div class="project-actions-bar">
+              <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <span class="portfolio-proj-tag">AI SaaS</span>
+                <span class="portfolio-proj-tag">Product Design</span>
+                <span class="portfolio-proj-tag">Figma</span>
+                <span class="portfolio-proj-tag">Local-First UX</span>
+              </div>
+
+              <div class="project-actions-btns">
+                <a href="/case-study/taskflow-ai.html" class="portfolio-btn portfolio-btn--primary">
+                  <span>Read Case Study</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+  </main>
+
+  <!-- ==================== GLOBAL BOTTOM FOOTER PLACEHOLDER ==================== -->
+  <div id="footer-placeholder"></div>
+
+  <!-- ==================== CLIENT SCRIPTS ==================== -->
+  <script src="/js/lightfall.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      /* Interactive Copy Email to Clipboard */
+      const copyBtns = document.querySelectorAll('#copy-email-btn, .copy-email-btn');
+      copyBtns.forEach(copyBtn => {
+        const icon = copyBtn.querySelector('i');
+        copyBtn.addEventListener('click', async () => {
+          const email = 'contact@manavportfolio.in';
+          const setCopied = () => {
+            if (icon) icon.className = 'bi bi-check2 text-accent';
+            copyBtn.setAttribute('title', 'Copied to clipboard!');
+            setTimeout(() => {
+              if (icon) icon.className = 'bi bi-clipboard';
+              copyBtn.setAttribute('title', 'Copy email address');
+            }, 2200);
+          };
+          try {
+            await navigator.clipboard.writeText(email);
+            setCopied();
+          } catch (err) {
+            const textarea = document.createElement('textarea');
+            textarea.value = email;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            setCopied();
+          }
+        });
+      });
+
+      // Category filter buttons logic (Apple Segmented Control State)
+      const filterBtns = document.querySelectorAll('.projects-filter-btn');
+      const cards = document.querySelectorAll('.project-hero-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+
+          const filter = btn.getAttribute('data-filter');
+          cards.forEach(card => {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Lightfall WebGL2 Background
+      function initLightfallBackground() {
+        if (typeof window.initLightfall === 'function') {
+          const run = () => {
+            window.initLightfall('#cs-lightfall-bg', {
+              colors: ["#ff5757", "#ff7070", "#ff3344", "#ff8a8a", "#e04848"],
+              backgroundColor: "#200608",
+              speed: 0.05,
+              streakCount: 2,
+              streakWidth: 0.45,
+              twinkle: 0.25,
+              backgroundGlow: 0.08,
+              headGlow: 0.6,
+              bloom: 0.22,
+              mouseInteraction: false,
+              holdToWarp: false,
+              intro: true,
+              streakLength: 1.0,
+              density: 0.38,
+              glow: 0.75,
+              depth: 0.5,
+              zoom: 3.0,
+              fade: 0.1,
+              opacity: 0.72,
+              lightMode: false
+            });
+          };
+
+          if (document.body && document.body.classList.contains('preloader-active')) {
+            window.addEventListener('preloaderDismissed', run, { once: true });
+          } else {
+            run();
+          }
+        }
+      }
+
+      // Sidebar Navigation Active State Tracking
+      function initSidebarNav() {
+        const links = document.querySelectorAll('#sidebar-nav .cs-nav-link');
+        if (!links.length) return;
+
+        const sections = [];
+        links.forEach(link => {
+          const href = link.getAttribute('href');
+          if (href && href.startsWith('#')) {
+            const section = document.getElementById(href.slice(1));
+            if (section) sections.push({ link, section });
+          }
+        });
+
+        if (!sections.length) return;
+
+        const updateActive = (id) => {
+          links.forEach(l => {
+            const matches = l.getAttribute('href') === '#' + id;
+            l.classList.toggle('active', matches);
+            l.setAttribute('aria-current', matches ? 'true' : 'false');
+            const num = l.querySelector('.cs-nav-num');
+            if (num) num.classList.toggle('active-num', matches);
+          });
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              updateActive(entry.target.id);
+            }
+          });
+        }, {
+          root: null,
+          rootMargin: '-80px 0px -55% 0px',
+          threshold: 0
+        });
+
+        sections.forEach(s => observer.observe(s.section));
+      }
+
+      initSidebarNav();
+      initLightfallBackground();
+    })();
+  </script>
+</body>
+
+</html>
