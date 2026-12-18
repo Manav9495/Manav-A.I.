@@ -139,6 +139,12 @@ It can also be hosted on any Node-capable host, but the Ollama instance must be 
 
 ---
 
+## Skills
+
+Project skills live in [`skills/`](skills/) at the root of this project. Add new
+skills and updates there first; they are later synced into the main rule book,
+[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+
 ## 👨‍💻 Author & License
 - **Created by:** Manav Tyagi
 - **Property of:** [manavportfolio.in](https://manavportfolio.in)
