@@ -157,7 +157,7 @@ skills and updates there first; they are later synced into the main rule book,
 ## 👨‍💻 Author & License
 - **Created by:** Manav Tyagi
 - **Property of:** [manavportfolio.in](https://manavportfolio.in)
-- **License:** MIT License
+- **License:** ManavPortfolio Proprietary License (see [`LICENSE`](LICENSE))
 
 ---
 
@@ -179,4 +179,6 @@ govern the same files at the same time.
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
+
+Copyright (c) 2026 Manav Tyagi · [manavportfolio.in](https://manavportfolio.in) · contact@manavportfolio.in
 
