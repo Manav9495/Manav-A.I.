@@ -1,6 +1,12 @@
 <!-- MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. -->
 # Manav A.I. — Private & Local Conversational Assistant
 
+
+> **Owned by [Manav Portfolio](https://manavportfolio.in)** — published under the
+> manavportfolio.in domain. Personal project by Manav Tyagi. Educational and
+> inspirational viewing is welcome; any other use requires prior written
+> permission — contact [contact@manavportfolio.in](mailto:contact@manavportfolio.in) first.
+
 **Manav A.I.** is a modern, ChatGPT-style conversational assistant engineered by **Manav Tyagi**. Designed from the ground up to run **100% locally** on your machine using [Ollama](https://ollama.com) and open-source large language models (such as `llama3.1:latest`). 
 
 No cloud subscriptions, no API keys, and zero external network tracking — all processing, reasoning, and conversations stay private on your hardware.
@@ -160,16 +166,17 @@ skills and updates there first; they are later synced into the main rule book,
 ## Licences
 
 This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
-(PolyForm Noncommercial). The other licence texts are kept in the [`licences/`](licences)
-directory for reference and apply only to the asset types listed for them — they do
-not all govern the same files at the same time.
+(ManavPortfolio Proprietary). Other Manav Portfolio licences are maintained on the
+portfolio and apply only as described for this project below — they do not all
+govern the same files at the same time.
 
-| Licence | Applies to | Text file |
+| Licence | How it applies to this project | Details |
 | --- | --- | --- |
-| ManavPortfolio Proprietary | UI/UX case studies · Product design concepts · Design systems | [licences/LICENSE-ManavPortfolio-Proprietary.txt](licences/LICENSE-ManavPortfolio-Proprietary.txt) |
-| PolyForm Noncommercial | Personal websites · React applications | [licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt](licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt) |
-| CC BY-NC 4.0 | AI Agent Skills · Prompt collections | [licences/LICENSE-CC-BY-NC-4.0.txt](licences/LICENSE-CC-BY-NC-4.0.txt) |
-| CC BY-NC-ND 4.0 | Original illustrations | [licences/LICENSE-CC-BY-NC-ND-4.0.txt](licences/LICENSE-CC-BY-NC-ND-4.0.txt) |
+| ManavPortfolio Proprietary | Screens, flows, branding and copy in this repository are Manav Portfolio property. Educational and inspirational viewing is welcome; copying, redistribution or commercial reuse requires prior written permission. | [licensing-proprietary](https://manavportfolio.in/licensing-proprietary.html) |
+| PolyForm Noncommercial | The website/application code in this repository may be run, copied and modified for noncommercial purposes. Commercial use requires prior written permission. | [licensing-polyform](https://manavportfolio.in/licensing-polyform.html) |
+| CC BY-NC 4.0 | Reference only — applies if AI Agent Skills or prompt collections are added to this repository. | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
+| CC BY-NC-ND 4.0 | Reference only — applies to original illustrations if any are added to this repository. | [licensing-cc-by-nc-nd](https://manavportfolio.in/licensing-cc-by-nc-nd.html) |
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
+
