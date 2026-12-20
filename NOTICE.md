@@ -2,14 +2,12 @@
 
 ## Design assets
 
-Icons, illustrations, graphics, case-study imagery, the Manav name and logo:
+Icons, illustrations, graphics, imagery and other visual assets:
 
 Copyright (c) 2026 Manav Tyagi · manavportfolio.in · contact@manavportfolio.in
-All rights reserved.
 
-The source code of this portfolio is MIT licensed (see LICENSE). The brand,
-name, logo, case studies and visual assets are NOT covered by that license and
-may not be reused without written permission.
+Licensed under CC BY-NC-ND 4.0 (Attribution-NonCommercial-NoDerivatives 4.0):
+https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-The Lightfall backdrop (js/lightfall.js) is Manav Tyagi's own work and is
-covered by the same terms.
+Credit: "Design by Manav Tyagi (manavportfolio.in)".
+No commercial use, no derivatives without written permission.
