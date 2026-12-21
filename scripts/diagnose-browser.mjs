@@ -19,7 +19,9 @@ async function main() {
       const data = await res.json();
       wsUrl = data.webSocketDebuggerUrl;
       if (wsUrl) break;
-    } catch (e) {}
+    } catch {
+      // Endpoint not ready yet; retry below.
+    }
   }
 
   if (!wsUrl) {

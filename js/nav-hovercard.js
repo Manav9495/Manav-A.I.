@@ -674,7 +674,9 @@
           setTimeout(trigger, 500);
         }
       }
-    } catch (_) { }
+    } catch {
+      // Hovercard is an optional enhancement; keep the page working without it.
+    }
   }
 
   if (document.readyState === 'loading') {

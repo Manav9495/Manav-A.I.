@@ -16,6 +16,7 @@ This project follows the central **Manav Design Rule Book**.
 
 - Imported skills keep their original licenses and attribution.
 - Third-party resources keep their original licensing conditions.
+- Each imported resource's name, type, creator, source URL, original license and copyright notice is recorded in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) and [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 - Original and third-party materials are documented separately in this project
   (`LICENSE`, `NOTICE.md`, `THIRD-PARTY-NOTICES.md`, `THIRD-PARTY-LICENSES.md` where present).
 - Never assume publicly accessible content is free to reuse. The mandatory rule

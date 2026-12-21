@@ -10,8 +10,12 @@
     "express": "^4.22.3"
   },
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "author": "Manav Tyagi",
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "SEE LICENSE IN ../LICENSE"
 }

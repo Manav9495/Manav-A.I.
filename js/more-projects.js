@@ -61,8 +61,8 @@
       tag: 'LOCAL AI ASSISTANT',
       pill: '100% Private',
       title: 'Manav A.I.',
-      role: 'Product Designer • Conversational AI Interface',
-      desc: 'Private, 100% local conversational assistant running on Ollama with instant semantic FAQ matching, multi-model switching, and real-time WebSocket heartbeat guard.',
+      role: 'UI/UX Designer • Conversational AI Interface',
+      desc: 'Private, local-first conversational assistant on Ollama with instant FAQ answers, live model switching, and real-time connection monitoring.',
       tags: ['Ollama REST', 'Local LLM', 'Conversational UI'],
       image: '/Images/img-case-study/manav-ai/hero-imag.png',
       alt: 'Manav A.I. Private Local Workbench Showcase',
@@ -88,7 +88,7 @@
       tag: 'AI SAAS',
       pill: '10 Modules',
       title: 'Taskflow AI',
-      role: 'Product Designer • AI Workflow UX',
+      role: 'UI/UX Designer • AI Workflow UX',
       desc: 'Unified productivity workspace combining tasks, projects, meetings, documents, and an embedded Manav.AI companion across 10 integrated modules.',
       tags: ['AI SaaS', 'Product Design', 'Figma'],
       image: '/Images/img-case-study/Task-flow-AI/Taskflow AI \u2014 Enterprise Productivity Dashboard.png',
@@ -291,7 +291,6 @@
     function getCardWidth() {
       const firstCard = track.querySelector('.apple-bento-card');
       if (!firstCard) return 320;
-      const style = window.getComputedStyle(firstCard);
       const gap = parseFloat(window.getComputedStyle(track).columnGap || '0') || 24;
       return firstCard.offsetWidth + gap;
     }

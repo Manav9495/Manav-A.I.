@@ -1,0 +1,25 @@
+# docker-compose.yml - Manav A.I. + a local Ollama service
+# Usage:
+#   docker compose up --build
+#   docker compose exec ollama ollama pull llama3.1:latest
+#   open http://localhost:3000
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+      - HOST=0.0.0.0
+    depends_on:
+      - ollama
+
+volumes:
+  ollama:

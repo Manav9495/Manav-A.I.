@@ -15,4 +15,4 @@ Before importing or reusing any skill, library, asset, font, image, prompt or ot
 Never assume publicly accessible content is free to use.
 
 - Full rule: `AGENTS.md` in https://github.com/Manav9495/MP-Design-Rull-Book
-- This project's registry: `THIRD-PARTY-NOTICES.md`, `LICENSE` and `NOTICE.md`.
+- This project's registry: `LICENSES.md`, `THIRD-PARTY-NOTICES.md`, `THIRD-PARTY-LICENSES.md`, `LICENSE` and `NOTICE.md`.

@@ -5,7 +5,9 @@
   "main": "backend/server.js",
   "scripts": {
     "start": "node backend/server.js",
-    "dev": "node backend/server.js"
+    "dev": "node backend/server.js",
+    "lint": "eslint .",
+    "test:e2e": "playwright test"
   },
   "keywords": [
     "manav-ai",
@@ -17,5 +19,12 @@
     "private-ai"
   ],
   "author": "Manav Tyagi",
-  "license": "SEE LICENSE IN LICENSE"
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "eslint": "^9.39.5"
+  }
 }

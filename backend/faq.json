@@ -49,6 +49,6 @@
       "how were you built",
       "what technology powers you"
     ],
-    "answer": "Manav A.I. is powered by:\n\n- **AI Engine:** [Ollama](https://ollama.com) running open-source models like `llama3.1:latest` locally.\n- **Backend:** Node.js & Express API with real-time health-check and predefined Q&A matching.\n- **Frontend:** Vanilla HTML5, modern CSS3 (with CSS variables, dark/light color-scheme, and auto-sizing fields), and JavaScript.\n- **Hardware:** Optimized for Apple Silicon and modern multi-core processors."
+    "answer": "Manav A.I. is powered by:\n\n- **AI Engine:** [Ollama](https://ollama.com) running open-source models like `llama3.1:latest` locally.\n- **Backend:** Node.js & Express API with real-time health checks and predefined Q&A matching.\n- **Frontend:** Vanilla HTML5, modern CSS3 (with CSS variables, dark/light color-scheme, and auto-sizing fields), and JavaScript.\n- **Hardware:** Runs on any hardware that Ollama supports; a smaller model needs less memory."
   }
 ]
