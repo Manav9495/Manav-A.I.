@@ -12,6 +12,7 @@
 - Loading skeletons for slow storage loads in the sidebar and chat area.
 - ESLint flat config and `npm run lint`.
 - Playwright E2E suite (`npm run test:e2e`) covering code highlighting, mocked streaming, image payloads, tool rounds, document retrieval and encryption; wired into CI.
+- Cloudflare Workers deployment: `wrangler.jsonc`, `worker/index.js` (serves the frontend assets and proxies `/api/*` to `API_ORIGIN`) and `DEPLOYMENT.md` covering the UI-only and tunneled-backend modes.
 
 ### Changed
 - Self-hosted Outfit and Inter fonts (SIL OFL 1.1) instead of Google Fonts; the app now makes no external font requests, and the CSP only allows same-origin fonts.

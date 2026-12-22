@@ -1,0 +1,21 @@
+{
+  // Cloudflare Worker config for Manav A.I.
+  // Docs: DEPLOYMENT.md · Schema: node_modules/wrangler/config-schema.json
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "manav-ai",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    "directory": "./Frontend",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    // Point this at a reachable Manav A.I. backend, e.g. a Cloudflare Tunnel
+    // to http://localhost:3000. Leave empty for a UI-only deployment.
+    "API_ORIGIN": ""
+  },
+  "observability": {
+    "enabled": true
+  }
+}

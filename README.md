@@ -163,9 +163,10 @@ The Express backend (`backend/server.js`) exposes:
 | `POST` | `/api/models/pull` | Downloads a model from the Ollama library; streams progress as SSE when the body has `stream: true` |
 | `POST` | `/api/models/show` | Returns a model's family, parameter size, quantization and capabilities |
 | `POST` | `/api/models/delete` | Deletes a locally installed model |
-| `POST` | `/api/chat` | Proxies a chat turn (with history) to Ollama; streams tokens as SSE when the body has `stream: true` |
+| `POST` | `/api/chat` | Proxies a chat turn (with history, images and tool definitions) to Ollama; streams tokens as SSE when the body has `stream: true` |
+| `POST` | `/api/embed` | Proxies embedding requests to Ollama for document search (RAG) |
 
-JSON bodies are limited to 1 MB. CORS only grants the app itself and the Live Server origins (`CORS_ORIGINS`); requests without an `Origin` header (curl, same-origin) are allowed. Validation errors return `400`, Ollama failures return `500` with a user-readable `error`, and unknown API routes return a JSON `404`.
+JSON bodies are limited to 12 MB (room for image attachments). CORS only grants the app itself and the Live Server origins (`CORS_ORIGINS`); requests without an `Origin` header (curl, same-origin) are allowed. Validation errors return `400`, Ollama failures return `500` with a user-readable `error`, and unknown API routes return a JSON `404`.
 
 ## 🚢 Deployment
 
@@ -177,6 +178,10 @@ This is a local-first app and is meant to run on your own machine:
 4. Open `http://localhost:3000`.
 
 It can also be hosted on any Node-capable host, but the Ollama instance must be reachable from that host (set `OLLAMA_URL` accordingly). The app has **no authentication** and binds to `127.0.0.1` by default. Only set `HOST=0.0.0.0` behind a trusted network and an authenticating reverse proxy.
+
+### ☁️ Cloudflare Workers
+
+The UI can also be deployed to Cloudflare Workers (`wrangler.jsonc`, `worker/index.js`): the Worker serves `Frontend/` and proxies `/api/*` to `API_ORIGIN`. Without a reachable backend it runs as a UI-only demo; with a tunnel to your local Express server it keeps full functionality. See [DEPLOYMENT.md](DEPLOYMENT.md) for both modes and the security caveats.
 
 ## 🐳 Docker
 

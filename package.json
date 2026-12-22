@@ -7,7 +7,9 @@
     "start": "node backend/server.js",
     "dev": "node backend/server.js",
     "lint": "eslint .",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "deploy:cf": "wrangler deploy",
+    "dev:cf": "wrangler dev"
   },
   "keywords": [
     "manav-ai",
@@ -25,6 +27,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "eslint": "^9.39.5"
+    "eslint": "^9.39.5",
+    "wrangler": "^4.176.2"
   }
 }

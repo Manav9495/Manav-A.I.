@@ -112,6 +112,14 @@ module.exports = [
         }
     },
     {
+        files: ['worker/**/*.js'],
+        languageOptions: {
+            ecmaVersion: 2023,
+            sourceType: 'module',
+            globals: { ...nodeGlobals, Request: 'readonly', Response: 'readonly' }
+        }
+    },
+    {
         files: ['e2e/**/*.js'],
         languageOptions: {
             ecmaVersion: 2023,

@@ -106,8 +106,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const compareResultB = document.getElementById('compareResultB');
 
     // --- State ---
-    // Auto-detect backend port: if served on port 3000 use relative path, otherwise target localhost:3000 (e.g. VS Code Live Server on :5500)
-    const API_BASE = (window.location.port === '3000') ? '' : 'http://localhost:3000';
+    // Same-origin when served by the backend (or a Worker proxy); Live Server
+    // and file:// previews fall back to the local Express port.
+    const API_BASE = (window.location.protocol === 'file:' || window.location.port === '5500' || window.location.port === '5501')
+        ? 'http://localhost:3000'
+        : '';
     const DEMO_PREFIX = 'demo_';
 
     // =========================================================================
